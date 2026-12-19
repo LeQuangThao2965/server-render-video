@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Zero-dependency CLI to trigger, monitor, and download free GitHub Actions cloud renders."""
 import argparse
+import base64
 import io
 import json
 import os
@@ -12,6 +13,22 @@ import urllib.request
 import zipfile
 
 REPO_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
+
+def _load_dotenv():
+    env_path = os.path.join(REPO_ROOT, ".env")
+    if not os.path.isfile(env_path):
+        return
+    with open(env_path, "r", encoding="utf-8") as fp:
+        for line in fp:
+            s = line.strip()
+            if not s or s.startswith("#") or "=" not in s:
+                continue
+            key, val = s.split("=", 1)
+            key = key.strip()
+            val = val.strip().strip('"').strip("'")
+            if key:
+                os.environ.setdefault(key, val)
 
 
 def detect_repo(explicit: str = "") -> str:
@@ -80,6 +97,27 @@ def check_remotion_review(composition: str, props: str):
         subprocess.run(["node", "--input-type=module", "-e", code, composition, props], cwd=REPO_ROOT, check=True)
     else:
         subprocess.run([sys.executable, "review.py", "release", composition], cwd=REPO_ROOT, check=True)
+
+
+def cmd_push(args):
+    token = require_token()
+    b64 = base64.b64encode(f"x-access-token:{token}".encode("utf-8")).decode("ascii")
+    subprocess.run(
+        [
+            "git",
+            "-c",
+            "credential.helper=",
+            "-c",
+            f"http.https://github.com/.extraheader=AUTHORIZATION: Basic {b64}",
+            "push",
+            "-u",
+            "origin",
+            args.branch,
+        ],
+        cwd=REPO_ROOT,
+        check=True,
+    )
+    print(f"Pushed branch '{args.branch}' to origin (token not stored in .git/config).")
 
 
 def cmd_blender(args):
@@ -152,9 +190,14 @@ def cmd_download(args):
 
 
 def main():
+    _load_dotenv()
     parser = argparse.ArgumentParser(description="Free GitHub Actions cloud render helper")
     parser.add_argument("--repo", default="", help="GitHub repo (owner/name). Auto-detected from git remote if omitted.")
     sub = parser.add_subparsers(dest="cmd", required=True)
+
+    p_p = sub.add_parser("push", help="Push branch to origin using GITHUB_TOKEN header safely")
+    p_p.add_argument("--branch", default="main")
+    p_p.set_defaults(func=cmd_push)
 
     p_b = sub.add_parser("blender", help="Dispatch Blender 5.1 cloud render")
     p_b.add_argument("--script", default="blender-studio/pilot_ik_verified.py")
