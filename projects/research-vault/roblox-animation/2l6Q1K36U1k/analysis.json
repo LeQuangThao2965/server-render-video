@@ -1,0 +1,220 @@
+{
+  "video": {
+    "path": "projects\\research-vault\\roblox-animation\\2l6Q1K36U1k\\_local_media\\source.mp4",
+    "fps": 60.0,
+    "width": 1280,
+    "height": 720,
+    "frame_count": 1325,
+    "total_frames_prop": 1325,
+    "duration_sec": 22.083
+  },
+  "shots": {
+    "count": 2,
+    "cut_frames": [
+      0,
+      300
+    ],
+    "items": [
+      {
+        "shot_id": 1,
+        "start_frame": 0,
+        "end_frame": 299,
+        "frame_count": 300,
+        "duration_sec": 5.0,
+        "mean_flow": 0.1073,
+        "peak_flow": 6.45
+      },
+      {
+        "shot_id": 2,
+        "start_frame": 300,
+        "end_frame": 1324,
+        "frame_count": 1025,
+        "duration_sec": 17.083,
+        "mean_flow": 0.1294,
+        "peak_flow": 29.2375
+      }
+    ]
+  },
+  "cadence": {
+    "ones_runs": 105,
+    "twos_runs": 22,
+    "threes_plus_runs": 47,
+    "ones_ratio": 0.6034,
+    "twos_ratio": 0.1264,
+    "dominant_cadence": "ones",
+    "hitstop_count": 44,
+    "hitstops": [
+      {
+        "start_frame": 1,
+        "end_frame": 4,
+        "duration_frames": 4,
+        "duration_sec": 0.067
+      },
+      {
+        "start_frame": 5,
+        "end_frame": 8,
+        "duration_frames": 4,
+        "duration_sec": 0.067
+      },
+      {
+        "start_frame": 9,
+        "end_frame": 16,
+        "duration_frames": 8,
+        "duration_sec": 0.133
+      },
+      {
+        "start_frame": 17,
+        "end_frame": 20,
+        "duration_frames": 4,
+        "duration_sec": 0.067
+      },
+      {
+        "start_frame": 21,
+        "end_frame": 24,
+        "duration_frames": 4,
+        "duration_sec": 0.067
+      },
+      {
+        "start_frame": 25,
+        "end_frame": 28,
+        "duration_frames": 4,
+        "duration_sec": 0.067
+      },
+      {
+        "start_frame": 29,
+        "end_frame": 32,
+        "duration_frames": 4,
+        "duration_sec": 0.067
+      },
+      {
+        "start_frame": 33,
+        "end_frame": 36,
+        "duration_frames": 4,
+        "duration_sec": 0.067
+      },
+      {
+        "start_frame": 37,
+        "end_frame": 40,
+        "duration_frames": 4,
+        "duration_sec": 0.067
+      },
+      {
+        "start_frame": 41,
+        "end_frame": 44,
+        "duration_frames": 4,
+        "duration_sec": 0.067
+      },
+      {
+        "start_frame": 45,
+        "end_frame": 48,
+        "duration_frames": 4,
+        "duration_sec": 0.067
+      },
+      {
+        "start_frame": 49,
+        "end_frame": 131,
+        "duration_frames": 83,
+        "duration_sec": 1.383
+      },
+      {
+        "start_frame": 132,
+        "end_frame": 201,
+        "duration_frames": 70,
+        "duration_sec": 1.167
+      },
+      {
+        "start_frame": 204,
+        "end_frame": 209,
+        "duration_frames": 6,
+        "duration_sec": 0.1
+      },
+      {
+        "start_frame": 210,
+        "end_frame": 217,
+        "duration_frames": 8,
+        "duration_sec": 0.133
+      },
+      {
+        "start_frame": 230,
+        "end_frame": 233,
+        "duration_frames": 4,
+        "duration_sec": 0.067
+      },
+      {
+        "start_frame": 234,
+        "end_frame": 239,
+        "duration_frames": 6,
+        "duration_sec": 0.1
+      },
+      {
+        "start_frame": 240,
+        "end_frame": 243,
+        "duration_frames": 4,
+        "duration_sec": 0.067
+      },
+      {
+        "start_frame": 251,
+        "end_frame": 299,
+        "duration_frames": 49,
+        "duration_sec": 0.817
+      },
+      {
+        "start_frame": 300,
+        "end_frame": 349,
+        "duration_frames": 50,
+        "duration_sec": 0.833
+      }
+    ]
+  },
+  "optical_flow": {
+    "mean_peak_velocity_160w": 1.0608,
+    "max_peak_velocity_160w": 29.2375,
+    "peak_arc_frame_count": 97,
+    "peak_arc_frames_sample": [
+      1,
+      5,
+      9,
+      21,
+      25,
+      29,
+      37,
+      41,
+      45,
+      49,
+      204,
+      208,
+      210,
+      214,
+      218,
+      228,
+      246,
+      250,
+      251,
+      300,
+      350,
+      406,
+      812,
+      813,
+      817,
+      821,
+      833,
+      837,
+      841,
+      845
+    ]
+  },
+  "camera_motion": {
+    "counts": {
+      "static": 1323,
+      "pan": 2,
+      "shake": 0
+    },
+    "ratios": {
+      "static": 0.9985,
+      "pan": 0.0015,
+      "shake": 0.0
+    },
+    "mean_shift_px_160w": 0.0983,
+    "max_shift_px_160w": 79.4268
+  }
+}

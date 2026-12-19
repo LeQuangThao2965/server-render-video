@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "shorts-forge-mcp": {
+      "command": "python",
+      "args": [
+        "server/mcp_server.py"
+      ]
+    }
+  }
+}

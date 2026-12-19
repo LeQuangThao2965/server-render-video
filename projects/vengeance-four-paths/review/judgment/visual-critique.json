@@ -1,0 +1,99 @@
+{
+  "reviewer": "shorts-visual-critic",
+  "verdict": "PASS",
+  "frames": [
+    {
+      "path": "projects/vengeance-four-paths/out/judgment_stage1_1x1/f24.png",
+      "sha256": "0562bb355904d6846be2d77441ef68ba3064c6aab089bb7acbd3d69f7043484d"
+    },
+    {
+      "path": "projects/vengeance-four-paths/out/judgment_stage1_1x1/f54.png",
+      "sha256": "c63d9111f353d7ec9e22d0b40dde6b1af79104edba0cb63c5b2ca41153597dff"
+    },
+    {
+      "path": "projects/vengeance-four-paths/out/judgment_stage1_1x1/f78.png",
+      "sha256": "cbbf07a2ec011b23fb5c73379f5b941f552732fe0bfaa52710e3abcd10ff2aec"
+    },
+    {
+      "path": "projects/vengeance-four-paths/out/judgment_stage1_1x1/f104.png",
+      "sha256": "bfdd84be89d6f1fd95e28468ac584bcca4e94e283960545abc408ded4dfc084c"
+    },
+    {
+      "path": "projects/vengeance-four-paths/out/judgment_stage1_1x1/f150.png",
+      "sha256": "42bacb4809832f0aa8d38c0391ab74fcf1ecbaa29aa885e352b17251a670598b"
+    },
+    {
+      "path": "projects/vengeance-four-paths/out/judgment_stage1_1x1/f188.png",
+      "sha256": "e5ae0ba0422979610b4a3b15c098acda038669cc6a7d0708eb3c18287d74fba7"
+    },
+    {
+      "path": "projects/vengeance-four-paths/out/judgment_stage1_1x1/f216.png",
+      "sha256": "1c248caea777b083a0a12b8f027395d117b8a7848d52f9bf9182d5e95477efba"
+    },
+    {
+      "path": "projects/vengeance-four-paths/out/judgment_stage23_1x1/f272.png",
+      "sha256": "a08e78b21ae7775e69b72fd60e68b1205ab47da4130edc9a5e066ed514dc265f"
+    },
+    {
+      "path": "projects/vengeance-four-paths/out/judgment_stage23_1x1/f355.png",
+      "sha256": "37e9ee79d78ab588f07e7e436c7a4b44ed722638abacc477a5d3ff44bf9e2162"
+    },
+    {
+      "path": "projects/vengeance-four-paths/out/judgment_stage23_1x1/f394.png",
+      "sha256": "63dc07664e9b52eb420d7516090886599df8f11b6e68b963115f229a25ab8d12"
+    },
+    {
+      "path": "projects/vengeance-four-paths/out/judgment_stage23_1x1/f448.png",
+      "sha256": "60f2dba469a7c3f7cec690c5878a533f7f056915d5334d53ca5149098c439609"
+    },
+    {
+      "path": "projects/vengeance-four-paths/out/judgment_stage23_1x1/f496.png",
+      "sha256": "3573f5f589b54abc86d0a2f37e3277f5051c308e117234ea3b92e0b589999a17"
+    },
+    {
+      "path": "projects/vengeance-four-paths/out/judgment_stage23_1x1/f520.png",
+      "sha256": "79269f03419c62e1bd3c1add3bcbad2a2cdcf1a57782b1354b84ac6957d41281"
+    },
+    {
+      "path": "projects/vengeance-four-paths/out/judgment_stage23_1x1/f556.png",
+      "sha256": "a8785278e36e92311456aeff5be38b0d4d3a485d3c2310bdad38d74d6c99912d"
+    },
+    {
+      "path": "projects/vengeance-four-paths/out/judgment_stage23_1x1/f618.png",
+      "sha256": "8df76965145c569ab75354e548b2c8bcbd9da0dcce83b8f99d86539262588932"
+    },
+    {
+      "path": "projects/vengeance-four-paths/out/judgment_stage23_1x1/f664.png",
+      "sha256": "9c7c24721ad46a6bdce2ec1bb477d3165c4971302c20c362ab03986de44ac4ae"
+    },
+    {
+      "path": "projects/vengeance-four-paths/out/judgment_stage23_1x1/f710.png",
+      "sha256": "b562254a9ff192c5c61b8970b34ad4a7b927cd261eb6e977a279ed63162f6891"
+    },
+    {
+      "path": "projects/vengeance-four-paths/out/judgment_stage23_1x1/f760.png",
+      "sha256": "8da24492310c150685a4c6c9e9db6d3bcf9f720c695a9063662285480cf4086b"
+    },
+    {
+      "path": "projects/vengeance-four-paths/out/judgment_stage23_1x1/f784.png",
+      "sha256": "8d651771aaeb8a403367f7c4af6ae533c6caa8c62a6f1d4c517cf6a8958258a3"
+    },
+    {
+      "path": "projects/vengeance-four-paths/out/judgment_stage23_1x1/f835.png",
+      "sha256": "11549302b1c9526fb07b0323c7fc2cce4e00e58bb9d02d2396f8aa07bdd85c06"
+    },
+    {
+      "path": "projects/vengeance-four-paths/out/judgment_stage23_1x1/f872.png",
+      "sha256": "94314b6c748ab4aa1920b8304a96961a186808320e86c9dc0988fc0c9e72bace"
+    }
+  ],
+  "checks": {
+    "anatomy_and_facing": "PASS",
+    "prop_and_vehicle_scale": "PASS",
+    "actor_separation": "PASS",
+    "environment_art_quality": "PASS",
+    "ground_and_horizon_continuity": "PASS",
+    "acting_clarity_sound_off": "PASS"
+  },
+  "defects": []
+}

@@ -1,0 +1,13 @@
+{
+  "name": "tube-pulse",
+  "displayName": "Tube Pulse",
+  "version": "1.0.0",
+  "description": "100% free, zero-API-key YouTube research & creator intelligence plugin replacing paid VidIQ: Shorts & long-form search, hidden tags, free InnerTube transcripts, autocomplete keyword expansion, competitor outlier detection, Google Trends RSS, and title/hook scoring.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Audit my YouTube niche for high-outlier Shorts ideas and keyword gaps",
+    "Inspect this YouTube video's hidden tags, 5-second hook transcript, and packaging score",
+    "Find rising Google Trends topics and competitor channel outliers in my niche"
+  ],
+  "disabled": false
+}

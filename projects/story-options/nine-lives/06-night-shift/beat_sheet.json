@@ -1,0 +1,155 @@
+{
+  "id": 6,
+  "slug": "night-shift",
+  "title": "The Night Shift",
+  "headline": "I Got a Job Inside Someone Else’s Dream",
+  "pitch": "A retired postman misses the last train back to waking life. There’s an opening for somebody who can run very slowly.",
+  "hook": "A cleaner strips the beach off the sea like a fitted sheet. Three tourists fall out.",
+  "story": "The cleaner stripped the beach off the ocean like a fitted sheet. I was still on it.\n\n“Last train to your body left ten minutes ago. You want a shift?”\n\nFour days retired. That was plenty.\n\nWe packed a thunderstorm into a violin case. We swept a flock of teeth under a rug. She handed me my old postbag.\n\n“Can you run?”\n\n“Badly.”\n\n“Perfect.”\n\nShe opened a door onto a street I’d walked for thirty years. Same cracked paving stones. Same low fence at number nine.\n\nA young dog cleared it in one go.\n\nI knew that crooked ear. I’d been slipping biscuits through those railings ever since his legs gave out.\n\nWe ran until the street curled up over our heads. He caught my trousers. I put in a very convincing fall.\n\nTwelve laps of the sky later, the morning train pulled up.\n\nThe dog put his paws on my chest. He was carrying my cap, as pleased with himself as I’d ever seen him.\n\nI waved the train on.\n\nI wound up and threw my cap clear over the sun.\n\n“Let’s see how far those legs’ll take you.”\n\nIn the front room at number nine, an old dog lay asleep on a rug, all four paws going like mad.",
+  "endNote": "On the final cut, show the elderly dog asleep on a rug in the waking world, all four paws running.",
+  "score": "Brushes on a cardboard parcel, breathy train whistle and a light, crooked trot that grows younger as the dog runs.",
+  "beats": [
+    {
+      "startFrame": 0,
+      "endFrame": 60,
+      "startSec": 0,
+      "endSec": 2,
+      "shot": "Tip the horizon",
+      "action": "A cleaner whips a tropical beach off the ocean like a fitted sheet. Two tourists and a retired postman tumble into a laundry cart.",
+      "dialogue": "",
+      "sound": "Canvas snap. Seagull cuts off mid-cry.",
+      "screenText": ""
+    },
+    {
+      "startFrame": 60,
+      "endFrame": 150,
+      "startSec": 2,
+      "endSec": 5,
+      "shot": "Track along the cart",
+      "action": "The postman’s biscuit tin falls open. A crooked-eared dog decorates the lid. A train vanishes through a door marked AWAKE.",
+      "dialogue": "Cleaner: Missed the last one. Want a shift?",
+      "sound": "A little rail whistle.",
+      "screenText": "AWAKE"
+    },
+    {
+      "startFrame": 150,
+      "endFrame": 300,
+      "startSec": 5,
+      "endSec": 10,
+      "shot": "Quick cuts on her hands",
+      "action": "He nods. They fold lightning into a violin case and sweep a flock of chattering teeth under a rug.",
+      "dialogue": "Postman: Four days retired. That was plenty.",
+      "sound": "Violin twang. Little porcelain clicks.",
+      "screenText": ""
+    },
+    {
+      "startFrame": 300,
+      "endFrame": 450,
+      "startSec": 10,
+      "endSec": 15,
+      "shot": "Frame inside a coat locker",
+      "action": "She fits him with a familiar blue bag and tosses him his old peaked cap.",
+      "dialogue": "Cleaner: Can you run?\nPostman: Badly.\nCleaner: Perfect.",
+      "sound": "Buckle, two brush taps, latch.",
+      "screenText": ""
+    },
+    {
+      "startFrame": 450,
+      "endFrame": 600,
+      "startSec": 15,
+      "endSec": 20,
+      "shot": "Through a door in the sky",
+      "action": "He steps onto a familiar pavement. His heel fits a crack. He looks up at number nine as a dog sails over the low fence.",
+      "dialogue": "",
+      "sound": "Four-foot gallop gets louder.",
+      "screenText": "9"
+    },
+    {
+      "startFrame": 600,
+      "endFrame": 750,
+      "startSec": 20,
+      "endSec": 25,
+      "shot": "Match on one crooked ear",
+      "action": "Flash to an old grey muzzle resting between the railings. His hand slips a biscuit through. Back to a young dog in flight.",
+      "dialogue": "Postman: Oh, look at you.",
+      "sound": "One soft crunch turns into a bark.",
+      "screenText": ""
+    },
+    {
+      "startFrame": 750,
+      "endFrame": 930,
+      "startSec": 25,
+      "endSec": 31,
+      "shot": "Side run, widen vertically",
+      "action": "He takes off. The street loops overhead. They chase their own footprints across the sky, his bag flapping, ears streaming.",
+      "dialogue": "",
+      "sound": "The cardboard rhythm speeds up with their feet.",
+      "screenText": ""
+    },
+    {
+      "startFrame": 930,
+      "endFrame": 1080,
+      "startSec": 31,
+      "endSec": 36,
+      "shot": "At dog height",
+      "action": "The dog nips a trouser cuff. The man performs a glorious slow tumble, checking halfway down that he has an audience.",
+      "dialogue": "",
+      "sound": "Huge theatrical grunt. A delighted sneeze.",
+      "screenText": ""
+    },
+    {
+      "startFrame": 1080,
+      "endFrame": 1230,
+      "startSec": 36,
+      "endSec": 41,
+      "shot": "Pull back to the kerb",
+      "action": "A dozen laps later, dawn creeps up the street. The first morning train brakes beside him. Its doors open. He starts to sit up.",
+      "dialogue": "",
+      "sound": "The rail whistle returns. Brake sigh.",
+      "screenText": "AWAKE"
+    },
+    {
+      "startFrame": 1230,
+      "endFrame": 1380,
+      "startSec": 41,
+      "endSec": 46,
+      "shot": "Over the dog’s shoulder",
+      "action": "The dog brings back the cap and plants both front paws on his chest. The postman waves the train on.",
+      "dialogue": "",
+      "sound": "Tail sweeps gravel. Doors close.",
+      "screenText": ""
+    },
+    {
+      "startFrame": 1380,
+      "endFrame": 1530,
+      "startSec": 46,
+      "endSec": 51,
+      "shot": "Low angle into the sky",
+      "action": "He flings his cap clean over the rising sun. The dog launches after it.",
+      "dialogue": "Postman: Let’s see how far those legs’ll take you.",
+      "sound": "One bright rising whistle.",
+      "screenText": ""
+    },
+    {
+      "startFrame": 1530,
+      "endFrame": 1650,
+      "startSec": 51,
+      "endSec": 55,
+      "shot": "Top down on a worn rug",
+      "action": "In a quiet real house, a grey old dog sleeps beside a biscuit tin. All four paws run like mad.",
+      "dialogue": "",
+      "sound": "The patter continues against the rug.",
+      "screenText": ""
+    }
+  ],
+  "group": "Fever dream",
+  "format": "One Strange Rule Arena · dream variation",
+  "fps": 30,
+  "durationFrames": 1650,
+  "durationSeconds": 55,
+  "canvas": [
+    1080,
+    1920
+  ],
+  "timing": "Planned edit, end frame exclusive. Subtitle speech verbatim without speaker labels. Screen text is separate."
+}

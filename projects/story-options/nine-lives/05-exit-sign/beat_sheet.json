@@ -1,0 +1,155 @@
+{
+  "id": 5,
+  "slug": "exit-sign",
+  "title": "The Man in the Exit Sign",
+  "headline": "The Exit Sign Was Trying to Warn Me",
+  "pitch": "A hotel guest trusts the little green man above a door. She has badly misread his hand signal.",
+  "hook": "The running figure on a green EXIT sign turns around and pounds both palms on the glass.",
+  "story": "At 3:16 in the morning, the little man in the exit sign started banging on the glass.\n\nHe had one red sock. So did I. Hotels are funny like that.\n\nBehind me, at the far end of the corridor, somebody was rolling up the carpet. Quite fast. The ice machine went under with a crunch. Then room 308. Then the couple from breakfast, still arguing about the melon.\n\nThe green man waved me toward the door. I ran.\n\nThrough the door was another corridor. Same man, same carpet, except now the carpet had my suitcase.\n\nI took a chair to the green glass.\n\nThe little man slipped out like a wet playing card. As the paper unfolded, a woman stood up. She had my face, right down to the nick in my eyebrow.\n\nThe carpet caught my heel. I scrambled into the only space left.\n\nIt was wonderfully quiet inside the sign.\n\nBelow me, at 3:16 in the morning, a woman in one red sock came out of her room.\n\nI banged on the glass. I pushed both palms out, hard.\n\nFrom down there, I remembered, that looked exactly like a wave.\n\nGo back. Go back.\n\nShe nodded.\n\nShe started running toward me.",
+  "endNote": "Animate the identical palm motion twice. From the hall it reads as beckoning. From inside the glass it reads as a warning.",
+  "score": "No score. The rolling carpet makes a growing applause sound. The sign reduces it to the pulse in one ear.",
+  "beats": [
+    {
+      "startFrame": 0,
+      "endFrame": 60,
+      "startSec": 0,
+      "endSec": 2,
+      "shot": "Straight up at the sign",
+      "action": "A white running figure pivots to face us, red sock flashing, and beats on the green glass with both hands.",
+      "dialogue": "",
+      "sound": "Three hollow knocks.",
+      "screenText": ""
+    },
+    {
+      "startFrame": 60,
+      "endFrame": 150,
+      "startSec": 2,
+      "endSec": 5,
+      "shot": "Tilt from clock to bare ankle",
+      "action": "A hotel guest steps out, one red sock on. She scratches a nick in her eyebrow. Her clock reads 3:16.",
+      "dialogue": "Guest: Hey. Same sock.",
+      "sound": "A cheap electrical buzz.",
+      "screenText": "3:16"
+    },
+    {
+      "startFrame": 150,
+      "endFrame": 300,
+      "startSec": 5,
+      "endSec": 10,
+      "shot": "Look down the corridor",
+      "action": "The carpet rolls itself into a cylinder as high as the ceiling. An ice machine disappears. Cubes skitter ahead of the roll.",
+      "dialogue": "",
+      "sound": "A crunch. The roll builds into applause.",
+      "screenText": ""
+    },
+    {
+      "startFrame": 300,
+      "endFrame": 420,
+      "startSec": 10,
+      "endSec": 14,
+      "shot": "Backpedal with the guest",
+      "action": "Two breakfast guests go under behind a newspaper, still disagreeing. One melon wedge bounces into the foreground.",
+      "dialogue": "Distant guest: It was cantaloupe!",
+      "sound": "One last china clink.",
+      "screenText": ""
+    },
+    {
+      "startFrame": 420,
+      "endFrame": 570,
+      "startSec": 14,
+      "endSec": 19,
+      "shot": "Head-on through the glass",
+      "action": "The figure sweeps both palms out twice. She nods, sprints under the sign and dives through the door.",
+      "dialogue": "",
+      "sound": "A double knock marks the gesture. Push bar snaps.",
+      "screenText": ""
+    },
+    {
+      "startFrame": 570,
+      "endFrame": 720,
+      "startSec": 19,
+      "endSec": 24,
+      "shot": "Repeat the first corridor angle",
+      "action": "Same hall. Same sign. This time her suitcase rides the top of the roll, little wheels still spinning.",
+      "dialogue": "Guest: Oh, come on.",
+      "sound": "Tiny wheels buzz a high harmony.",
+      "screenText": ""
+    },
+    {
+      "startFrame": 720,
+      "endFrame": 870,
+      "startSec": 24,
+      "endSec": 29,
+      "shot": "Follow the chair upward",
+      "action": "She swings a lobby chair at the sign. The front pops loose. A thin white shape slips down like a playing card.",
+      "dialogue": "",
+      "sound": "Loud spring clip, then a paper flutter.",
+      "screenText": ""
+    },
+    {
+      "startFrame": 870,
+      "endFrame": 990,
+      "startSec": 29,
+      "endSec": 33,
+      "shot": "Eye-level profile",
+      "action": "The flat figure unfolds into a woman with the same eyebrow scar. She slips through the door as the carpet catches the guest’s heel.",
+      "dialogue": "",
+      "sound": "Two identical gasps, a fraction apart.",
+      "screenText": ""
+    },
+    {
+      "startFrame": 990,
+      "endFrame": 1110,
+      "startSec": 33,
+      "endSec": 37,
+      "shot": "From the empty sign",
+      "action": "The guest claws into the green recess. The panel snaps flush behind her. Her fingers flatten to white shapes.",
+      "dialogue": "",
+      "sound": "Cut all room noise. Hold one pulse.",
+      "screenText": ""
+    },
+    {
+      "startFrame": 1110,
+      "endFrame": 1260,
+      "startSec": 37,
+      "endSec": 42,
+      "shot": "Reverse the opening angle",
+      "action": "Through green glass she sees herself emerge from the room at 3:16, sleepily scratching her eyebrow.",
+      "dialogue": "",
+      "sound": "Faint buzz starts up again.",
+      "screenText": "3:16"
+    },
+    {
+      "startFrame": 1260,
+      "endFrame": 1380,
+      "startSec": 42,
+      "endSec": 46,
+      "shot": "Behind her hands",
+      "action": "She pounds three times and throws both palms out in warning. From this side we can finally see what she means.",
+      "dialogue": "Guest: Go back. Go back!",
+      "sound": "Her words stay trapped inside.",
+      "screenText": ""
+    },
+    {
+      "startFrame": 1380,
+      "endFrame": 1500,
+      "startSec": 46,
+      "endSec": 50,
+      "shot": "Return to the hall",
+      "action": "The woman below nods and runs straight at us. Tilt up to the red sock as the sign figure turns.",
+      "dialogue": "",
+      "sound": "No voice in the hall. Cut one beat before the knocks.",
+      "screenText": ""
+    }
+  ],
+  "group": "Fever dream",
+  "format": "One Strange Rule Arena · dream variation",
+  "fps": 30,
+  "durationFrames": 1500,
+  "durationSeconds": 50,
+  "canvas": [
+    1080,
+    1920
+  ],
+  "timing": "Planned edit, end frame exclusive. Subtitle speech verbatim without speaker labels. Screen text is separate."
+}

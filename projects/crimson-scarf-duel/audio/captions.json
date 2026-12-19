@@ -1,0 +1,112 @@
+{
+  "fps": 30,
+  "voice": "en-US-AndrewNeural",
+  "word_count": 15,
+  "words": [
+    {
+      "word": "He",
+      "startSec": 0.1,
+      "endSec": 0.262,
+      "startFrame": 3,
+      "endFrame": 8
+    },
+    {
+      "word": "drew",
+      "startSec": 0.2736,
+      "endSec": 0.4357,
+      "startFrame": 8,
+      "endFrame": 13
+    },
+    {
+      "word": "his",
+      "startSec": 0.4472,
+      "endSec": 0.563,
+      "startFrame": 13,
+      "endFrame": 17
+    },
+    {
+      "word": "blade",
+      "startSec": 0.5745,
+      "endSec": 0.8407,
+      "startFrame": 17,
+      "endFrame": 25
+    },
+    {
+      "word": "in",
+      "startSec": 0.8523,
+      "endSec": 0.9102,
+      "startFrame": 26,
+      "endFrame": 27
+    },
+    {
+      "word": "the",
+      "startSec": 0.9217,
+      "endSec": 1.0143,
+      "startFrame": 28,
+      "endFrame": 30
+    },
+    {
+      "word": "rain",
+      "startSec": 1.0259,
+      "endSec": 1.3152,
+      "startFrame": 31,
+      "endFrame": 39
+    },
+    {
+      "word": "One",
+      "startSec": 1.6472,
+      "endSec": 1.9018,
+      "startFrame": 49,
+      "endFrame": 57
+    },
+    {
+      "word": "breath",
+      "startSec": 1.9134,
+      "endSec": 2.2838,
+      "startFrame": 57,
+      "endFrame": 69
+    },
+    {
+      "word": "One",
+      "startSec": 2.6195,
+      "endSec": 2.8857,
+      "startFrame": 79,
+      "endFrame": 87
+    },
+    {
+      "word": "blink",
+      "startSec": 2.8972,
+      "endSec": 3.3023,
+      "startFrame": 87,
+      "endFrame": 99
+    },
+    {
+      "word": "Reality",
+      "startSec": 3.638,
+      "endSec": 4.1588,
+      "startFrame": 109,
+      "endFrame": 125
+    },
+    {
+      "word": "split",
+      "startSec": 4.1704,
+      "endSec": 4.4366,
+      "startFrame": 125,
+      "endFrame": 133
+    },
+    {
+      "word": "in",
+      "startSec": 4.4482,
+      "endSec": 4.5292,
+      "startFrame": 133,
+      "endFrame": 136
+    },
+    {
+      "word": "half",
+      "startSec": 4.5408,
+      "endSec": 4.888,
+      "startFrame": 136,
+      "endFrame": 147
+    }
+  ]
+}

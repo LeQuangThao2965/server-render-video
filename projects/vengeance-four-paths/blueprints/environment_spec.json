@@ -1,0 +1,12 @@
+{
+  "sources": [
+    {"file":"../../contents-vault/references/refs/varkyn_O9dyrnjhzUQ_f12s.png","observed":"Four continuous horizontal strips, dark gutters and compact colored names inside each scene. This episode omits the external headline."},
+    {"file":"references/wet-street.jpg","page":"https://unsplash.com/photos/mU7oG1YA6lY","observed":"Overhead wires, dark terraced silhouettes, receding pairs of curved blue lamps and a broken cyan path across wet road."},
+    {"file":"references/reflection.jpg","page":"https://unsplash.com/photos/W2_OWzZheiw","observed":"Low rooflines converge below a deep indigo sky. Backlit rain, paired edge lines and small horizontal ripples break up long white and lilac reflections."},
+    {"file":"../../contents-vault/out/vfx_four_lit_paths.png","observed":"Four different keys, common horizon, isolated characteristic prop per reality."}
+  ],
+  "palette":{"night":"#060c19","road":"#0a1931","mist":"#437ba4","lamp":"#9aeaff","reflection":"#7adfff","secondary":"#ab99ee","ribbon":"#ff163d","ink":"#050914"},
+  "street":{"width":1080,"height":1920,"vanishing":[674,1104],"lamp":[280,530],"lampPostX":95,"light":"Down-right cone, cyan far street, short strokes on the reflection. Out at the eclipse.","props":["arched sodium lamp","wires","low eaves","double road marking","hair bow"]},
+  "colliders":{"streetGround":1410,"ribbon":[779,1403],"panelGround":650,"mirror":[644,343,222,307],"beamCenter":552,"gripPlanes":[0,1074]},
+  "panels":{"width":1074,"rowHeights":[484,364,364,672],"rowTops":[0,496,872,1248],"floorOffsets":[438,322,322,322],"rim":["#ff5366","#cce8ff","#6dffe2","#ffe99a"],"props":["eclipsed disk above the same street","precinct wall and overhead lamp","standing mirror and broken streetlight","clock dial and violet fractures"]}
+}

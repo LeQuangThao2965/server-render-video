@@ -1,0 +1,63 @@
+{
+  "generatedAt": "2026-12-16T16:00:00+07:00",
+  "source": "tube-pulse-mcp (tube_search_shorts + tube_video_inspect)",
+  "totalCandidatesCollected": 40,
+  "top5": [
+    {
+      "rank": 1,
+      "videoId": "iBzLtNUspY0",
+      "title": "Ricochet - An Actual Short",
+      "author": "Alan Becker",
+      "url": "https://www.youtube.com/shorts/iBzLtNUspY0",
+      "lengthSeconds": 40,
+      "viewCount": 94469998,
+      "scores": { "hook": 10, "retentionLoop": 10, "productionFit": 9, "nicheDemand": 10, "total": 39 },
+      "whyItWorks": "Zero dialogue, pure visual clarity, clean camera sightlines, escalating ricochet physics, and playful payoff."
+    },
+    {
+      "rank": 2,
+      "videoId": "alRjT07AdFI",
+      "title": "He's lost this fight 1,000 times ⏳ #anime #shorts",
+      "author": "Dasarion",
+      "url": "https://www.youtube.com/shorts/alRjT07AdFI",
+      "lengthSeconds": 38,
+      "viewCount": 1117186,
+      "scores": { "hook": 10, "retentionLoop": 9, "productionFit": 9, "nicheDemand": 10, "total": 38 },
+      "whyItWorks": "Instant curiosity-gap hook + time-loop adaptation + high-contrast sakuga payoff."
+    },
+    {
+      "rank": 3,
+      "videoId": "Bij-gBSOdkQ",
+      "title": "Part 2: He stopped time. ⏳ #anime #shorts",
+      "author": "Dasarion",
+      "url": "https://www.youtube.com/shorts/Bij-gBSOdkQ",
+      "lengthSeconds": 49,
+      "viewCount": 627777,
+      "scores": { "hook": 9, "retentionLoop": 9, "productionFit": 9, "nicheDemand": 9, "total": 36 },
+      "whyItWorks": "Serialized escalation hook + crisp time-stop visual contrast."
+    },
+    {
+      "rank": 4,
+      "videoId": "pYWuc2B9VJs",
+      "title": "An unsettling battle... - Dojo Shorts",
+      "author": "Hyun's Dojo Community",
+      "url": "https://www.youtube.com/shorts/pYWuc2B9VJs",
+      "lengthSeconds": 67,
+      "viewCount": 128243,
+      "scores": { "hook": 8, "retentionLoop": 8, "productionFit": 9, "nicheDemand": 8, "total": 33 },
+      "whyItWorks": "Classic Hyun's Dojo silhouette contrast, weight/anticipation, and readable 1v1 choreography."
+    },
+    {
+      "rank": 5,
+      "videoId": "MSUwAIZ7QgM",
+      "title": "Showdown from the Street - An Actual Short",
+      "author": "Alan Becker",
+      "url": "https://www.youtube.com/shorts/MSUwAIZ7QgM",
+      "lengthSeconds": 42,
+      "viewCount": 0,
+      "scores": { "hook": 9, "retentionLoop": 9, "productionFit": 9, "nicheDemand": 9, "total": 36 },
+      "whyItWorks": "Street-level camera framing, smooth stickman rigging, and rhythmic sound-synced combat."
+    }
+  ],
+  "winner": "iBzLtNUspY0 + alRjT07AdFI hybrid: Clean Alan Becker camera/physics clarity + Dasarion adaptation/twist hook"
+}

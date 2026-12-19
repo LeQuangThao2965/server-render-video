@@ -1,0 +1,37 @@
+# Dependencies & build output
+node_modules/
+remotion-studio/node_modules/
+remotion-studio/out/
+remotion-studio/.tmp/
+
+# Local downloaded study videos (never commit)
+shorts-memory/refs/
+
+# Project render artifacts & local media
+projects/**/_local_media/
+projects/**/frames*/
+projects/**/qa/
+projects/**/qa_stills/
+projects/**/out/
+projects/**/sheets/
+projects/cloud-out/
+
+# Large binary media (keep remotion-studio/public/** tracked)
+*.mp4
+*.mkv
+*.mov
+*.webm
+*.avi
+*.wav
+projects/**/*.jpg
+projects/**/*.png
+
+# Python / OS / secrets
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.env.*
+.DS_Store
+Thumbs.db

@@ -1,0 +1,69 @@
+{
+  "revision": "04081429eb31b3b7f2aaeaf24df2bbd65c551a0f910effca56ba730f11ec7be5",
+  "strip": "strip.png",
+  "playback": {
+    "observed": true,
+    "mode": "studio_1x_muted",
+    "note": "User reviewed in Remotion Studio localhost (2026-12-18) and approved continuing to Judgment."
+  },
+  "motion": {
+    "start": 92,
+    "joint": "hip",
+    "axis": "y",
+    "values": [
+      1252.536,
+      1252.714,
+      1252.403,
+      1251.601,
+      1250.31,
+      1248.535,
+      1246.282,
+      1243.563
+    ]
+  },
+  "lessons": {
+    "camera-distance": "f0-31 giu toan canh pho mua, f32-67 insert ban tay cham ruy bang",
+    "action-text": "Da xoa cau His shadow rose first; f90-148 hoan toan cam",
+    "evidence-first": "Doi chieu nhip dung f92-139 voi mau Varkyn va Becker",
+    "upright-intent": "Nguoi cha dung thang sau khi den tat f92-139",
+    "spacing-and-acting": "Hip Y tang toc khi dung day tu quy len dung thang o f92-99"
+  },
+  "shots": [
+    {
+      "frame": 15,
+      "top": 0.5111,
+      "share": 0.2257,
+      "change": "Người cha quỳ giữa phố mưa tìm thấy ruy băng đỏ"
+    },
+    {
+      "frame": 49,
+      "top": 0.2696,
+      "share": 0.5307,
+      "change": "Bàn tay vươn tới chạm dải ruy băng trên mặt đường"
+    },
+    {
+      "frame": 78,
+      "top": 0.5033,
+      "share": 0.2385,
+      "change": "Ánh sáng lạnh thu lại quanh vũng nước đồng hồ"
+    },
+    {
+      "frame": 102,
+      "top": 0.4895,
+      "share": 0.2452,
+      "change": "Đèn đường tắt, người cha đứng thẳng trong ánh đỏ"
+    },
+    {
+      "frame": 127,
+      "top": 0.3694,
+      "share": 0.365,
+      "change": "Chớp đỏ bùng sáng, bóng Witness mở mắt sau lưng"
+    },
+    {
+      "frame": 152,
+      "top": 0.3583,
+      "share": 0.3761,
+      "change": "Khung hình nứt thành 4 hàng Wrath, Judgment, Haunting, Ascension"
+    }
+  ]
+}

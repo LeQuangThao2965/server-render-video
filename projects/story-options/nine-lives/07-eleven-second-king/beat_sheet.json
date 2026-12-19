@@ -1,0 +1,155 @@
+{
+  "id": 7,
+  "slug": "eleven-second-king",
+  "title": "The Eleven-Second King",
+  "headline": "Our King Aged Eleven Years in Eleven Seconds",
+  "pitch": "A baker steals the crown at a siege. He has eleven seconds to teach a city how to survive its own coronation.",
+  "hook": "A flour-covered hand snatches the burning crown a finger’s width above a little girl’s head.",
+  "story": "The king died at midnight. The wall went out like a candle.\n\nThe priest reached for the king’s little girl. He had the crown an inch above her hair when a man in a floury apron stole it.\n\nI was captain of the guard. I got one good look at the thief before he put it on.\n\nMy little brother.\n\nThe wall blazed back to life. Outside, the iron herd hit it hard enough to knock the bells out of the steeple.\n\nEvery second that crown took a year. I watched my brother grow older than me.\n\n“Get in line,” he said.\n\n“Tom, take it off.”\n\n“Get. In. Line.”\n\nAt eleven seconds I understood. I put my head against his and slid the crown across. I kept it one second. It cost me a year. The priest took the next.\n\nThe princess climbed onto a stool and began to count.\n\nBy dawn the iron herd lay in pieces at the foot of the wall. The line behind the throne still went all the way down to the river.\n\nMy brother was back at the bakery, peering at a recipe from arm’s length.\n\n“Long live the king,” I said.\n\nHe pushed a warm loaf across the counter.\n\n“You too.”",
+  "endNote": "Keep the older sister’s single new silver streak in the bakery shot. The audience should see two monarchs in work clothes.",
+  "score": "Start with a single giant bell. Turn its decay into a counting pulse, then give that pulse to twenty thousand human feet.",
+  "beats": [
+    {
+      "startFrame": 0,
+      "endFrame": 60,
+      "startSec": 0,
+      "endSec": 2,
+      "shot": "Crown-height close-up",
+      "action": "A large floury hand snatches a white-hot crown from above a little girl’s braids. A single grain of flour catches fire.",
+      "dialogue": "",
+      "sound": "Hot metal hisses.",
+      "screenText": ""
+    },
+    {
+      "startFrame": 60,
+      "endFrame": 150,
+      "startSec": 2,
+      "endSec": 5,
+      "shot": "Cut through the throne room",
+      "action": "A dead king’s hand hangs slack. Beyond it a glowing wall gutters out. One engraved year glows inside the crown with each tick.",
+      "dialogue": "Captain: A year for every second.",
+      "sound": "One tick. Far-off iron hoofbeats.",
+      "screenText": ""
+    },
+    {
+      "startFrame": 150,
+      "endFrame": 270,
+      "startSec": 5,
+      "endSec": 9,
+      "shot": "Whip to the thief",
+      "action": "The captain recognises a familiar chipped front tooth under a floury fringe. Her hand falls open.",
+      "dialogue": "Captain: Tom?",
+      "sound": "A sharp intake of breath.",
+      "screenText": ""
+    },
+    {
+      "startFrame": 270,
+      "endFrame": 390,
+      "startSec": 9,
+      "endSec": 13,
+      "shot": "Push from his face through the window",
+      "action": "At second eleven Tom seats the crown. A wall of light erupts. The first iron beasts hit it, folding the cobbles up like a wave.",
+      "dialogue": "Captain: My little brother.",
+      "sound": "One tremendous bell. Stone lifts and falls.",
+      "screenText": ""
+    },
+    {
+      "startFrame": 390,
+      "endFrame": 510,
+      "startSec": 13,
+      "endSec": 17,
+      "shot": "Close on both profiles",
+      "action": "The same four bell pulses put creases under Tom’s eyes. He passes his older sister’s age. Behind them bells tear loose from a tower.",
+      "dialogue": "Tom: Get in line.\nCaptain: Tom, take it off.",
+      "sound": "Four measured impacts. Overlapping bronze crashes.",
+      "screenText": ""
+    },
+    {
+      "startFrame": 510,
+      "endFrame": 600,
+      "startSec": 17,
+      "endSec": 20,
+      "shot": "Face to face",
+      "action": "He pulls her forehead to his. He is visibly the older one now. Her eyes flick to the priest behind her.",
+      "dialogue": "Tom: Get. In. Line.",
+      "sound": "Three measured tolls.",
+      "screenText": ""
+    },
+    {
+      "startFrame": 600,
+      "endFrame": 660,
+      "startSec": 20,
+      "endSec": 22,
+      "shot": "Follow the rim",
+      "action": "On the eleventh tick she slides the crown straight onto her head. The wall never dims.",
+      "dialogue": "",
+      "sound": "Two ticks, then a bright held tone.",
+      "screenText": ""
+    },
+    {
+      "startFrame": 660,
+      "endFrame": 780,
+      "startSec": 22,
+      "endSec": 26,
+      "shot": "Three sharp profile cuts",
+      "action": "One second on the captain leaves a silver streak. She passes to the priest, then a porter, then a dancer. The princess drags over a stool.",
+      "dialogue": "",
+      "sound": "One stomp per transfer.",
+      "screenText": ""
+    },
+    {
+      "startFrame": 780,
+      "endFrame": 960,
+      "startSec": 26,
+      "endSec": 32,
+      "shot": "Rise behind the princess",
+      "action": "She conducts each handoff with a small arm. The line pours through the palace doors and winds all the way down to the river.",
+      "dialogue": "Princess: Next! Next! Next!",
+      "sound": "The chant spreads down the stairs.",
+      "screenText": ""
+    },
+    {
+      "startFrame": 960,
+      "endFrame": 1140,
+      "startSec": 32,
+      "endSec": 38,
+      "shot": "Run along the outside of the wall",
+      "action": "The herd charges again. At each beat another span flares gold. A final giant hits at dawn and bursts into a hillside of empty iron shells.",
+      "dialogue": "",
+      "sound": "Hooves race against the count, then scatter into metallic rain.",
+      "screenText": ""
+    },
+    {
+      "startFrame": 1140,
+      "endFrame": 1290,
+      "startSec": 38,
+      "endSec": 43,
+      "shot": "At the floury counter",
+      "action": "Morning. Tom squints at a recipe. He holds it farther and farther away until his sister quietly lends him her spectacles. A flour-white line still marks his hair.",
+      "dialogue": "",
+      "sound": "Paper crinkles. First birds. No score.",
+      "screenText": ""
+    },
+    {
+      "startFrame": 1290,
+      "endFrame": 1470,
+      "startSec": 43,
+      "endSec": 49,
+      "shot": "Frame the two grey streaks",
+      "action": "The captain salutes. Her brother nudges a loaf into her hands with the back of his wrist.",
+      "dialogue": "Captain: Long live the king.\nTom: You too.",
+      "sound": "Bread crust cracks exactly like the first hot grain.",
+      "screenText": ""
+    }
+  ],
+  "group": "Beast mode",
+  "format": "Last Second Twist · narrative variation",
+  "fps": 30,
+  "durationFrames": 1470,
+  "durationSeconds": 49,
+  "canvas": [
+    1080,
+    1920
+  ],
+  "timing": "Planned edit, end frame exclusive. Subtitle speech verbatim without speaker labels. Screen text is separate."
+}

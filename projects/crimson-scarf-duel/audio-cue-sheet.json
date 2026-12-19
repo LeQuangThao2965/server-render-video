@@ -1,0 +1,14 @@
+{
+  "slug": "crimson-scarf-duel",
+  "fps": 30,
+  "bpm": 136,
+  "musicGenre": "phonk",
+  "cues": [
+    { "type": "music", "file": "music_phonk.mp3", "startFrame": 0, "volume": 0.68 },
+    { "type": "voiceover", "file": "voiceover.mp3", "startFrame": 0, "volume": 1.0 },
+    { "type": "sfx", "file": "sfx_blade_draw.mp3", "startFrame": 105, "volume": 0.9 },
+    { "type": "sfx", "file": "sfx_whoosh.mp3", "startFrame": 158, "volume": 0.9 },
+    { "type": "sfx", "file": "sfx_impact_boom.mp3", "startFrame": 180, "volume": 1.0 },
+    { "type": "sfx", "file": "sfx_shockwave.mp3", "startFrame": 330, "volume": 0.95 }
+  ]
+}

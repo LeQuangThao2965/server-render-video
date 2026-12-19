@@ -1,0 +1,17 @@
+{
+  "observedAt": "2026-12-17",
+  "source": "Tube Pulse live MCP",
+  "keywordResearch": {"query":"stickman fight animation","count":165,"sample":["stickman fight animation alan becker","stickman fight animation hyun","stickman fight animation red vs blue","stickman fight animation sword"]},
+  "googleTrendsUS": {"count":10,"note":"No stickman/fight animation topics surfaced."},
+  "search": {"queries":["stickman revenge","animation fight chase"],"candidateCount":30,"limitation":"IDs/titles/URLs returned; viewsNumeric=0 and channel/publishedText blank."},
+  "channels": [
+    {"channel":"Alan Becker","medianViews":0,"outliers":[],"limitation":"RSS returned no videos."},
+    {"channel":"TheOdd1sOut","medianViews":2519058,"note":"Adjacent animation, not fight specialist.","outliers":[
+      {"videoId":"fgAWb0maUDc","title":"I Choose You Rattata!","published":"2026-07-11","views":26247038,"ratio":10.42,"url":"https://www.youtube.com/watch?v=fgAWb0maUDc","hook":"Hey, I challenge you to a Pokémon battle. Oh, crap. I must have missed this one.","keywords":[]},
+      {"videoId":"YtnYukvo_Wo","title":"Plinker Donkle","published":"2026-06-27","views":20362566,"ratio":8.08,"url":"https://www.youtube.com/watch?v=YtnYukvo_Wo","keywords":[]},
+      {"videoId":"dLPa8pvaUZ8","title":"Brain Food 2","published":"2026-05-23","views":8501288,"ratio":3.37,"url":"https://www.youtube.com/watch?v=dLPa8pvaUZ8","hook":"All right, people. We got a long to-do list today.","keywords":[]}
+    ]}
+  ],
+  "limitations":["Search results do not contain verified counts/date/channel; cannot claim 15 metric-verified videos.","Alan Becker outlier feed empty."],
+  "fallback":"None used."
+}

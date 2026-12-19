@@ -1,0 +1,65 @@
+{
+  "references": [
+    {
+      "id": "O9dyrnjhzUQ",
+      "url": "https://www.youtube.com/watch?v=O9dyrnjhzUQ",
+      "clip": "projects/contents-vault/references/_local_media/O9dyrnjhzUQ_11_13.mp4",
+      "samples": [
+        {
+          "frame": 12,
+          "sha256": "7c0d8325c518064ce51a22723c8ce91a761a9de16ffed8c4cc45694e8ac6dcdc",
+          "observed": "Hàng hai, nhân vật đỏ thu vai và tay ra sau tạo thế nén lực."
+        },
+        {
+          "frame": 18,
+          "sha256": "53fb602e74dd8499b5d2c0e03a1f376f5226cb06f75f261d9c19315ca311f058",
+          "observed": "Tay duỗi chạm cổng, tia lóe vàng bùng tại điểm va chạm."
+        },
+        {
+          "frame": 24,
+          "sha256": "a2fc5a3a4caa5119bd6cb9d15cf859d4ce4c5eaf56e3b78c5ab7f43cc2f842d6",
+          "observed": "Nhân vật đỏ lùi khỏi cổng, dựng thẳng thân và giơ hai tay."
+        },
+        {
+          "frame": 36,
+          "sha256": "9fd14431641cc6174168b7eebf8a315f1be390b33df59e5a64ada67791bb68b2",
+          "observed": "Đòn đánh thứ hai vào cổng kèm tia lửa; hàng một đổi cỡ cảnh."
+        },
+        {
+          "frame": 48,
+          "sha256": "41adc36c86893d6c96c72b3a4393a4c36d3bf60ae18ca7213de2607ce6d2a01a",
+          "observed": "Khung rộng thấy bức tường gai ép sát và khoảng trống trước cổng."
+        }
+      ]
+    },
+    {
+      "id": "iBzLtNUspY0",
+      "url": "https://www.youtube.com/watch?v=iBzLtNUspY0",
+      "clip": "projects/research-vault/alan-becker/iBzLtNUspY0/_local_media/source.mp4",
+      "samples": [
+        {
+          "frame": 24,
+          "sha256": "c2a6a33b53146752348095fbd1492f9189027ec6060a9e95925374462c9ef713",
+          "observed": "Giữ tư thế giương cung căng dây ổn định trước khi bắn."
+        },
+        {
+          "frame": 32,
+          "sha256": "ac116718f3f61fd2a3bdc3df3422561403009f9cc57ed7e0beb71d05a9d1f2d0",
+          "observed": "Camera bắt đầu lia ngang theo hướng bắn qua tán cây."
+        },
+        {
+          "frame": 39,
+          "sha256": "603db67c25d17b705d7452d9fc1772c183ee40ba293dc8ae0ca63dc7c37dcf91",
+          "observed": "Mũi tên bay rõ hướng giữa nền rừng sạch, không bị rối tiền cảnh."
+        }
+      ]
+    }
+  ],
+  "measuredTiming": {
+    "varkyn_10_25": "0 holds / 15 pairs, meanDiff 5.931",
+    "varkyn_34_49": "0 holds / 15 pairs, meanDiff 4.841",
+    "becker_24_39": "1 hold / 15 pairs, meanDiff 23.957"
+  },
+  "unknown": "Không suy ra tiêu cự camera 3D hay tỷ lệ giữ chân khán giả từ các mẫu ngắn.",
+  "status": "OBSERVATIONS_ONLY"
+}

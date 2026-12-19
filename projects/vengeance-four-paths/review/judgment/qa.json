@@ -1,0 +1,123 @@
+{
+  "revision": "b2b24618d0c459794306c27a914f9cbec55175339e5b4fc939f001d461a82687",
+  "strip": "strip.png",
+  "playback": {
+    "observed": false,
+    "status": "pending_studio_1x",
+    "note": "Pending user 1x muted playback review in Remotion Studio localhost"
+  },
+  "motions": [
+    {
+      "start": 255,
+      "joint": "hip",
+      "axis": "x",
+      "values": [
+        495,
+        497.456,
+        502,
+        508.609,
+        518,
+        530.015,
+        548,
+        592
+      ]
+    },
+    {
+      "start": 491,
+      "joint": "hip",
+      "axis": "x",
+      "values": [
+        390,
+        394.312,
+        402,
+        411.926,
+        425,
+        440.624,
+        462,
+        504
+      ]
+    }
+  ],
+  "lessons": {
+    "camera-distance": "5 cu toan canh z=0.58-0.60 (J1, J3, J5, J8, J12) dat share <= 0.55",
+    "action-text": "Judgment giu im lang hoan toan, ke chuyen bang hinh anh va dao cu",
+    "evidence-first": "Strip f256-267 va f664-675 xac minh dap tuong f262, vo kinh f670 va khoa 2 frame",
+    "distinct-scene-progression": "12 canh tach biet qua hem mua, xe canh sat, bang X do, kho cang binh minh, san thuong bao, toa an, xa lim",
+    "upright-intent": "Nguoi cha dung thang hoan toan (goi <=12deg, than <=8deg) o J3 (f306-334) va J12 (f818-872)",
+    "spacing-and-acting": "Hip X tang toc dap tuong f255-262 va dap thung f491-498, tru chan <1px"
+  },
+  "shots": [
+    {
+      "frame": 194,
+      "top": 0.2585,
+      "share": 0.5039,
+      "change": "Người cha bình tĩnh bước vào hẻm mưa né cú vung xà beng của tên #1"
+    },
+    {
+      "frame": 252,
+      "top": 0.1193,
+      "share": 0.8022,
+      "change": "Cha bẻ gãy xà beng f242 rồi đập tên #1 vào tường gạch f262"
+    },
+    {
+      "frame": 307,
+      "top": 0.2376,
+      "share": 0.5339,
+      "change": "Cha ném tên #1 cùng hồ sơ trước xe cảnh sát rồi đứng thẳng bước đi"
+    },
+    {
+      "frame": 373,
+      "top": 0.0188,
+      "share": 0.8806,
+      "change": "Bàn tay đeo găng gạch X đỏ lên ảnh #1, nối dây sang #2 và khoanh #3"
+    },
+    {
+      "frame": 443,
+      "top": 0.3023,
+      "share": 0.4602,
+      "change": "Tên môi giới #2 ôm cặp chạy giữa các thùng hàng; cha nhảy xuống chặn cửa"
+    },
+    {
+      "frame": 504,
+      "top": 0.2288,
+      "share": 0.7131,
+      "change": "Cha đánh tung cặp, đập tên #2 sập thùng gỗ f498 rồi túm cổ ép khai"
+    },
+    {
+      "frame": 559,
+      "top": 0.0274,
+      "share": 0.9322,
+      "change": "Còng tay khóa chặt f556, chớp đèn nhận dạng và gạch X đỏ lên ảnh #2"
+    },
+    {
+      "frame": 614,
+      "top": 0.2651,
+      "share": 0.4973,
+      "change": "Tia sét lóe sáng trên sân thượng khi cha đối mặt tên cầm đầu #3"
+    },
+    {
+      "frame": 677,
+      "top": 0.1206,
+      "share": 0.8248,
+      "change": "Cha gạt đòn f658, đập vỡ kính f670, dí ruy băng đỏ trước mặt tên #3"
+    },
+    {
+      "frame": 737,
+      "top": 0.134,
+      "share": 0.7783,
+      "change": "Cha lôi tên #3 ném ra bậc thềm đồn giữa chớp đèn báo chí"
+    },
+    {
+      "frame": 789,
+      "top": -0.2738,
+      "share": 1.6235,
+      "change": "Cán cân vàng nghiêng xuống và búa tòa án đập mạnh f789 đóng dấu GUILTY"
+    },
+    {
+      "frame": 843,
+      "top": 0.2874,
+      "share": 0.4388,
+      "change": "Song sắt đóng sầm f822 nhốt cả 3 kẻ phạm tội; cha đứng thẳng bình thản"
+    }
+  ]
+}

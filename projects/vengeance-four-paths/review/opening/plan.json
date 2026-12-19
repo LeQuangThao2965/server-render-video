@@ -1,0 +1,203 @@
+{
+  "board": "blueprints/opening-board.svg",
+  "references": [
+    {
+      "id": "O9dyrnjhzUQ",
+      "url": "https://www.youtube.com/watch?v=O9dyrnjhzUQ",
+      "clip": "projects/contents-vault/references/_local_media/O9dyrnjhzUQ_11_13.mp4",
+      "samples": [
+        {
+          "frame": 12,
+          "sha256": "7c0d8325c518064ce51a22723c8ce91a761a9de16ffed8c4cc45694e8ac6dcdc",
+          "observed": "Hàng hai, nhân vật đỏ thu vai và tay ra sau tạo thế nén lực."
+        },
+        {
+          "frame": 18,
+          "sha256": "53fb602e74dd8499b5d2c0e03a1f376f5226cb06f75f261d9c19315ca311f058",
+          "observed": "Tay duỗi chạm cổng, tia lóe vàng bùng tại điểm va chạm."
+        },
+        {
+          "frame": 24,
+          "sha256": "a2fc5a3a4caa5119bd6cb9d15cf859d4ce4c5eaf56e3b78c5ab7f43cc2f842d6",
+          "observed": "Nhân vật đỏ lùi khỏi cổng, dựng thẳng thân và giơ hai tay."
+        },
+        {
+          "frame": 36,
+          "sha256": "9fd14431641cc6174168b7eebf8a315f1be390b33df59e5a64ada67791bb68b2",
+          "observed": "Đòn đánh thứ hai vào cổng kèm tia lửa; hàng một đổi cỡ cảnh."
+        },
+        {
+          "frame": 48,
+          "sha256": "41adc36c86893d6c96c72b3a4393a4c36d3bf60ae18ca7213de2607ce6d2a01a",
+          "observed": "Khung rộng thấy bức tường gai ép sát và khoảng trống trước cổng."
+        }
+      ]
+    },
+    {
+      "id": "iBzLtNUspY0",
+      "url": "https://www.youtube.com/watch?v=iBzLtNUspY0",
+      "clip": "projects/research-vault/alan-becker/iBzLtNUspY0/_local_media/source.mp4",
+      "samples": [
+        {
+          "frame": 24,
+          "sha256": "c2a6a33b53146752348095fbd1492f9189027ec6060a9e95925374462c9ef713",
+          "observed": "Giữ tư thế giương cung căng dây ổn định trước khi bắn."
+        },
+        {
+          "frame": 32,
+          "sha256": "ac116718f3f61fd2a3bdc3df3422561403009f9cc57ed7e0beb71d05a9d1f2d0",
+          "observed": "Camera bắt đầu lia ngang theo hướng bắn qua tán cây."
+        },
+        {
+          "frame": 39,
+          "sha256": "603db67c25d17b705d7452d9fc1772c183ee40ba293dc8ae0ca63dc7c37dcf91",
+          "observed": "Mũi tên bay rõ hướng giữa nền rừng sạch, không bị rối tiền cảnh."
+        }
+      ]
+    }
+  ],
+  "shots": [
+    {
+      "frames": [
+        0,
+        31
+      ],
+      "panel": "O1",
+      "ref": "O9dyrnjhzUQ",
+      "evidence": [
+        12,
+        48
+      ],
+      "framing": "wide",
+      "maxShare": 0.55,
+      "angle": "ngang tầm mắt",
+      "move": "zoom chậm 1.0->1.13",
+      "purpose": "Thấy con phố mưa và người cha quỳ bên ruy băng",
+      "action": "Người cha quỳ giữa phố mưa tìm thấy ruy băng đỏ"
+    },
+    {
+      "frames": [
+        32,
+        67
+      ],
+      "panel": "O2",
+      "ref": "O9dyrnjhzUQ",
+      "evidence": [
+        18,
+        36
+      ],
+      "framing": "insert",
+      "maxShare": 0.65,
+      "angle": "cận bàn tay",
+      "move": "insert 2.41->2.79",
+      "purpose": "Nhấn mạnh bàn tay run chạm ruy băng đỏ",
+      "action": "Bàn tay vươn tới chạm dải ruy băng trên mặt đường"
+    },
+    {
+      "frames": [
+        68,
+        89
+      ],
+      "panel": "O3",
+      "ref": "iBzLtNUspY0",
+      "evidence": [
+        24,
+        32
+      ],
+      "framing": "medium",
+      "maxShare": 0.55,
+      "angle": "ngang tầm hông",
+      "move": "lùi nhẹ 1.21->1.0",
+      "purpose": "Lộ mặt đồng hồ phản chiếu dưới vũng nước",
+      "action": "Ánh sáng lạnh thu lại quanh vũng nước đồng hồ"
+    },
+    {
+      "frames": [
+        90,
+        114
+      ],
+      "panel": "O4",
+      "ref": "O9dyrnjhzUQ",
+      "evidence": [
+        12,
+        24
+      ],
+      "framing": "medium",
+      "maxShare": 0.55,
+      "angle": "ngang tầm vai",
+      "move": "tĩnh",
+      "purpose": "Cúp điện chuyển tông đỏ và người cha đứng dậy",
+      "action": "Đèn đường tắt, người cha đứng thẳng trong ánh đỏ"
+    },
+    {
+      "frames": [
+        115,
+        139
+      ],
+      "panel": "O5",
+      "ref": "O9dyrnjhzUQ",
+      "evidence": [
+        18,
+        24
+      ],
+      "framing": "medium",
+      "maxShare": 0.6,
+      "angle": "chính diện",
+      "move": "tĩnh",
+      "purpose": "Bóng Witness hiện sau lưng khi chớp lóe",
+      "action": "Chớp đỏ bùng sáng, bóng Witness mở mắt sau lưng"
+    },
+    {
+      "frames": [
+        140,
+        164
+      ],
+      "panel": "O6",
+      "ref": "iBzLtNUspY0",
+      "evidence": [
+        32,
+        39
+      ],
+      "framing": "wide",
+      "maxShare": 0.5,
+      "angle": "toàn cảnh 4 hàng",
+      "move": "chia 4 hàng",
+      "purpose": "Tách thành 4 thực tại song song",
+      "action": "Khung hình nứt thành 4 hàng Wrath, Judgment, Haunting, Ascension"
+    }
+  ],
+  "apply": {
+    "camera-distance": {
+      "frame": 0,
+      "change": "Mở toàn cảnh con phố mưa thấy rõ khoảng cách tới ruy băng"
+    },
+    "action-text": {
+      "frame": 90,
+      "change": "Xóa câu His shadow rose first để đoạn f90-148 câm hoàn toàn"
+    },
+    "evidence-first": {
+      "frame": 32,
+      "change": "Đối chiếu insert bàn tay với mẫu chạm điểm f18 và giương cung f24"
+    },
+    "upright-intent": {
+      "frame": 115,
+      "change": "Người cha đứng thẳng sau khi đèn tắt f90-139"
+    },
+    "spacing-and-acting": {
+      "frame": 92,
+      "change": "Nhịp đứng dậy f92-139 có gia tốc rõ thay vì trôi đều"
+    }
+  },
+  "captions": [
+    {
+      "text": "They took his daughter.",
+      "purpose": "offscreen-context",
+      "lostWithout": "Khán giả không biết dải ruy băng thuộc về con gái bị bắt cóc."
+    },
+    {
+      "text": "He found only her ribbon.",
+      "purpose": "offscreen-context",
+      "lostWithout": "Làm rõ manh mối duy nhất còn lại là dải ruy băng đỏ."
+    }
+  ]
+}

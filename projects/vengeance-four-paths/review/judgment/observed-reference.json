@@ -1,0 +1,60 @@
+{
+  "references": [
+    {
+      "id": "QCZjNqtnGmM",
+      "url": "https://www.youtube.com/watch?v=QCZjNqtnGmM",
+      "clip": "projects/research-vault/alan-becker/QCZjNqtnGmM/_local_media/source.mp4",
+      "samples": [
+        {
+          "frame": 955,
+          "sha256": "2b15f55e3c71d615178d1963ed52648244ab04eefa56a01b291b7453c758432a",
+          "observed": "Toàn cảnh rộng thấy nhân vật đứng thẳng đối diện kẻ ngã văng ra đất."
+        },
+        {
+          "frame": 964,
+          "sha256": "5af30f179ad96ed5a6bd33308eccce9f88f9f55852072919366736ed4fc2a870",
+          "observed": "Khoảng trống lớn giữa hai nhân vật nhấn mạnh sự thất thế."
+        },
+        {
+          "frame": 1038,
+          "sha256": "e8f9cf157d3b210a2fcc74f64b06464f5645c11b7b57272e48a890521797c456",
+          "observed": "Nhân vật bước vào khung hình với dáng vai thẳng điềm tĩnh."
+        },
+        {
+          "frame": 1245,
+          "sha256": "097def781178b5158ec024b36ecad83f4365cd18216460c0a51d29fdf3e034e4",
+          "observed": "Khung rộng đối mặt tĩnh: người đứng thẳng bên phải đối diện kẻ gục bên trái."
+        }
+      ]
+    },
+    {
+      "id": "O9dyrnjhzUQ",
+      "url": "https://www.youtube.com/watch?v=O9dyrnjhzUQ",
+      "clip": "projects/contents-vault/references/_local_media/O9dyrnjhzUQ_11_13.mp4",
+      "samples": [
+        {
+          "frame": 12,
+          "sha256": "7c0d8325c518064ce51a22723c8ce91a761a9de16ffed8c4cc45694e8ac6dcdc",
+          "observed": "Hàng ba (DISCIPLINE xanh) giữ thế thủ ổn định giữa các nhịp cắt."
+        },
+        {
+          "frame": 18,
+          "sha256": "53fb602e74dd8499b5d2c0e03a1f376f5226cb06f75f261d9c19315ca311f058",
+          "observed": "Hàng hai chạm điểm dứt khoát tại f18."
+        },
+        {
+          "frame": 24,
+          "sha256": "a2fc5a3a4caa5119bd6cb9d15cf859d4ce4c5eaf56e3b78c5ab7f43cc2f842d6",
+          "observed": "Thân dựng thẳng sau nhịp va chạm."
+        }
+      ]
+    }
+  ],
+  "measuredTiming": {
+    "ava_950_965": "15 holds / 15 pairs, meanDiff 0.23",
+    "ava_1030_1045": "7 holds / 15 pairs, meanDiff 1.355",
+    "ava_1240_1255": "15 holds / 15 pairs, meanDiff 0.004"
+  },
+  "unknown": "Không suy ra tiêu cự camera 3D hay tỷ lệ giữ chân khán giả từ các mẫu ngắn.",
+  "status": "OBSERVATIONS_ONLY"
+}

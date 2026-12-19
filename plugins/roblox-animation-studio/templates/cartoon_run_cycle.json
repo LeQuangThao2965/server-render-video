@@ -1,0 +1,80 @@
+{
+  "name": "cartoon_run_cycle",
+  "rig_type": "R6",
+  "fps": 30,
+  "duration_frames": 24,
+  "loop": true,
+  "description": "Exaggerated cartoonish R6 run cycle with forward lean, snappy arm/leg swing, and volume-preserving squash-and-stretch on contact/passing.",
+  "keyframes": [
+    {
+      "frame": 0,
+      "interpolation": "BEZIER",
+      "label": "Right Contact",
+      "bones": {
+        "HumanoidRootPart": { "location": [0.0, 0.0, -0.15], "rotation_deg": [0.0, 0.0, 0.0], "scale": [1.06, 1.06, 0.89] },
+        "Torso": { "location": [0.0, 0.0, 0.0], "rotation_deg": [18.0, 0.0, -10.0], "scale": [1.0, 1.0, 1.0] },
+        "Head": { "location": [0.0, 0.0, 0.0], "rotation_deg": [-10.0, 0.0, 8.0], "scale": [1.0, 1.0, 1.0] },
+        "Left Arm": { "location": [0.0, 0.0, 0.0], "rotation_deg": [-65.0, 0.0, -8.0], "scale": [1.0, 1.0, 1.0] },
+        "Right Arm": { "location": [0.0, 0.0, 0.0], "rotation_deg": [55.0, 0.0, 8.0], "scale": [1.0, 1.0, 1.0] },
+        "Left Leg": { "location": [0.0, 0.0, 0.0], "rotation_deg": [50.0, 0.0, 0.0], "scale": [1.0, 1.0, 1.0] },
+        "Right Leg": { "location": [0.0, 0.0, 0.0], "rotation_deg": [-55.0, 0.0, 0.0], "scale": [1.0, 1.0, 1.0] }
+      }
+    },
+    {
+      "frame": 6,
+      "interpolation": "BEZIER",
+      "label": "Right Passing / Push-off",
+      "bones": {
+        "HumanoidRootPart": { "location": [0.0, 0.0, 0.25], "rotation_deg": [0.0, 0.0, 0.0], "scale": [0.92, 0.92, 1.18] },
+        "Torso": { "location": [0.0, 0.0, 0.0], "rotation_deg": [24.0, 0.0, 0.0], "scale": [1.0, 1.0, 1.0] },
+        "Head": { "location": [0.0, 0.0, 0.0], "rotation_deg": [-14.0, 0.0, 0.0], "scale": [1.0, 1.0, 1.0] },
+        "Left Arm": { "location": [0.0, 0.0, 0.0], "rotation_deg": [10.0, 0.0, -5.0], "scale": [1.0, 1.0, 1.0] },
+        "Right Arm": { "location": [0.0, 0.0, 0.0], "rotation_deg": [-10.0, 0.0, 5.0], "scale": [1.0, 1.0, 1.0] },
+        "Left Leg": { "location": [0.0, 0.0, 0.0], "rotation_deg": [-25.0, 0.0, 0.0], "scale": [1.0, 1.0, 1.0] },
+        "Right Leg": { "location": [0.0, 0.0, 0.0], "rotation_deg": [20.0, 0.0, 0.0], "scale": [1.0, 1.0, 1.0] }
+      }
+    },
+    {
+      "frame": 12,
+      "interpolation": "BEZIER",
+      "label": "Left Contact",
+      "bones": {
+        "HumanoidRootPart": { "location": [0.0, 0.0, -0.15], "rotation_deg": [0.0, 0.0, 0.0], "scale": [1.06, 1.06, 0.89] },
+        "Torso": { "location": [0.0, 0.0, 0.0], "rotation_deg": [18.0, 0.0, 10.0], "scale": [1.0, 1.0, 1.0] },
+        "Head": { "location": [0.0, 0.0, 0.0], "rotation_deg": [-10.0, 0.0, -8.0], "scale": [1.0, 1.0, 1.0] },
+        "Left Arm": { "location": [0.0, 0.0, 0.0], "rotation_deg": [55.0, 0.0, -8.0], "scale": [1.0, 1.0, 1.0] },
+        "Right Arm": { "location": [0.0, 0.0, 0.0], "rotation_deg": [-65.0, 0.0, 8.0], "scale": [1.0, 1.0, 1.0] },
+        "Left Leg": { "location": [0.0, 0.0, 0.0], "rotation_deg": [-55.0, 0.0, 0.0], "scale": [1.0, 1.0, 1.0] },
+        "Right Leg": { "location": [0.0, 0.0, 0.0], "rotation_deg": [50.0, 0.0, 0.0], "scale": [1.0, 1.0, 1.0] }
+      }
+    },
+    {
+      "frame": 18,
+      "interpolation": "BEZIER",
+      "label": "Left Passing / Push-off",
+      "bones": {
+        "HumanoidRootPart": { "location": [0.0, 0.0, 0.25], "rotation_deg": [0.0, 0.0, 0.0], "scale": [0.92, 0.92, 1.18] },
+        "Torso": { "location": [0.0, 0.0, 0.0], "rotation_deg": [24.0, 0.0, 0.0], "scale": [1.0, 1.0, 1.0] },
+        "Head": { "location": [0.0, 0.0, 0.0], "rotation_deg": [-14.0, 0.0, 0.0], "scale": [1.0, 1.0, 1.0] },
+        "Left Arm": { "location": [0.0, 0.0, 0.0], "rotation_deg": [-10.0, 0.0, -5.0], "scale": [1.0, 1.0, 1.0] },
+        "Right Arm": { "location": [0.0, 0.0, 0.0], "rotation_deg": [10.0, 0.0, 5.0], "scale": [1.0, 1.0, 1.0] },
+        "Left Leg": { "location": [0.0, 0.0, 0.0], "rotation_deg": [20.0, 0.0, 0.0], "scale": [1.0, 1.0, 1.0] },
+        "Right Leg": { "location": [0.0, 0.0, 0.0], "rotation_deg": [-25.0, 0.0, 0.0], "scale": [1.0, 1.0, 1.0] }
+      }
+    },
+    {
+      "frame": 24,
+      "interpolation": "BEZIER",
+      "label": "Loop End",
+      "bones": {
+        "HumanoidRootPart": { "location": [0.0, 0.0, -0.15], "rotation_deg": [0.0, 0.0, 0.0], "scale": [1.06, 1.06, 0.89] },
+        "Torso": { "location": [0.0, 0.0, 0.0], "rotation_deg": [18.0, 0.0, -10.0], "scale": [1.0, 1.0, 1.0] },
+        "Head": { "location": [0.0, 0.0, 0.0], "rotation_deg": [-10.0, 0.0, 8.0], "scale": [1.0, 1.0, 1.0] },
+        "Left Arm": { "location": [0.0, 0.0, 0.0], "rotation_deg": [-65.0, 0.0, -8.0], "scale": [1.0, 1.0, 1.0] },
+        "Right Arm": { "location": [0.0, 0.0, 0.0], "rotation_deg": [55.0, 0.0, 8.0], "scale": [1.0, 1.0, 1.0] },
+        "Left Leg": { "location": [0.0, 0.0, 0.0], "rotation_deg": [50.0, 0.0, 0.0], "scale": [1.0, 1.0, 1.0] },
+        "Right Leg": { "location": [0.0, 0.0, 0.0], "rotation_deg": [-55.0, 0.0, 0.0], "scale": [1.0, 1.0, 1.0] }
+      }
+    }
+  ]
+}

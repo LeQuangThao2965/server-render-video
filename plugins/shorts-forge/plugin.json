@@ -1,0 +1,13 @@
+{
+  "name": "shorts-forge",
+  "displayName": "Shorts Forge",
+  "version": "1.1.0",
+  "description": "100% free end-to-end YouTube Shorts factory: tube-pulse & search_web trend research, viral storytelling, edge_tts voiceovers, deterministic 30fps Remotion code, beat-synced audio, and zero-local-render GitHub Actions SSR.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Scout 15-30 trending YouTube Shorts ideas in my niche, filter to 5, and pick the #1 winner.",
+    "Build a 9:16 30fps Remotion Short from our approved storyboard and beat_grid.json.",
+    "Audit our latest Short composition for YouTube Shorts safe zones, pacing, and anti-slop quality."
+  ],
+  "disabled": false
+}

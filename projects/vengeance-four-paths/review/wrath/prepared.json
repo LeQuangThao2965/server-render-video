@@ -1,0 +1,19 @@
+{
+  "scope": "wrath",
+  "lessons": "48118b6f93c9747c78bc39385a771e20682e840b31554e4bb25dba0e7d566a0c",
+  "plan": "4618aec0972f7a678a795159b5d4f6a0b5ffacd4c4dd06d723036f22026b3167",
+  "environment": "b62c51e11a98d8a491fb4723855510c1f8445cf0edfdce309a9749eb86c68182",
+  "beats": "853dd741c0469d62b85245da7e6f87b03278cc92f3b8dc6235a66c070a980f50",
+  "files": {
+    "projects/vengeance-four-paths/blueprints/references/wet-street.jpg": "8925a8970e705165d7b30d043dca64c92e417bcbaa562974880e7d8004b85afa",
+    "projects/vengeance-four-paths/blueprints/references/reflection.jpg": "180007e87c041a987a6b4691fdba8f5ad482acd76d9a775cbb9daaa729929adf",
+    "blueprints/wrath-board.svg": "9eb7aa9ebbaa923aaa8f065d427fa2e01bf01a5d7b780866a345742caa56886f",
+    "projects/contents-vault/references/_local_media/O9dyrnjhzUQ_11_13.mp4": "3341fedae589e8f2442ba2826bb32777cd178ed078ea0456c50357ae73053e2c",
+    "projects/research-vault/alan-becker/iBzLtNUspY0/_local_media/source.mp4": "e2a75f7f1140239427cd77b8374f422a1ab46c1efe0a637e7a51af4b55b25a33"
+  },
+  "config": "1d0a5d9b57a04c7001f2e03cb0ebd1869a559ff19ac2365fbbe50f91c0b262e9",
+  "_meta": {
+    "preparedAt": "2026-12-17T17:04:41Z",
+    "preEditSourceRevision": "c7f649ff27216c955c7c6f6f4a529ef6781960d114336e8a6ac1c0798b979af3"
+  }
+}

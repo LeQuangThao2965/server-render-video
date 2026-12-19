@@ -1,0 +1,133 @@
+{
+  "id": 1,
+  "slug": "kitchen-track",
+  "title": "The Kitchen Track",
+  "headline": "She Wanted Her Voice Taken Off Her First Song",
+  "pitch": "A singer asks her brother for the one track they muted on her first demo.",
+  "hook": "Two greasy saucepan lids crash together behind a girl trying very hard to look like a pop star.",
+  "story": "At fourteen, Inez recorded a love song in our kitchen. She wore one of my earrings and a pair of sunglasses with the sticker still on.\n\nDad was on dishes. He came in early on the chorus with two pan lids. She fired him. He asked if the band would at least cover his bus fare.\n\nI’d left a second mic by the sink to catch the rain. I took Dad out of the mix and gave her the clean version. She played it forty times on the way to school.\n\nLast week, after we buried him, she came round with my old hard drive.\n\n“Can you take me out this time?”\n\nWe sat on the carpet and listened to a man wash up. A fork fell in the sink. He swore a little. Then, in the eight bars where Inez used to sing, we heard him counting under his breath.\n\nHe’d been trying so hard to come in at the right time.\n\n“Play it again,” she said.\n\nInez put on the headphones and sang the chorus one beat early.\n\nThis time they came in together.",
+  "endNote": "Keep the duet small. One sung vowel and a crooked crash of lids are enough.",
+  "score": "A homemade keyboard shuffle. Let the cutlery take over the rhythm. Use a new vocal melody.",
+  "beats": [
+    {
+      "startFrame": 0,
+      "endFrame": 60,
+      "startSec": 0,
+      "endSec": 2,
+      "shot": "Tight two-shot",
+      "action": "Dad crashes two lids behind teenage Inez. She yanks off her star-shaped shades.",
+      "dialogue": "Inez: Dad. You’re fired.",
+      "sound": "Two lids, one beat early.",
+      "screenText": ""
+    },
+    {
+      "startFrame": 60,
+      "endFrame": 150,
+      "startSec": 2,
+      "endSec": 5,
+      "shot": "Slide past the sink",
+      "action": "Reveal a second mic catching rain at the open window. Dad bows to it in rubber gloves.",
+      "dialogue": "Dad: Do I get bus fare?",
+      "sound": "Rain, a badly stifled laugh.",
+      "screenText": ""
+    },
+    {
+      "startFrame": 150,
+      "endFrame": 300,
+      "startSec": 5,
+      "endSec": 10,
+      "shot": "Over her brother’s shoulder",
+      "action": "Her brother mutes the sink track. Dad keeps performing in the glass behind the two waveforms.",
+      "dialogue": "Inez: From the top. Just me.",
+      "sound": "The kitchen drops out. A young voice floats clear.",
+      "screenText": "INEZ  /  KITCHEN"
+    },
+    {
+      "startFrame": 300,
+      "endFrame": 420,
+      "startSec": 10,
+      "endSec": 14,
+      "shot": "Match cut on an earring",
+      "action": "One earring spins in a car mirror as she sings along. Cut to the same earring against a grown woman’s black collar.",
+      "dialogue": "",
+      "sound": "A bright, homemade refrain cuts short.",
+      "screenText": ""
+    },
+    {
+      "startFrame": 420,
+      "endFrame": 600,
+      "startSec": 14,
+      "endSec": 20,
+      "shot": "Waist high, follow the drive",
+      "action": "Inez sets a battered hard drive beside her brother’s keyboard. A funeral card shows Dad grinning in those sunglasses.",
+      "dialogue": "Inez: Did you keep the other one?",
+      "sound": "A chair rolls back. Drive spins up.",
+      "screenText": "In memory of Dad"
+    },
+    {
+      "startFrame": 600,
+      "endFrame": 720,
+      "startSec": 20,
+      "endSec": 24,
+      "shot": "Close on the mute switch",
+      "action": "His cursor finds KITCHEN. Her finger guides him up one row.",
+      "dialogue": "Inez: Can you take me out this time?",
+      "sound": "Click.",
+      "screenText": ""
+    },
+    {
+      "startFrame": 720,
+      "endFrame": 900,
+      "startSec": 24,
+      "endSec": 30,
+      "shot": "Static wide, floor level",
+      "action": "The siblings sit shoulder to shoulder on the carpet. A fork drops on the recording. They both wince at the same instant.",
+      "dialogue": "Dad: [distant] Oh, for the love of…",
+      "sound": "Running tap. Fork on enamel. A small breath from Inez.",
+      "screenText": ""
+    },
+    {
+      "startFrame": 900,
+      "endFrame": 1080,
+      "startSec": 30,
+      "endSec": 36,
+      "shot": "Push in with each number",
+      "action": "In the old kitchen, Dad watches his daughter through the gap between two hanging pans. His lips are moving.",
+      "dialogue": "Dad: [whispering] One, two… three—\nInez: Play it again.",
+      "sound": "One rubber glove squeaks on the handle.",
+      "screenText": ""
+    },
+    {
+      "startFrame": 1080,
+      "endFrame": 1230,
+      "startSec": 36,
+      "endSec": 41,
+      "shot": "Split the years at the microphone",
+      "action": "Adult Inez inhales a beat sooner this time. In the old kitchen Dad’s elbows rise on three. She sings straight into his crash.",
+      "dialogue": "",
+      "sound": "Her live voice and Dad’s recorded lids land on three. The keyboard arrives a beat later.",
+      "screenText": ""
+    },
+    {
+      "startFrame": 1230,
+      "endFrame": 1350,
+      "startSec": 41,
+      "endSec": 45,
+      "shot": "Hold on the brother",
+      "action": "He reaches to stop the track. Inez folds her hand over his. The rain keeps going.",
+      "dialogue": "",
+      "sound": "Let the note die. Leave the kitchen audible.",
+      "screenText": ""
+    }
+  ],
+  "group": "Sad",
+  "format": "Last Second Twist · narrative variation",
+  "fps": 30,
+  "durationFrames": 1350,
+  "durationSeconds": 45,
+  "canvas": [
+    1080,
+    1920
+  ],
+  "timing": "Planned edit, end frame exclusive. Subtitle speech verbatim without speaker labels. Screen text is separate."
+}

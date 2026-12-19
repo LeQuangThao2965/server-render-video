@@ -1,0 +1,323 @@
+{
+  "board": "blueprints/judgment-board.svg",
+  "references": [
+    {
+      "id": "QCZjNqtnGmM",
+      "url": "https://www.youtube.com/watch?v=QCZjNqtnGmM",
+      "clip": "projects/research-vault/alan-becker/QCZjNqtnGmM/_local_media/source.mp4",
+      "samples": [
+        {
+          "frame": 955,
+          "sha256": "2b15f55e3c71d615178d1963ed52648244ab04eefa56a01b291b7453c758432a",
+          "observed": "Toàn cảnh rộng thấy nhân vật đứng thẳng đối diện kẻ ngã văng ra đất."
+        },
+        {
+          "frame": 964,
+          "sha256": "5af30f179ad96ed5a6bd33308eccce9f88f9f55852072919366736ed4fc2a870",
+          "observed": "Khoảng trống lớn giữa hai nhân vật nhấn mạnh sự thất thế."
+        },
+        {
+          "frame": 1038,
+          "sha256": "e8f9cf157d3b210a2fcc74f64b06464f5645c11b7b57272e48a890521797c456",
+          "observed": "Nhân vật bước vào khung hình với dáng vai thẳng điềm tĩnh."
+        },
+        {
+          "frame": 1245,
+          "sha256": "097def781178b5158ec024b36ecad83f4365cd18216460c0a51d29fdf3e034e4",
+          "observed": "Khung rộng đối mặt tĩnh: người đứng thẳng bên phải đối diện kẻ gục bên trái."
+        }
+      ]
+    },
+    {
+      "id": "O9dyrnjhzUQ",
+      "url": "https://www.youtube.com/watch?v=O9dyrnjhzUQ",
+      "clip": "projects/contents-vault/references/_local_media/O9dyrnjhzUQ_11_13.mp4",
+      "samples": [
+        {
+          "frame": 12,
+          "sha256": "7c0d8325c518064ce51a22723c8ce91a761a9de16ffed8c4cc45694e8ac6dcdc",
+          "observed": "Hàng ba (DISCIPLINE xanh) giữ thế thủ ổn định giữa các nhịp cắt."
+        },
+        {
+          "frame": 18,
+          "sha256": "53fb602e74dd8499b5d2c0e03a1f376f5226cb06f75f261d9c19315ca311f058",
+          "observed": "Hàng hai chạm điểm dứt khoát tại f18."
+        },
+        {
+          "frame": 24,
+          "sha256": "a2fc5a3a4caa5119bd6cb9d15cf859d4ce4c5eaf56e3b78c5ab7f43cc2f842d6",
+          "observed": "Thân dựng thẳng sau nhịp va chạm."
+        }
+      ]
+    }
+  ],
+  "shots": [
+    {
+      "frames": [
+        165,
+        224
+      ],
+      "panel": "J1",
+      "ref": "QCZjNqtnGmM",
+      "evidence": [
+        955,
+        1245
+      ],
+      "framing": "wide",
+      "maxShare": 0.55,
+      "poseIntent": "action",
+      "angle": "toàn cảnh hẻm mưa đêm 1",
+      "move": "tĩnh toàn cảnh z=0.58",
+      "purpose": "Thấy toàn bộ con hẻm và tên tay chân cầm xà beng chặn đường",
+      "action": "Người cha bình tĩnh bước vào hẻm mưa né cú vung xà beng của tên #1"
+    },
+    {
+      "frames": [
+        225,
+        279
+      ],
+      "panel": "J2",
+      "ref": "QCZjNqtnGmM",
+      "evidence": [
+        955,
+        1245
+      ],
+      "framing": "medium",
+      "maxShare": 0.98,
+      "poseIntent": "action",
+      "angle": "ngang hông góc tường",
+      "move": "tĩnh 0.92",
+      "purpose": "Thấy cú bẻ gãy xà beng và đập mặt vào tường gạch nứt toác",
+      "action": "Cha bẻ gãy xà beng f242 rồi đập tên #1 vào tường gạch f262"
+    },
+    {
+      "frames": [
+        280,
+        334
+      ],
+      "panel": "J3",
+      "ref": "QCZjNqtnGmM",
+      "evidence": [
+        955,
+        1245
+      ],
+      "framing": "wide",
+      "maxShare": 0.55,
+      "poseIntent": "upright",
+      "angle": "toàn cảnh lề đường xe cảnh sát",
+      "move": "tĩnh toàn cảnh z=0.60",
+      "purpose": "Thấy xe cảnh sát nháy đèn xanh-đỏ và cha đứng thẳng bỏ đi",
+      "action": "Cha ném tên #1 cùng hồ sơ trước xe cảnh sát rồi đứng thẳng bước đi"
+    },
+    {
+      "frames": [
+        335,
+        412
+      ],
+      "panel": "J4",
+      "ref": "O9dyrnjhzUQ",
+      "evidence": [
+        12,
+        24
+      ],
+      "framing": "insert",
+      "maxShare": 2.0,
+      "poseIntent": "action",
+      "angle": "cận bảng điều tra ánh vàng",
+      "move": "tĩnh 1.0",
+      "purpose": "Diễn tả thời gian trôi qua: gạch chéo đỏ tên #1 và nối dây tới #2, #3",
+      "action": "Bàn tay đeo găng gạch X đỏ lên ảnh #1, nối dây sang #2 và khoanh #3"
+    },
+    {
+      "frames": [
+        413,
+        474
+      ],
+      "panel": "J5",
+      "ref": "QCZjNqtnGmM",
+      "evidence": [
+        955,
+        1245
+      ],
+      "framing": "wide",
+      "maxShare": 0.55,
+      "poseIntent": "action",
+      "angle": "toàn cảnh kho cảng bình minh",
+      "move": "tĩnh toàn cảnh z=0.58",
+      "purpose": "Đổi sang ban ngày tại kho cảng, thấy kẻ #2 ôm cặp chạy trốn",
+      "action": "Tên môi giới #2 ôm cặp chạy giữa các thùng hàng; cha nhảy xuống chặn cửa"
+    },
+    {
+      "frames": [
+        475,
+        534
+      ],
+      "panel": "J6",
+      "ref": "QCZjNqtnGmM",
+      "evidence": [
+        955,
+        1245
+      ],
+      "framing": "medium",
+      "maxShare": 0.98,
+      "poseIntent": "action",
+      "angle": "ngang hông dưới cẩu hàng",
+      "move": "tĩnh 0.94",
+      "purpose": "Thấy đòn đập vỡ thùng gỗ và ép tên #2 khai ra kẻ cầm đầu",
+      "action": "Cha đánh tung cặp, đập tên #2 sập thùng gỗ f498 rồi túm cổ ép khai"
+    },
+    {
+      "frames": [
+        535,
+        584
+      ],
+      "panel": "J7",
+      "ref": "O9dyrnjhzUQ",
+      "evidence": [
+        12,
+        24
+      ],
+      "framing": "close",
+      "maxShare": 2.0,
+      "poseIntent": "action",
+      "angle": "cận phòng chụp nhận dạng",
+      "move": "tĩnh 1.0",
+      "purpose": "Khóa còng tay bạc, chớp ảnh nhận dạng và gạch X đỏ thứ 2",
+      "action": "Còng tay khóa chặt f556, chớp đèn nhận dạng và gạch X đỏ lên ảnh #2"
+    },
+    {
+      "frames": [
+        585,
+        644
+      ],
+      "panel": "J8",
+      "ref": "QCZjNqtnGmM",
+      "evidence": [
+        955,
+        1245
+      ],
+      "framing": "wide",
+      "maxShare": 0.55,
+      "poseIntent": "action",
+      "angle": "toàn cảnh sân thượng đêm giông",
+      "move": "tĩnh toàn cảnh z=0.58",
+      "purpose": "Đổi sang đêm giông sân thượng đối mặt tên cầm đầu #3 cao lớn",
+      "action": "Tia sét lóe sáng trên sân thượng khi cha đối mặt tên cầm đầu #3"
+    },
+    {
+      "frames": [
+        645,
+        709
+      ],
+      "panel": "J9",
+      "ref": "QCZjNqtnGmM",
+      "evidence": [
+        955,
+        1245
+      ],
+      "framing": "medium",
+      "maxShare": 0.98,
+      "poseIntent": "action",
+      "angle": "ngang vai mép kính",
+      "move": "tĩnh 0.96",
+      "purpose": "Đánh vỡ kính lan can, treo tên cầm đầu ngoài mép vực nhưng không giết",
+      "action": "Cha gạt đòn f658, đập vỡ kính f670, dí ruy băng đỏ trước mặt tên #3"
+    },
+    {
+      "frames": [
+        710,
+        764
+      ],
+      "panel": "J10",
+      "ref": "QCZjNqtnGmM",
+      "evidence": [
+        955,
+        1245
+      ],
+      "framing": "medium",
+      "maxShare": 0.98,
+      "poseIntent": "action",
+      "angle": "ngang hông bậc thềm đồn",
+      "move": "tĩnh 0.90",
+      "purpose": "Lôi tên cầm đầu ra giữa ánh đèn cảnh sát và đèn flash báo chí",
+      "action": "Cha lôi tên #3 ném ra bậc thềm đồn giữa chớp đèn báo chí"
+    },
+    {
+      "frames": [
+        765,
+        813
+      ],
+      "panel": "J11",
+      "ref": "O9dyrnjhzUQ",
+      "evidence": [
+        12,
+        24
+      ],
+      "framing": "insert",
+      "maxShare": 2.0,
+      "poseIntent": "action",
+      "angle": "cận bục tòa án",
+      "move": "đẩy 1.75",
+      "purpose": "Búa thẩm phán giáng xuống cán cân vàng đóng án khép tội",
+      "action": "Cán cân vàng nghiêng xuống và búa tòa án đập mạnh f789 đóng dấu GUILTY"
+    },
+    {
+      "frames": [
+        814,
+        872
+      ],
+      "panel": "J12",
+      "ref": "QCZjNqtnGmM",
+      "evidence": [
+        955,
+        1245
+      ],
+      "framing": "wide",
+      "maxShare": 0.55,
+      "poseIntent": "upright",
+      "angle": "toàn cảnh hành lang xà lim",
+      "move": "tĩnh toàn cảnh z=0.58",
+      "purpose": "Song sắt đóng sầm nhốt cả 3 tên, cha đứng thẳng bên ngoài",
+      "action": "Song sắt đóng sầm f822 nhốt cả 3 kẻ phạm tội; cha đứng thẳng bình thản"
+    }
+  ],
+  "apply": {
+    "camera-distance": {
+      "frame": 165,
+      "change": "Đặt 5 cú toàn cảnh rộng z=0.58-0.60 (J1, J3, J5, J8, J12) đổi địa điểm rõ ràng"
+    },
+    "action-text": {
+      "frame": 165,
+      "change": "Không dùng phụ đề giải thích hành động; kể chuyện hoàn toàn bằng hình và đạo cụ"
+    },
+    "evidence-first": {
+      "frame": 814,
+      "change": "Áp dụng đối lập đứng thẳng vs kẻ gục ngã từ AvA 14 f955 và f1245"
+    },
+    "distinct-scene-progression": {
+      "frame": 335,
+      "change": "Thiết kế 12 cảnh tách biệt qua đêm mưa, xe cảnh sát, bảng X đỏ, kho cảng bình minh, sân thượng bão, tòa án, xà lim"
+    },
+    "upright-intent": {
+      "frame": 814,
+      "change": "Người cha đứng thẳng gối (<=12deg) ở J3 (f305-334) và J12 (f818-872)"
+    },
+    "spacing-and-acting": {
+      "frame": 262,
+      "change": "Tăng tốc lao đập tường f255-262, đập thùng f491-498 và khóa 2 frame va chạm"
+    },
+    "facing-arm-ik-mirror": {
+      "frame": 165,
+      "change": "Enable localHands: true in choreography.ts actor() so arm targets and elbowDir mirror with facing."
+    },
+    "real-scale-art-plates": {
+      "frame": 240,
+      "change": "Use Nano Banana 2D anime background plates at human scale and disable wet floor reflection on J3."
+    },
+    "independent-1x1-visual-critic": {
+      "frame": 165,
+      "change": "Run independent model:pro shorts-visual-critic on 9 full-res 1:1 PNGs."
+    }
+  },
+  "captions": []
+}

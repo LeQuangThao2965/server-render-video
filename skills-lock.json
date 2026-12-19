@@ -1,0 +1,121 @@
+{
+  "skills": {
+    "3d-spatial": {
+      "commit": "83597134ba8ff59838270f94d7ac7282ffa3b54d",
+      "computedHash": "17bd8a51820243cbfd7392fde77f563a3e38d373f711a2cdf49a4c239caff1ff",
+      "skillPath": "skills/01-by-domain/3d-spatial/SKILL.md",
+      "source": "dylantarre/animation-principles",
+      "sourceType": "github"
+    },
+    "environment-artist": {
+      "commit": "7b6c2b12b00c9774d4e504f785db32ce9761f250",
+      "computedHash": "98fe3c3e72ba29f5f7169f738331f1cddc746f863bd0e715fcfdd2bab2d5853b",
+      "skillPath": ".claude/skills/environment-artist/SKILL.md",
+      "source": "arjun988/blender-skills",
+      "sourceType": "github"
+    },
+    "rea-video": {
+      "commit": "951275620a906f2aa16bd071af1c50aecc89be0d",
+      "computedHash": "d0c8be1eeb4cd3280e3a1fbbdcc919e959c4d3b5b4c7a2e08b7f30473bcd7e24",
+      "installMode": "copy",
+      "skillPath": "skills/rea-video/SKILL.md",
+      "source": "juneyaooo/rea-video",
+      "sourceType": "github"
+    },
+    "rigging": {
+      "commit": "7b6c2b12b00c9774d4e504f785db32ce9761f250",
+      "computedHash": "40076496e897685d2c394a34058e12e60eed244d4de783120ec914353df74971",
+      "skillPath": ".claude/skills/rigging/SKILL.md",
+      "source": "arjun988/blender-skills",
+      "sourceType": "github"
+    },
+    "roblox-animation": {
+      "commit": "dd9a1daa24519385a028c28784d264f1e92bd10a",
+      "computedHash": "71c3786ac65164d2fef04a35bfa1132e43db3956574eeceb531139158bc6e93b",
+      "skillPath": "roblox-animation/SKILL.md",
+      "source": "nonlooped/roblox-suite",
+      "sourceType": "github"
+    },
+    "shot-director": {
+      "commit": "5a0648779a523bf5dca14e78699e98146ffe4fe9",
+      "computedHash": "35ef0498e833d19a95bd7af2497a8f234a6fee811fb6e6d73fdbba1f4a7c4674",
+      "installMode": "copy",
+      "skillPath": "skills/shot-director/SKILL.md",
+      "source": "joshpocock/shot-director",
+      "sourceType": "github"
+    },
+    "threejs-animation": {
+      "commit": "0e181866f095b5f06d005133876e926515390d95",
+      "computedHash": "2686d953e17a59121254760b34b3af59c861a29fac28cd5f40f9b054e916ccfb",
+      "installMode": "copy",
+      "skillPath": "skills/threejs-animation/SKILL.md",
+      "source": "cloudai-x/threejs-skills",
+      "sourceType": "github"
+    },
+    "threejs-fundamentals": {
+      "commit": "0e181866f095b5f06d005133876e926515390d95",
+      "computedHash": "268a79c9d3f35bd7deffc65293f4bd1bcc141b496c69b0f67e9886fc28def4b2",
+      "installMode": "copy",
+      "skillPath": "skills/threejs-fundamentals/SKILL.md",
+      "source": "cloudai-x/threejs-skills",
+      "sourceType": "github"
+    },
+    "threejs-geometry": {
+      "commit": "0e181866f095b5f06d005133876e926515390d95",
+      "computedHash": "4762a54ba7a32357b80135b0c33cca56cccfb708c1e23d2f8aabd3bd8acc8a95",
+      "installMode": "copy",
+      "skillPath": "skills/threejs-geometry/SKILL.md",
+      "source": "cloudai-x/threejs-skills",
+      "sourceType": "github"
+    },
+    "threejs-lighting": {
+      "commit": "0e181866f095b5f06d005133876e926515390d95",
+      "computedHash": "025264a0e58480fe4a573391d8e7cba119f45ea1a35643a8d938fa44cc8df42e",
+      "installMode": "copy",
+      "skillPath": "skills/threejs-lighting/SKILL.md",
+      "source": "cloudai-x/threejs-skills",
+      "sourceType": "github"
+    },
+    "threejs-materials": {
+      "commit": "0e181866f095b5f06d005133876e926515390d95",
+      "computedHash": "138b23dd0b365bc6ee2f20eebcf1fcfb426b6acaeeda18c57c88039f8628d9aa",
+      "installMode": "copy",
+      "skillPath": "skills/threejs-materials/SKILL.md",
+      "source": "cloudai-x/threejs-skills",
+      "sourceType": "github"
+    },
+    "threejs-react-three-fiber": {
+      "commit": "0e181866f095b5f06d005133876e926515390d95",
+      "computedHash": "68a27f2c540653a732e8339b35a51d135fc26acbd9a4258e02cc301e2290f594",
+      "installMode": "copy",
+      "skillPath": "skills/threejs-react-three-fiber/SKILL.md",
+      "source": "cloudai-x/threejs-skills",
+      "sourceType": "github"
+    },
+    "threejs-shaders": {
+      "commit": "0e181866f095b5f06d005133876e926515390d95",
+      "computedHash": "4ba49c86b4233fb1fb4321509fd7baefaf05fa139c6ce6090a8ef5096616f38d",
+      "installMode": "copy",
+      "skillPath": "skills/threejs-shaders/SKILL.md",
+      "source": "cloudai-x/threejs-skills",
+      "sourceType": "github"
+    },
+    "watch": {
+      "commit": "f1317c8fe64744a606c31867b05fbbe3144268c6",
+      "computedHash": "62c33857a10f129bbea5b67c184cc1b3e3a2304ea270fef4691f2850368b4077",
+      "installMode": "copy",
+      "skillPath": "skills/watch/SKILL.md",
+      "source": "oxbshw/watch-skill",
+      "sourceType": "github"
+    },
+    "webapp-testing": {
+      "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "computedHash": "48cd9a742a59250edec6db89cf081ef5465f365e2133f6d6c5e29c380b754b7d",
+      "installMode": "copy",
+      "skillPath": "skills/webapp-testing/SKILL.md",
+      "source": "anthropics/skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}

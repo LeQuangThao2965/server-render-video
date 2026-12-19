@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1332" height="640" viewBox="0 0 1332 640">
+<defs>
+<g id="street"><path fill="#102742" d="M0 0H300V530H0Z"/><path fill="#050d1b" d="M0 175L185 300L300 203V530H0Z"/><path fill="#286184" d="M180 301L270 530H30Z"/><path stroke="#93dcff" stroke-width="3" fill="none" d="M22 324V158Q24 129 80 134"/><path fill="#75dfff" opacity=".23" d="M66 134L5 414H261L88 134Z"/></g>
+<g id="kneel"><circle cx="169" cy="279" r="23" fill="#070911" stroke="#81eaff"/><path fill="none" stroke="#080916" stroke-width="23" d="M161 300L98 348L119 388H43M98 348L161 331L178 388M157 302L172 347L205 385"/><path fill="#fe2040" d="M197 390L238 378L236 396L199 383Z"/></g>
+<g id="dial" stroke="#ffd570" fill="none" stroke-width="3"><circle r="90"/><circle r="77" stroke-dasharray="4 8"/><path d="M-53 -29L0 0L28 -57"/></g></defs>
+<rect width="100%" height="100%" fill="#050815"/>
+<g font-family="sans-serif" font-weight="bold" fill="white" font-size="16">
+<g transform="translate(20 20)"><use href="#street"/><use href="#kneel"/><text x="26" y="80">THEY TOOK HIS DAUGHTER.</text><text y="566">00   /   Ribbon on asphalt</text></g>
+<g transform="translate(350 20)"><use href="#street"/><rect width="300" height="530" fill="#720124" opacity=".84"/><use href="#dial" x="150" y="173"/><path d="M26 320L46 219L98 188L150 123L206 195L263 227L280 321L211 256L181 397H119L84 251Z" fill="#0a030e"/><path d="M115 167L141 177M185 167L159 177" stroke="white" stroke-width="7"/><path d="M125 279L139 353L105 391M139 353L171 391" fill="none" stroke="#ff3045" stroke-width="21"/><text y="566">115   /   Eclipse and fracture</text></g>
+<g transform="translate(680 20)">
+<path d="M0 0H300V134H0Z" fill="#850c28"/><path d="M0 138H300V237H0Z" fill="#243f63"/><path d="M0 241H300V340H0Z" fill="#055854"/><path d="M0 344H300V530H0Z" fill="#542f66"/>
+<circle cx="124" cy="64" r="30" fill="#090415"/><path fill="#cae7ff" d="M138 145H167L226 226H82Z"/><rect fill="#031413" stroke="#6bffe1" x="174" y="251" width="65" height="78"/><use href="#dial" transform="translate(150 389) scale(.45)"/>
+<g font-size="12"><text x="8" y="46">• WRATH</text><text x="8" y="154">• JUDGMENT</text><text x="8" y="257">• THE HAUNTING</text><text x="8" y="360">• ASCENSION</text></g>
+<text y="566">165–899   /   Four simultaneous rows</text></g>
+<g transform="translate(1010 20)"><use href="#street"/><use href="#kneel"/><use href="#dial" transform="translate(150 254) scale(1.5)"/><text x="35" y="80">REWINDING TIMELINE</text><text y="566">900–1079   /   Back to zero</text></g></g></svg>

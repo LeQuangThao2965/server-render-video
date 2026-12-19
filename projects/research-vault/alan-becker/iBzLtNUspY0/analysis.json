@@ -1,0 +1,232 @@
+{
+  "video": {
+    "fps": 24.0,
+    "width": 360,
+    "height": 640,
+    "totalFrames": 947,
+    "durationSec": 39.46
+  },
+  "summary": {
+    "shotCount": 5,
+    "avgShotSec": 7.89,
+    "medianShotSec": 4.46,
+    "overallDuplicateRatio": 0.763,
+    "holdRunLengthHist": {
+      "6": 30,
+      "1": 132,
+      "3": 11,
+      "2": 41,
+      "5": 2,
+      "4": 8
+    }
+  },
+  "shots": [
+    {
+      "shot": 1,
+      "startFrame": 0,
+      "endFrame": 547,
+      "frames": 548,
+      "durationSec": 22.83,
+      "duplicateRatio": 0.682,
+      "cameraType": "pan",
+      "meanCamShiftPx160": 3.729,
+      "motionScore": 3.947
+    },
+    {
+      "shot": 2,
+      "startFrame": 548,
+      "endFrame": 628,
+      "frames": 81,
+      "durationSec": 3.38,
+      "duplicateRatio": 0.912,
+      "cameraType": "pan",
+      "meanCamShiftPx160": 0.574,
+      "motionScore": 1.469
+    },
+    {
+      "shot": 3,
+      "startFrame": 629,
+      "endFrame": 702,
+      "frames": 74,
+      "durationSec": 3.08,
+      "duplicateRatio": 0.849,
+      "cameraType": "pan",
+      "meanCamShiftPx160": 0.605,
+      "motionScore": 2.84
+    },
+    {
+      "shot": 4,
+      "startFrame": 703,
+      "endFrame": 809,
+      "frames": 107,
+      "durationSec": 4.46,
+      "duplicateRatio": 0.934,
+      "cameraType": "pan",
+      "meanCamShiftPx160": 0.485,
+      "motionScore": 0.594
+    },
+    {
+      "shot": 5,
+      "startFrame": 810,
+      "endFrame": 946,
+      "frames": 137,
+      "durationSec": 5.71,
+      "duplicateRatio": 0.846,
+      "cameraType": "pan",
+      "meanCamShiftPx160": 0.333,
+      "motionScore": 1.715
+    }
+  ],
+  "samplePalettes": [
+    {
+      "shot": 1,
+      "colors": [
+        {
+          "hex": "#332f16",
+          "pct": 23.8
+        },
+        {
+          "hex": "#4f462a",
+          "pct": 21.3
+        },
+        {
+          "hex": "#131708",
+          "pct": 18.0
+        },
+        {
+          "hex": "#4b5c2a",
+          "pct": 14.3
+        },
+        {
+          "hex": "#7c6541",
+          "pct": 12.5
+        },
+        {
+          "hex": "#4e321e",
+          "pct": 10.1
+        }
+      ]
+    },
+    {
+      "shot": 2,
+      "colors": [
+        {
+          "hex": "#58523f",
+          "pct": 22.3
+        },
+        {
+          "hex": "#553f41",
+          "pct": 22.0
+        },
+        {
+          "hex": "#655f48",
+          "pct": 18.0
+        },
+        {
+          "hex": "#787258",
+          "pct": 13.5
+        },
+        {
+          "hex": "#83865e",
+          "pct": 12.3
+        },
+        {
+          "hex": "#6e674e",
+          "pct": 12.0
+        }
+      ]
+    },
+    {
+      "shot": 3,
+      "colors": [
+        {
+          "hex": "#724f36",
+          "pct": 30.0
+        },
+        {
+          "hex": "#b9ccd7",
+          "pct": 25.7
+        },
+        {
+          "hex": "#c4d2da",
+          "pct": 20.1
+        },
+        {
+          "hex": "#cfd7d4",
+          "pct": 10.0
+        },
+        {
+          "hex": "#e4eced",
+          "pct": 8.7
+        },
+        {
+          "hex": "#aba9a1",
+          "pct": 5.5
+        }
+      ]
+    },
+    {
+      "shot": 4,
+      "colors": [
+        {
+          "hex": "#2b31bf",
+          "pct": 29.2
+        },
+        {
+          "hex": "#070b20",
+          "pct": 22.0
+        },
+        {
+          "hex": "#00010e",
+          "pct": 21.1
+        },
+        {
+          "hex": "#040718",
+          "pct": 16.8
+        },
+        {
+          "hex": "#474dc3",
+          "pct": 9.5
+        },
+        {
+          "hex": "#181c81",
+          "pct": 1.5
+        }
+      ]
+    },
+    {
+      "shot": 5,
+      "colors": [
+        {
+          "hex": "#32301a",
+          "pct": 25.7
+        },
+        {
+          "hex": "#4e462a",
+          "pct": 19.3
+        },
+        {
+          "hex": "#585831",
+          "pct": 18.8
+        },
+        {
+          "hex": "#111608",
+          "pct": 18.7
+        },
+        {
+          "hex": "#6e7845",
+          "pct": 9.8
+        },
+        {
+          "hex": "#55301f",
+          "pct": 7.6
+        }
+      ]
+    }
+  ],
+  "denseSheets": [
+    "projects\\research-vault\\alan-becker\\iBzLtNUspY0\\sheets\\dense_shot01.png",
+    "projects\\research-vault\\alan-becker\\iBzLtNUspY0\\sheets\\dense_shot03.png",
+    "projects\\research-vault\\alan-becker\\iBzLtNUspY0\\sheets\\dense_shot05.png"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "name": "shorts-story-craft",
+  "version": "1.2.0",
+  "description": "Reference-driven YouTube Shorts storytelling, respectful-rival arcs, non-slop twists, and clean sakuga camera/rigging craft.",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Shorts Story & Reference Craft"
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "id": 4,
+  "slug": "gate-7b",
+  "title": "Gate 7B",
+  "headline": "Airport Security Found an Ocean in My Bag",
+  "pitch": "A sleepy passenger has one chance to escape a flooding airport. The only way home is through the luggage scanner.",
+  "hook": "A blue whale winks from inside a carry-on the size of a lunchbox.",
+  "story": "The customs officer was a boiled egg in a very serious hat.\n\n“Any liquids?”\n\nI told him I had a little water.\n\nHe unzipped my bag. A whale looked out.\n\n“Pacific,” he said, as if I’d tried this before.\n\nHe took my belt and put my pillow in a yellow tray. It went through the scanner and dropped onto my bed, which I could see perfectly through the little rubber curtains. My bedroom clock said 7:02.\n\nThe last flight to Morning was boarding. I got one foot in the tray before the zip gave out.\n\nSix thousand miles of ocean hit the duty-free perfume counter.\n\nI surfaced on a rotating rack of sunglasses. The whale was wedged between two escalators. The only tray left was drifting out of reach.\n\nI held up my empty water bottle. The whale took the hint. It put its mouth to the sea and its blowhole to the bottle. One enormous slurp later, we had the whole Pacific back in the bottle, plus an escalator.\n\nI climbed into the tray, hugged the bottle and woke up in bed.\n\n7:03.\n\nA tiny escalator was going round and round in the glass on my nightstand. Then I heard a very small, very furious voice.\n\n“Sir. Your belt.”",
+  "endNote": "The egg is the last thing we see, right side up in the glass, holding a belt above his head.",
+  "score": "Build the rhythm from a luggage belt, a glass tap and an original three-note airport chime. Muffle it all underwater.",
+  "beats": [
+    {
+      "startFrame": 0,
+      "endFrame": 60,
+      "startSec": 0,
+      "endSec": 2,
+      "shot": "Inside the bag, looking out",
+      "action": "A zip opens across a huge blue eye. Pull back just enough to see a whale squeezed into a tiny bag.",
+      "dialogue": "Officer: Any liquids?",
+      "sound": "Short zip. A submerged bass note.",
+      "screenText": ""
+    },
+    {
+      "startFrame": 60,
+      "endFrame": 150,
+      "startSec": 2,
+      "endSec": 5,
+      "shot": "Dead-centre counter shot",
+      "action": "A boiled egg in a peaked cap takes his belt. Behind the egg a pillow passes through yellow curtains and lands on a bed.",
+      "dialogue": "Passenger: A little water.\nOfficer: Pacific.",
+      "sound": "A squeaky stamp and a very soft landing.",
+      "screenText": ""
+    },
+    {
+      "startFrame": 150,
+      "endFrame": 300,
+      "startSec": 5,
+      "endSec": 10,
+      "shot": "Through the scanner",
+      "action": "The passenger lifts a rubber strip. Beyond it the pillow bounces beside a bedside clock. He reaches for a yellow tray.",
+      "dialogue": "Announcer: Last call for Morning. Gate seven B.",
+      "sound": "A new, three-note boarding chime.",
+      "screenText": "7:02"
+    },
+    {
+      "startFrame": 300,
+      "endFrame": 420,
+      "startSec": 10,
+      "endSec": 14,
+      "shot": "Low insert on his sock",
+      "action": "One sock enters the tray. A single tooth springs loose from the zip. The egg very slowly takes off his cap.",
+      "dialogue": "",
+      "sound": "Metal ping, then sudden hush.",
+      "screenText": ""
+    },
+    {
+      "startFrame": 420,
+      "endFrame": 570,
+      "startSec": 14,
+      "endSec": 19,
+      "shot": "Wide up the concourse",
+      "action": "A wall of turquoise punches through perfume displays. A whale skids broadside between two moving escalators.",
+      "dialogue": "",
+      "sound": "Surf, tinkling glass, one outraged squeal.",
+      "screenText": ""
+    },
+    {
+      "startFrame": 570,
+      "endFrame": 690,
+      "startSec": 19,
+      "endSec": 23,
+      "shot": "Ride the display",
+      "action": "The passenger spins past us on a rack of sunglasses. The last yellow tray sails just past his fingers.",
+      "dialogue": "",
+      "sound": "Chime repeats at half speed underwater.",
+      "screenText": ""
+    },
+    {
+      "startFrame": 690,
+      "endFrame": 840,
+      "startSec": 23,
+      "endSec": 28,
+      "shot": "Eyeline cut",
+      "action": "He holds the bottle upside down over the whale’s blowhole. They exchange a hopeful look. The whale takes a colossal gulp.",
+      "dialogue": "",
+      "sound": "Two hollow taps. The first inch of a slurp.",
+      "screenText": ""
+    },
+    {
+      "startFrame": 840,
+      "endFrame": 1020,
+      "startSec": 28,
+      "endSec": 34,
+      "shot": "Run the waterline down the frame",
+      "action": "The ocean corkscrews into the bottle. One escalator, the whale and a speck of peaked cap follow. The tray skates to his feet.",
+      "dialogue": "",
+      "sound": "Ridiculously long straw noise. Plastic pop.",
+      "screenText": ""
+    },
+    {
+      "startFrame": 1020,
+      "endFrame": 1140,
+      "startSec": 34,
+      "endSec": 38,
+      "shot": "From the foot of the bed",
+      "action": "He hugs the bottle, curls into the tray and shoots through. The yellow tray becomes a yellow duvet as he lands.",
+      "dialogue": "",
+      "sound": "Soft mattress thump. The chime becomes an alarm.",
+      "screenText": ""
+    },
+    {
+      "startFrame": 1140,
+      "endFrame": 1260,
+      "startSec": 38,
+      "endSec": 42,
+      "shot": "Inch toward the clock",
+      "action": "He shuts the alarm off. In the water glass beside it, a tiny escalator turns and turns.",
+      "dialogue": "",
+      "sound": "A tiny cough from the glass.",
+      "screenText": "7:03"
+    },
+    {
+      "startFrame": 1260,
+      "endFrame": 1380,
+      "startSec": 42,
+      "endSec": 46,
+      "shot": "Extreme close-up through water",
+      "action": "The egg treads water with a belt over his head. A pinhead-sized whale circles his hat.",
+      "dialogue": "Officer: Sir. Your belt.",
+      "sound": "A teaspoon-sized whale call.",
+      "screenText": ""
+    }
+  ],
+  "group": "Fever dream",
+  "format": "One Strange Rule Arena · dream variation",
+  "fps": 30,
+  "durationFrames": 1380,
+  "durationSeconds": 46,
+  "canvas": [
+    1080,
+    1920
+  ],
+  "timing": "Planned edit, end frame exclusive. Subtitle speech verbatim without speaker labels. Screen text is separate."
+}

@@ -1,0 +1,31 @@
+{
+  "episodes": {
+    "vengeance-four-paths": {
+      "composition": "VengeanceFourPathsEp01",
+      "wideLimit": 0.45,
+      "tags": ["2d-stickman", "quad-row", "action"],
+      "auditor": "remotion-studio/scripts/audit_episode.mjs",
+      "framingProfiles": {
+        "opening": {"requireWide": false, "maxWideShare": 0.65},
+        "wrath": {"requireWide": true, "minWideFrames": 24, "maxWideShare": 0.45, "maxNormalizedWideShare": 0.50, "standMinFrames": 4},
+        "judgment": {"requireWide": true, "minWideFrames": 24, "maxWideShare": 0.55, "maxNormalizedWideShare": 0.60, "standMinFrames": 4},
+        "haunting": {"requireWide": true, "minWideFrames": 24, "maxWideShare": 0.55, "maxNormalizedWideShare": 0.60, "standMinFrames": 4},
+        "ascension": {"requireWide": true, "minWideFrames": 24, "maxWideShare": 0.48, "maxNormalizedWideShare": 0.52, "standMinFrames": 4}
+      },
+      "scopes": {
+        "opening": [0,164],
+        "wrath": [165,872],
+        "judgment": [165,872],
+        "haunting": [165,872],
+        "ascension": [165,1079]
+      },
+      "rows": {"wrath":0, "judgment":1, "haunting":2, "ascension":3},
+      "captionScope": "opening"
+    },
+    "crimson-scarf-duel": {
+      "composition": "CrimsonScarfDuel",
+      "scopes": {"duel": [0,539]}
+    }
+  },
+  "exempt": ["ShowcaseShort", "StickmanToolkitDemo", "RobloxCartoonDemo", "RobloxR15CinematicDemo"]
+}

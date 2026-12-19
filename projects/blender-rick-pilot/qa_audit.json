@@ -1,0 +1,17 @@
+{
+  "frames_checked": 180,
+  "arm_head_overlaps": 0,
+  "obstacle_overlaps": 0,
+  "foot_penetrations": 0,
+  "face_detachments": 0,
+  "grip_failures": 0,
+  "max_grip_error_m": 0.0267,
+  "samples": {
+    "arm_head": [],
+    "obstacle": [],
+    "foot": [],
+    "face": [],
+    "grip": []
+  },
+  "passed": true
+}

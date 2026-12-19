@@ -1,0 +1,230 @@
+{
+  "video": {
+    "path": "projects\\research-vault\\roblox-animation\\fAB0qFQglJ0\\_local_media\\source.mp4",
+    "fps": 60.0,
+    "width": 1280,
+    "height": 720,
+    "frame_count": 1211,
+    "total_frames_prop": 1211,
+    "duration_sec": 20.183
+  },
+  "shots": {
+    "count": 3,
+    "cut_frames": [
+      0,
+      804,
+      1031
+    ],
+    "items": [
+      {
+        "shot_id": 1,
+        "start_frame": 0,
+        "end_frame": 803,
+        "frame_count": 804,
+        "duration_sec": 13.4,
+        "mean_flow": 0.662,
+        "peak_flow": 138.4388
+      },
+      {
+        "shot_id": 2,
+        "start_frame": 804,
+        "end_frame": 1030,
+        "frame_count": 227,
+        "duration_sec": 3.783,
+        "mean_flow": 4.0072,
+        "peak_flow": 509.7192
+      },
+      {
+        "shot_id": 3,
+        "start_frame": 1031,
+        "end_frame": 1210,
+        "frame_count": 180,
+        "duration_sec": 3.0,
+        "mean_flow": 0.2231,
+        "peak_flow": 85.9977
+      }
+    ]
+  },
+  "cadence": {
+    "ones_runs": 699,
+    "twos_runs": 32,
+    "threes_plus_runs": 26,
+    "ones_ratio": 0.9234,
+    "twos_ratio": 0.0423,
+    "dominant_cadence": "ones",
+    "hitstop_count": 21,
+    "hitstops": [
+      {
+        "start_frame": 0,
+        "end_frame": 24,
+        "duration_frames": 25,
+        "duration_sec": 0.417
+      },
+      {
+        "start_frame": 25,
+        "end_frame": 30,
+        "duration_frames": 6,
+        "duration_sec": 0.1
+      },
+      {
+        "start_frame": 31,
+        "end_frame": 36,
+        "duration_frames": 6,
+        "duration_sec": 0.1
+      },
+      {
+        "start_frame": 37,
+        "end_frame": 92,
+        "duration_frames": 56,
+        "duration_sec": 0.933
+      },
+      {
+        "start_frame": 389,
+        "end_frame": 392,
+        "duration_frames": 4,
+        "duration_sec": 0.067
+      },
+      {
+        "start_frame": 401,
+        "end_frame": 404,
+        "duration_frames": 4,
+        "duration_sec": 0.067
+      },
+      {
+        "start_frame": 408,
+        "end_frame": 412,
+        "duration_frames": 5,
+        "duration_sec": 0.083
+      },
+      {
+        "start_frame": 455,
+        "end_frame": 458,
+        "duration_frames": 4,
+        "duration_sec": 0.067
+      },
+      {
+        "start_frame": 703,
+        "end_frame": 773,
+        "duration_frames": 71,
+        "duration_sec": 1.183
+      },
+      {
+        "start_frame": 774,
+        "end_frame": 792,
+        "duration_frames": 19,
+        "duration_sec": 0.317
+      },
+      {
+        "start_frame": 851,
+        "end_frame": 856,
+        "duration_frames": 6,
+        "duration_sec": 0.1
+      },
+      {
+        "start_frame": 857,
+        "end_frame": 862,
+        "duration_frames": 6,
+        "duration_sec": 0.1
+      },
+      {
+        "start_frame": 863,
+        "end_frame": 868,
+        "duration_frames": 6,
+        "duration_sec": 0.1
+      },
+      {
+        "start_frame": 869,
+        "end_frame": 874,
+        "duration_frames": 6,
+        "duration_sec": 0.1
+      },
+      {
+        "start_frame": 875,
+        "end_frame": 880,
+        "duration_frames": 6,
+        "duration_sec": 0.1
+      },
+      {
+        "start_frame": 881,
+        "end_frame": 886,
+        "duration_frames": 6,
+        "duration_sec": 0.1
+      },
+      {
+        "start_frame": 893,
+        "end_frame": 898,
+        "duration_frames": 6,
+        "duration_sec": 0.1
+      },
+      {
+        "start_frame": 949,
+        "end_frame": 976,
+        "duration_frames": 28,
+        "duration_sec": 0.467
+      },
+      {
+        "start_frame": 995,
+        "end_frame": 1001,
+        "duration_frames": 7,
+        "duration_sec": 0.117
+      },
+      {
+        "start_frame": 1055,
+        "end_frame": 1097,
+        "duration_frames": 43,
+        "duration_sec": 0.717
+      }
+    ]
+  },
+  "optical_flow": {
+    "mean_peak_velocity_160w": 9.2606,
+    "max_peak_velocity_160w": 509.7192,
+    "peak_arc_frame_count": 57,
+    "peak_arc_frames_sample": [
+      362,
+      578,
+      581,
+      583,
+      584,
+      585,
+      601,
+      608,
+      617,
+      804,
+      805,
+      806,
+      807,
+      809,
+      810,
+      811,
+      812,
+      821,
+      827,
+      828,
+      829,
+      830,
+      833,
+      845,
+      846,
+      848,
+      860,
+      869,
+      899,
+      900
+    ]
+  },
+  "camera_motion": {
+    "counts": {
+      "static": 636,
+      "pan": 525,
+      "shake": 50
+    },
+    "ratios": {
+      "static": 0.5252,
+      "pan": 0.4335,
+      "shake": 0.0413
+    },
+    "mean_shift_px_160w": 1.5309,
+    "max_shift_px_160w": 80.0
+  }
+}

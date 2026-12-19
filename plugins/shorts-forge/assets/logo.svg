@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <!-- Outer 9:16 vertical frame with ~10% margin (13px) -->
+  <rect x="30" y="14" width="68" height="100" rx="14" fill="#18181B" stroke="#F43F5E" stroke-width="5"/>
+  <!-- Inner play-frame highlight -->
+  <rect x="37" y="21" width="54" height="86" rx="8" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="2"/>
+  <!-- Center play triangle -->
+  <path d="M56 46L78 60L56 74V46Z" fill="#F43F5E" stroke="#FFFFFF" stroke-width="2" stroke-linejoin="round"/>
+  <!-- Beat-sync waveform bars at bottom -->
+  <rect x="45" y="84" width="5" height="12" rx="2.5" fill="#38BDF8"/>
+  <rect x="54" y="80" width="5" height="16" rx="2.5" fill="#F43F5E"/>
+  <rect x="63" y="86" width="5" height="10" rx="2.5" fill="#38BDF8"/>
+  <rect x="72" y="78" width="5" height="18" rx="2.5" fill="#FACC15"/>
+  <!-- Top-right forge spark -->
+  <path d="M98 16L101 25L110 28L101 31L98 40L95 31L86 28L95 25L98 16Z" fill="#FACC15" stroke="#18181B" stroke-width="1.5" stroke-linejoin="round"/>
+</svg>

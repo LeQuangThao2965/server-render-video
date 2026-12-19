@@ -1,0 +1,80 @@
+{
+  "name": "slapstick_recoil",
+  "rig_type": "R6",
+  "fps": 30,
+  "duration_frames": 28,
+  "loop": false,
+  "description": "Comedic slapstick recoil: sudden impact snap, airborne flail with squash-stretch, and bouncy recovery.",
+  "keyframes": [
+    {
+      "frame": 0,
+      "interpolation": "CONSTANT",
+      "label": "Pre-impact",
+      "bones": {
+        "HumanoidRootPart": { "location": [0.0, 0.0, 0.0], "rotation_deg": [0.0, 0.0, 0.0], "scale": [1.0, 1.0, 1.0] },
+        "Torso": { "location": [0.0, 0.0, 0.0], "rotation_deg": [0.0, 0.0, 0.0], "scale": [1.0, 1.0, 1.0] },
+        "Head": { "location": [0.0, 0.0, 0.0], "rotation_deg": [0.0, 0.0, 0.0], "scale": [1.0, 1.0, 1.0] },
+        "Left Arm": { "location": [0.0, 0.0, 0.0], "rotation_deg": [0.0, 0.0, -5.0], "scale": [1.0, 1.0, 1.0] },
+        "Right Arm": { "location": [0.0, 0.0, 0.0], "rotation_deg": [0.0, 0.0, 5.0], "scale": [1.0, 1.0, 1.0] },
+        "Left Leg": { "location": [0.0, 0.0, 0.0], "rotation_deg": [0.0, 0.0, 0.0], "scale": [1.0, 1.0, 1.0] },
+        "Right Leg": { "location": [0.0, 0.0, 0.0], "rotation_deg": [0.0, 0.0, 0.0], "scale": [1.0, 1.0, 1.0] }
+      }
+    },
+    {
+      "frame": 3,
+      "interpolation": "BEZIER",
+      "label": "Impact Squash",
+      "bones": {
+        "HumanoidRootPart": { "location": [0.0, 0.45, -0.2], "rotation_deg": [-25.0, 0.0, 0.0], "scale": [1.18, 1.18, 0.72] },
+        "Torso": { "location": [0.0, 0.0, 0.0], "rotation_deg": [-35.0, 0.0, 12.0], "scale": [1.0, 1.0, 1.0] },
+        "Head": { "location": [0.0, 0.0, 0.0], "rotation_deg": [-30.0, 0.0, -15.0], "scale": [1.1, 1.1, 0.83] },
+        "Left Arm": { "location": [0.0, 0.0, 0.0], "rotation_deg": [-110.0, 0.0, -35.0], "scale": [1.0, 1.0, 1.0] },
+        "Right Arm": { "location": [0.0, 0.0, 0.0], "rotation_deg": [-120.0, 0.0, 35.0], "scale": [1.0, 1.0, 1.0] },
+        "Left Leg": { "location": [0.0, 0.0, 0.0], "rotation_deg": [-45.0, 0.0, -12.0], "scale": [1.0, 1.0, 1.0] },
+        "Right Leg": { "location": [0.0, 0.0, 0.0], "rotation_deg": [-35.0, 0.0, 12.0], "scale": [1.0, 1.0, 1.0] }
+      }
+    },
+    {
+      "frame": 10,
+      "interpolation": "BEZIER",
+      "label": "Airborne Flail",
+      "bones": {
+        "HumanoidRootPart": { "location": [0.0, 1.1, 0.9], "rotation_deg": [-55.0, 0.0, 0.0], "scale": [0.89, 0.89, 1.26] },
+        "Torso": { "location": [0.0, 0.0, 0.0], "rotation_deg": [-20.0, 0.0, -15.0], "scale": [1.0, 1.0, 1.0] },
+        "Head": { "location": [0.0, 0.0, 0.0], "rotation_deg": [25.0, 0.0, 18.0], "scale": [1.0, 1.0, 1.0] },
+        "Left Arm": { "location": [0.0, 0.0, 0.0], "rotation_deg": [-145.0, 0.0, -45.0], "scale": [1.0, 1.0, 1.0] },
+        "Right Arm": { "location": [0.0, 0.0, 0.0], "rotation_deg": [-130.0, 0.0, 45.0], "scale": [1.0, 1.0, 1.0] },
+        "Left Leg": { "location": [0.0, 0.0, 0.0], "rotation_deg": [-65.0, 0.0, -18.0], "scale": [1.0, 1.0, 1.0] },
+        "Right Leg": { "location": [0.0, 0.0, 0.0], "rotation_deg": [30.0, 0.0, 18.0], "scale": [1.0, 1.0, 1.0] }
+      }
+    },
+    {
+      "frame": 18,
+      "interpolation": "BEZIER",
+      "label": "Landing Squash",
+      "bones": {
+        "HumanoidRootPart": { "location": [0.0, 1.2, -0.3], "rotation_deg": [10.0, 0.0, 0.0], "scale": [1.15, 1.15, 0.76] },
+        "Torso": { "location": [0.0, 0.0, 0.0], "rotation_deg": [25.0, 0.0, 0.0], "scale": [1.0, 1.0, 1.0] },
+        "Head": { "location": [0.0, 0.0, 0.0], "rotation_deg": [-15.0, 0.0, 0.0], "scale": [1.0, 1.0, 1.0] },
+        "Left Arm": { "location": [0.0, 0.0, 0.0], "rotation_deg": [30.0, 0.0, -25.0], "scale": [1.0, 1.0, 1.0] },
+        "Right Arm": { "location": [0.0, 0.0, 0.0], "rotation_deg": [30.0, 0.0, 25.0], "scale": [1.0, 1.0, 1.0] },
+        "Left Leg": { "location": [0.0, 0.0, 0.0], "rotation_deg": [-20.0, 0.0, -8.0], "scale": [1.0, 1.0, 1.0] },
+        "Right Leg": { "location": [0.0, 0.0, 0.0], "rotation_deg": [-20.0, 0.0, 8.0], "scale": [1.0, 1.0, 1.0] }
+      }
+    },
+    {
+      "frame": 28,
+      "interpolation": "BEZIER",
+      "label": "Dizzy Recovery",
+      "bones": {
+        "HumanoidRootPart": { "location": [0.0, 1.2, 0.0], "rotation_deg": [0.0, 0.0, 0.0], "scale": [1.0, 1.0, 1.0] },
+        "Torso": { "location": [0.0, 0.0, 0.0], "rotation_deg": [4.0, 0.0, -6.0], "scale": [1.0, 1.0, 1.0] },
+        "Head": { "location": [0.0, 0.0, 0.0], "rotation_deg": [-6.0, 0.0, 10.0], "scale": [1.0, 1.0, 1.0] },
+        "Left Arm": { "location": [0.0, 0.0, 0.0], "rotation_deg": [-5.0, 0.0, -8.0], "scale": [1.0, 1.0, 1.0] },
+        "Right Arm": { "location": [0.0, 0.0, 0.0], "rotation_deg": [-5.0, 0.0, 8.0], "scale": [1.0, 1.0, 1.0] },
+        "Left Leg": { "location": [0.0, 0.0, 0.0], "rotation_deg": [0.0, 0.0, 0.0], "scale": [1.0, 1.0, 1.0] },
+        "Right Leg": { "location": [0.0, 0.0, 0.0], "rotation_deg": [0.0, 0.0, 0.0], "scale": [1.0, 1.0, 1.0] }
+      }
+    }
+  ]
+}

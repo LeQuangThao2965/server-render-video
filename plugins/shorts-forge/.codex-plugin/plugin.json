@@ -1,0 +1,10 @@
+{
+  "name": "shorts-forge",
+  "version": "1.1.0",
+  "description": "100% free end-to-end YouTube Shorts factory: trend research, viral storytelling, edge_tts voiceovers, deterministic 30fps Remotion code, beat-synced audio, and zero-local-render GitHub Actions SSR.",
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Shorts Forge"
+  }
+}

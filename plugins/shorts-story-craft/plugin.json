@@ -1,0 +1,12 @@
+{
+  "name": "shorts-story-craft",
+  "displayName": "Shorts Story & Reference Craft",
+  "version": "1.2.0",
+  "description": "Reference-driven YouTube Shorts storytelling, respectful-rival arcs, non-slop twists, and clean sakuga camera/rigging craft for Antigravity and Codex.",
+  "suggestedPrompts": [
+    "Research 3 trending stickman/sakuga Shorts and pitch 4 original story options without copying IP",
+    "Audit my storyboard for unobstructed camera sightlines, 4-phase strikes, and earned plot twists",
+    "Explain the animation and story improvements in simple plain English with a keyword glossary"
+  ],
+  "disabled": false
+}

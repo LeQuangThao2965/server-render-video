@@ -1,0 +1,23 @@
+{
+  "name": "RuinedCityRooftop2D",
+  "viewBox": { "width": 600, "height": 760 },
+  "groundY": 650,
+  "sky": {
+    "top": "#0b1224",
+    "bottom": "#1e293b"
+  },
+  "skyline": {
+    "farColor": "#0f172a",
+    "midColor": "#1e293b",
+    "windowColor": "#fbbf24"
+  },
+  "ground": {
+    "floorColor": "#111827",
+    "curbColor": "#334155"
+  },
+  "vfx": {
+    "timeStopTint": "#06b6d4",
+    "meteorCore": "#fef08a",
+    "meteorTrail": "#f97316"
+  }
+}

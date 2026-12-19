@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "shorts_forge_mcp": {
+      "command": "python",
+      "args": [
+        "d:/Notebook/ProjectYoutube/monatize-youtube-channel/plugins/shorts-forge/server/mcp_server.py"
+      ],
+      "cwd": "d:/Notebook/ProjectYoutube/monatize-youtube-channel"
+    }
+  }
+}

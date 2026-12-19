@@ -1,0 +1,538 @@
+{
+  "scope": "VengeanceFourPathsEp01 / WRATH only",
+  "observedAt": "2026-12-17",
+  "method": "Tube Pulse channel snapshot plus inspected videos and YouTube web search. Editorial fit scores 1–10. Demand is a proxy from reach and channel ratios, not earnings. No retention, comments or trend velocity inferred. Ranking ties prefer the stronger reversal, then observed footage.",
+  "criteria": [
+    "hook",
+    "loop and payoff",
+    "production fit",
+    "demand proxy"
+  ],
+  "channelId": "UCmXpXR0zU07wz9m6RIBVZxg",
+  "channelMedianViews": 1145349,
+  "rawCount": 18,
+  "candidates": [
+    {
+      "videoId": "oKhoUx_J-KQ",
+      "title": "Motivation vs Discipline vs Obsession vs Madness: Who Escapes First? #shorts",
+      "url": "https://www.youtube.com/watch?v=oKhoUx_J-KQ",
+      "published": "2026-12-02T10:45:49+00:00",
+      "viewsNumeric": 30676717,
+      "outlierRatio": 26.78,
+      "isOutlier": true,
+      "author": "Varkyn",
+      "source": "Tube Pulse channel feed",
+      "basis": "metadata",
+      "tags": [],
+      "first5s": null,
+      "inspection": "empty hook, no dialogue inferred",
+      "scores": [
+        10,
+        8,
+        7,
+        10
+      ],
+      "total": 35,
+      "reason": "High-pressure race. Escaping the street is not the payoff here."
+    },
+    {
+      "videoId": "pA3OAR7Aee8",
+      "title": "Escaping First Isn't Winning — Which Mindset Truly Won? #shorts",
+      "url": "https://www.youtube.com/watch?v=pA3OAR7Aee8",
+      "published": "2026-12-04T10:40:32+00:00",
+      "viewsNumeric": 9443717,
+      "outlierRatio": 8.25,
+      "isOutlier": true,
+      "author": "Varkyn",
+      "source": "Tube Pulse channel feed",
+      "basis": "metadata and description",
+      "tags": [],
+      "first5s": null,
+      "inspection": "empty hook, no dialogue inferred",
+      "scores": [
+        9,
+        10,
+        9,
+        10
+      ],
+      "total": 38,
+      "reason": "A finish line changes meaning. The hero can lose at the very moment he seems to win."
+    },
+    {
+      "videoId": "5-CYiHu6ibU",
+      "title": "Motivation vs Discipline vs Obsession vs Madness: Falling Bridge. Who makes it out? #shorts",
+      "url": "https://www.youtube.com/watch?v=5-CYiHu6ibU",
+      "published": "2026-12-01T09:50:13+00:00",
+      "viewsNumeric": 4237882,
+      "outlierRatio": 3.7,
+      "isOutlier": true,
+      "author": "Varkyn",
+      "source": "Tube Pulse channel feed",
+      "basis": "metadata",
+      "tags": [],
+      "first5s": null,
+      "inspection": "empty hook, no dialogue inferred",
+      "scores": [
+        8,
+        8,
+        7,
+        9
+      ],
+      "total": 32,
+      "reason": "Failing ground imposes a deadline but needs extra staging."
+    },
+    {
+      "videoId": "hFXSsazuXYw",
+      "title": "Motivation vs Discipline vs Obsession vs Madness: The Shredder #shorts",
+      "url": "https://www.youtube.com/watch?v=hFXSsazuXYw",
+      "published": "2026-12-09T11:00:26+00:00",
+      "viewsNumeric": 4162898,
+      "outlierRatio": 3.63,
+      "isOutlier": true,
+      "author": "Varkyn",
+      "source": "Tube Pulse channel feed",
+      "basis": "metadata and description",
+      "tags": [],
+      "first5s": null,
+      "inspection": "transcript not requested or unavailable",
+      "scores": [
+        9,
+        8,
+        7,
+        9
+      ],
+      "total": 33,
+      "reason": "A readable approach to danger, with machinery this street does not need."
+    },
+    {
+      "videoId": "34TmfBZfnHY",
+      "title": "Trapped in a Falling Elevator #shorts",
+      "url": "https://www.youtube.com/watch?v=34TmfBZfnHY",
+      "published": "2026-11-27T00:13:48+00:00",
+      "viewsNumeric": 2019141,
+      "outlierRatio": 1.76,
+      "isOutlier": false,
+      "author": "Varkyn",
+      "source": "Tube Pulse channel feed",
+      "basis": "metadata",
+      "scores": [
+        8,
+        7,
+        7,
+        8
+      ],
+      "total": 30,
+      "reason": "Strong confinement hook, wrong space for pursuit."
+    },
+    {
+      "videoId": "O9dyrnjhzUQ",
+      "title": "The Gate Only Opens Once. Who Walks Through First? #shorts",
+      "url": "https://www.youtube.com/watch?v=O9dyrnjhzUQ",
+      "published": "2026-12-15T11:57:24+00:00",
+      "viewsNumeric": 1663876,
+      "outlierRatio": 1.45,
+      "isOutlier": false,
+      "author": "Varkyn",
+      "source": "Tube Pulse channel feed",
+      "basis": "viewed excerpt 11–13s, description and feed",
+      "tags": [],
+      "first5s": null,
+      "inspection": "transcript not requested or unavailable",
+      "scores": [
+        10,
+        9,
+        10,
+        8
+      ],
+      "total": 37,
+      "reason": "The gate resists several attempts. Tight framing can isolate the failed movement."
+    },
+    {
+      "videoId": "-F5r6R4B-1A",
+      "title": "Who Reaches The Treasure Behind The Wall? #shorts",
+      "url": "https://www.youtube.com/watch?v=-F5r6R4B-1A",
+      "published": "2026-11-29T11:00:33+00:00",
+      "viewsNumeric": 1325762,
+      "outlierRatio": 1.16,
+      "isOutlier": false,
+      "author": "Varkyn",
+      "source": "Tube Pulse channel feed",
+      "basis": "metadata",
+      "scores": [
+        7,
+        7,
+        6,
+        8
+      ],
+      "total": 28,
+      "reason": "Simple obstacle but a new prize would confuse motivation."
+    },
+    {
+      "videoId": "gyo09AhZfVc",
+      "title": "Would You Turn Back on a Sinking Ship? #shorts",
+      "url": "https://www.youtube.com/watch?v=gyo09AhZfVc",
+      "published": "2026-12-12T11:00:31+00:00",
+      "viewsNumeric": 1145349,
+      "outlierRatio": 1,
+      "isOutlier": false,
+      "author": "Varkyn",
+      "source": "Tube Pulse channel feed",
+      "basis": "metadata",
+      "scores": [
+        8,
+        9,
+        6,
+        7
+      ],
+      "total": 30,
+      "reason": "Turning back is a legible choice, a sinking setting is unnecessary."
+    },
+    {
+      "videoId": "56MpLUIHU_4",
+      "title": "What Would You Do If Your Plane Started Falling? #shorts",
+      "url": "https://www.youtube.com/watch?v=56MpLUIHU_4",
+      "published": "2026-11-29T05:47:32+00:00",
+      "viewsNumeric": 476173,
+      "outlierRatio": 0.42,
+      "isOutlier": false,
+      "author": "Varkyn",
+      "source": "Tube Pulse channel feed",
+      "basis": "metadata",
+      "scores": [
+        8,
+        6,
+        5,
+        6
+      ],
+      "total": 25,
+      "reason": "External jeopardy, high staging cost."
+    },
+    {
+      "videoId": "P7kaQzRtDTA",
+      "title": "4 Mentalities Do Pull-Ups for 365 Days - Who Wins? #shorts",
+      "url": "https://www.youtube.com/watch?v=P7kaQzRtDTA",
+      "published": "2026-11-26T04:49:11+00:00",
+      "viewsNumeric": 427587,
+      "outlierRatio": 0.37,
+      "isOutlier": false,
+      "author": "Varkyn",
+      "source": "Tube Pulse channel feed",
+      "basis": "metadata",
+      "scores": [
+        6,
+        6,
+        5,
+        6
+      ],
+      "total": 23,
+      "reason": "Training montage belongs in a different row."
+    },
+    {
+      "videoId": "ra7hDbBZJu4",
+      "title": "The Only Way Out Is Up #shorts",
+      "url": "https://www.youtube.com/watch?v=ra7hDbBZJu4",
+      "published": "2026-11-30T10:27:02+00:00",
+      "viewsNumeric": 416978,
+      "outlierRatio": 0.36,
+      "isOutlier": false,
+      "author": "Varkyn",
+      "source": "Tube Pulse channel feed",
+      "basis": "metadata",
+      "scores": [
+        7,
+        7,
+        6,
+        6
+      ],
+      "total": 26,
+      "reason": "Vertical movement is poorly suited to a wide strip."
+    },
+    {
+      "videoId": "DxaeNAdw4jQ",
+      "title": "How Do You Fight Your Own Shadow? #shorts",
+      "url": "https://www.youtube.com/watch?v=DxaeNAdw4jQ",
+      "published": "2026-11-20T01:13:50+00:00",
+      "viewsNumeric": 309521,
+      "outlierRatio": 0.27,
+      "isOutlier": false,
+      "author": "Varkyn",
+      "source": "Tube Pulse channel feed",
+      "basis": "metadata and description",
+      "tags": [],
+      "first5s": null,
+      "inspection": "empty hook, no dialogue inferred",
+      "scores": [
+        9,
+        9,
+        10,
+        5
+      ],
+      "total": 33,
+      "reason": "Excellent narrative match. Its stated delayed mimic mechanism is intentionally excluded."
+    },
+    {
+      "videoId": "cupmZEVosig",
+      "title": "Which Fighter Are You? Madness, Obsession or Discipline #shorts",
+      "url": "https://www.youtube.com/watch?v=cupmZEVosig",
+      "published": "2026-11-23T21:04:01+00:00",
+      "viewsNumeric": 253287,
+      "outlierRatio": 0.22,
+      "isOutlier": false,
+      "author": "Varkyn",
+      "source": "Tube Pulse channel feed",
+      "basis": "metadata",
+      "scores": [
+        8,
+        7,
+        9,
+        5
+      ],
+      "total": 29,
+      "reason": "Good fight premise, little evidence of a twist in metadata."
+    },
+    {
+      "videoId": "AjWhx6LL6rI",
+      "title": "Who Stops The Train? Discipline vs Obsession vs Madness #shorts",
+      "url": "https://www.youtube.com/watch?v=AjWhx6LL6rI",
+      "published": "2026-11-25T09:56:01+00:00",
+      "viewsNumeric": 173846,
+      "outlierRatio": 0.15,
+      "isOutlier": false,
+      "author": "Varkyn",
+      "source": "Tube Pulse channel feed",
+      "basis": "metadata",
+      "scores": [
+        8,
+        6,
+        6,
+        5
+      ],
+      "total": 25,
+      "reason": "Single threat, large set change."
+    },
+    {
+      "videoId": "COUsGXMjlFE",
+      "title": "Discipline vs Obsession vs Madness: 5 Trials, Only One Survives",
+      "url": "https://www.youtube.com/watch?v=COUsGXMjlFE",
+      "published": "2026-11-27T10:37:56+00:00",
+      "viewsNumeric": 107553,
+      "outlierRatio": 0.09,
+      "isOutlier": false,
+      "author": "Varkyn",
+      "source": "Tube Pulse channel feed",
+      "basis": "metadata",
+      "scores": [
+        6,
+        6,
+        4,
+        4
+      ],
+      "total": 20,
+      "reason": "Too many trials for the available time."
+    },
+    {
+      "videoId": "iBzLtNUspY0",
+      "title": "Ricochet - An Actual Short",
+      "url": "https://www.youtube.com/watch?v=iBzLtNUspY0",
+      "author": "Alan Becker",
+      "published": "2023-08-19T05:00:35-07:00",
+      "viewsNumeric": 94476261,
+      "source": "Tube Pulse video inspection",
+      "basis": "viewed local study sheet and metadata",
+      "tags": [],
+      "first5s": null,
+      "inspection": "transcript not requested or unavailable",
+      "scores": [
+        9,
+        10,
+        9,
+        8
+      ],
+      "total": 36,
+      "reason": "One action has a later consequence. Keep the direction of force readable."
+    },
+    {
+      "videoId": "QCZjNqtnGmM",
+      "title": "The Dark Age - Animator vs. Animation 14",
+      "url": "https://www.youtube.com/watch?v=QCZjNqtnGmM",
+      "author": "Alan Becker",
+      "published": "2026-11-07T05:00:07-08:00",
+      "viewsNumeric": 25545513,
+      "source": "Tube Pulse video inspection",
+      "basis": "metadata",
+      "tags": [],
+      "first5s": null,
+      "inspection": "transcript not requested or unavailable",
+      "scores": [
+        7,
+        8,
+        5,
+        8
+      ],
+      "total": 28,
+      "reason": "Long form supporting example only."
+    },
+    {
+      "videoId": "MSUwAIZ7QgM",
+      "title": "Showdown from the Street - An Actual Short",
+      "url": "https://www.youtube.com/watch?v=MSUwAIZ7QgM",
+      "author": "Alan Becker",
+      "published": "2024-08-03T05:00:22-07:00",
+      "viewsNumeric": 25244495,
+      "source": "Tube Pulse video inspection",
+      "basis": "metadata",
+      "tags": [],
+      "first5s": null,
+      "inspection": "transcript not requested or unavailable",
+      "scores": [
+        7,
+        6,
+        7,
+        8
+      ],
+      "total": 28,
+      "reason": "A compact confrontation. Metadata alone cannot establish choreography."
+    }
+  ],
+  "top5": [
+    "pA3OAR7Aee8",
+    "O9dyrnjhzUQ",
+    "iBzLtNUspY0",
+    "oKhoUx_J-KQ",
+    "DxaeNAdw4jQ"
+  ],
+  "winner": "pA3OAR7Aee8",
+  "winningPrinciple": "Change what winning means after the chase. Visual timing comes from the gate excerpt, not from the winning description.",
+  "additionalSources": [
+    {
+      "url": "https://en.wikisource.org/wiki/Hans_Andersen%27s_Fairy_Tales/The_Shadow",
+      "purpose": "Master and shadow exchange positions."
+    },
+    {
+      "url": "https://www.animationmentor.com/blog/tutorial-animate-with-timing-and-spacing-in-mind/",
+      "purpose": "Separate duration and spatial spacing."
+    }
+  ],
+  "discovery": [
+    {
+      "videoId": "M7FE4y2GsBI",
+      "title": "Alarm’s Revenge 😂⏰ | The Funniest Stickman Fight Ever! #Shorts #Stickman #Funny",
+      "url": "https://www.youtube.com/shorts/M7FE4y2GsBI",
+      "excluded": "No usable view or date metadata from search"
+    },
+    {
+      "videoId": "ovM6PqcMhu8",
+      "title": "Red Stickman's Revenge 🔥 Epic Stickman Fight 😱 #shorts",
+      "url": "https://www.youtube.com/shorts/ovM6PqcMhu8",
+      "excluded": "No usable view or date metadata from search"
+    },
+    {
+      "videoId": "uQZqadSLVxU",
+      "title": "100 Small Stickman vs Giant Dragon - Who Will Win?! | Stickman Fight Animation",
+      "url": "https://www.youtube.com/shorts/uQZqadSLVxU",
+      "excluded": "No usable view or date metadata from search"
+    },
+    {
+      "videoId": "kP79lf7624c",
+      "title": "stickman revenge ☠️ #animation #shortsfeed #shorts #shortvideo  #edit #ego",
+      "url": "https://www.youtube.com/shorts/kP79lf7624c",
+      "excluded": "No usable view or date metadata from search"
+    },
+    {
+      "videoId": "dMxiQCOqX1U",
+      "title": "Best Revenge on a Mosquito! 😂🔊 #shorts #funnyanimation",
+      "url": "https://www.youtube.com/shorts/dMxiQCOqX1U",
+      "excluded": "No usable view or date metadata from search"
+    },
+    {
+      "videoId": "25-diDsJbXA",
+      "title": "Stickman Revenge Battle | Epic CEO vs Stickman Showdown  #shorts",
+      "url": "https://www.youtube.com/shorts/25-diDsJbXA",
+      "excluded": "No usable view or date metadata from search"
+    },
+    {
+      "videoId": "lQKgWGYDQ_o",
+      "title": "The Ultimate Stickman Revenge ⚡ #shorts#shorts #stickman #animation #fight #viral #trollface #memes",
+      "url": "https://www.youtube.com/shorts/lQKgWGYDQ_o",
+      "excluded": "No usable view or date metadata from search"
+    },
+    {
+      "videoId": "vC0Q6l87PC8",
+      "title": "Stickman Revenge 😂 | New Toy Twist #Shorts",
+      "url": "https://www.youtube.com/shorts/vC0Q6l87PC8",
+      "excluded": "No usable view or date metadata from search"
+    },
+    {
+      "videoId": "YblPjs9eQP0",
+      "title": "Stickman Revenge Fight (Swords) | Night Rooftop #Shorts",
+      "url": "https://www.youtube.com/shorts/YblPjs9eQP0",
+      "excluded": "No usable view or date metadata from search"
+    },
+    {
+      "videoId": "t-4L95MLP64",
+      "title": "Stickman Revenge! 😱 Part 2 #shorts",
+      "url": "https://www.youtube.com/shorts/t-4L95MLP64",
+      "excluded": "No usable view or date metadata from search"
+    },
+    {
+      "videoId": "IN64FMXh7zc",
+      "title": "Yellow Stickman's Ice Cream Revenge on Red Robot #shorts #crazygameplay",
+      "url": "https://www.youtube.com/shorts/IN64FMXh7zc",
+      "excluded": "No usable view or date metadata from search"
+    },
+    {
+      "videoId": "dvelW_S_iYg",
+      "title": "😂 Revenge by Stickman Friday #shorts",
+      "url": "https://www.youtube.com/shorts/dvelW_S_iYg",
+      "excluded": "No usable view or date metadata from search"
+    },
+    {
+      "videoId": "QZT4rCayLb4",
+      "title": "the red stickman revenge is coming part 12",
+      "url": "https://www.youtube.com/shorts/QZT4rCayLb4",
+      "excluded": "No usable view or date metadata from search"
+    },
+    {
+      "videoId": "E93Ja2ovJ7g",
+      "title": "Stickman revenge #shorts",
+      "url": "https://www.youtube.com/shorts/E93Ja2ovJ7g",
+      "excluded": "No usable view or date metadata from search"
+    },
+    {
+      "videoId": "mumE_-S8foM",
+      "title": "Stickman Revenge Mode 🔥 Brutal Final Fight #shorts",
+      "url": "https://www.youtube.com/shorts/mumE_-S8foM",
+      "excluded": "No usable view or date metadata from search"
+    },
+    {
+      "videoId": "jg3WZFR4KGI",
+      "title": "stickman revenge😈😈😈 animation#animation#stickman#shortsfeed#shorts",
+      "url": "https://www.youtube.com/shorts/jg3WZFR4KGI",
+      "excluded": "No usable view or date metadata from search"
+    },
+    {
+      "videoId": "kxxGeVc-E6w",
+      "title": "Stickman Takes Winter Revenge on Mosquito! 🥶😂 #shorts #mosquito",
+      "url": "https://www.youtube.com/shorts/kxxGeVc-E6w",
+      "excluded": "No usable view or date metadata from search"
+    },
+    {
+      "videoId": "AriJhSKHhTg",
+      "title": "Noob vs Pro – Revenge Fight! 🔥#shorts",
+      "url": "https://www.youtube.com/shorts/AriJhSKHhTg",
+      "excluded": "No usable view or date metadata from search"
+    },
+    {
+      "videoId": "-FMVjNSz99E",
+      "title": "stickman revenge battle",
+      "url": "https://www.youtube.com/shorts/-FMVjNSz99E",
+      "excluded": "No usable view or date metadata from search"
+    },
+    {
+      "videoId": "oDXyZi8oYsI",
+      "title": "Default Stickman Revenge #shorts",
+      "url": "https://www.youtube.com/shorts/oDXyZi8oYsI",
+      "excluded": "No usable view or date metadata from search"
+    }
+  ]
+}

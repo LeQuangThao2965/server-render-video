@@ -1,0 +1,41 @@
+{
+  "slug": "crimson-scarf-duel",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "totalFrames": 540,
+  "scenes": [
+    {
+      "act": 1,
+      "name": "Sealed Stance Standoff",
+      "startFrame": 0,
+      "endFrame": 90,
+      "camera": "Wide clean rooftop framing with slow push-in; zero foreground clutter blocking silhouettes",
+      "action": "Hero (Crimson Scarf) and Rival (Void Cyan) face off in rain under crimson moon. Rival fights one-handed with a chained/sealed sheath to test Hero rather than aiming to kill."
+    },
+    {
+      "act": 2,
+      "name": "Blade Snap & Respectful Pause",
+      "startFrame": 90,
+      "endFrame": 180,
+      "camera": "Tight crouch zoom + clean horizontal tracking without objects crossing the lens",
+      "action": "Escalating parry-and-clash; Hero's blade snaps under pressure, Rival stops the finishing blow millimeters from Hero's neck and gives a split-second nod to adapt."
+    },
+    {
+      "act": 3,
+      "name": "Awakening & Fever-Dream Split",
+      "startFrame": 180,
+      "endFrame": 420,
+      "camera": "Crisp anime shot cuts (WIDE -> CLASH_TIGHT -> ECU) + beatPulse zoom punches + 2-3f hitstop",
+      "action": "Hero palm-deflects and ignites a crimson energy blade; Rival unchains their true stance with a grin; synchronized aerial & reality-split exchange where every swing has a visible parry/dodge."
+    },
+    {
+      "act": 4,
+      "name": "Mutual Respect & Seamless Loop",
+      "startFrame": 420,
+      "endFrame": 540,
+      "camera": "Smooth pull-back to frame 0 standoff framing",
+      "action": "Both blades stop inches from checkmate simultaneously; they tap hilts and nod in mutual respect as rain clears back into frame 0's ready stance for a rematch loop."
+    }
+  ]
+}

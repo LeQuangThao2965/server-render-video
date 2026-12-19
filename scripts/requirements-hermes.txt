@@ -1,0 +1,7 @@
+# Only for a separate MCP venv when the existing project Python lacks dependencies.
+mcp>=1.24,<2
+httpx>=0.27,<1
+PyYAML>=6,<7
+numpy>=2,<3
+Pillow>=11,<14
+edge-tts>=7,<8

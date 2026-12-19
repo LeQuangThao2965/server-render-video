@@ -1,0 +1,40 @@
+{
+  "schema": "shot-director/scene@1",
+  "title": "RelicEscape3D — The Bronze Relic Trap",
+  "brief": "Zero-dialogue high-action 3D hybrid temple escape Short with 9 dynamic camera cuts.",
+  "aspect": "9:16",
+  "duration_s": 16,
+  "mode": "references",
+  "quality": { "test": "720p", "final": "1080p" },
+  "setting": "Ancient sandstone-and-obsidian temple bridge suspended over a glowing lava chasm with ornate bronze pillars.",
+  "references": [
+    {
+      "index": 1,
+      "id": "explorer",
+      "file": "explorer.png",
+      "role": "character",
+      "spec": "2D round-head explorer stickman with crimson headband, flowing bandana, teal jacket, brown diagonal satchel strap.",
+      "job": "Keep explorer silhouette, colors, and headband consistent across all 9 shots."
+    }
+  ],
+  "delivery": "Zero dialogue, pure visual action comedy and slapstick timing.",
+  "shots": [
+    { "id": 1, "start_s": 0.0, "end_s": 1.5, "framing": "wide establishing dolly-in", "on_screen": ["explorer", "orb", "pedestal"], "action": "Explorer sneaks onto temple bridge toward glowing emerald orb.", "speaker": null, "line": null },
+    { "id": 2, "start_s": 1.5, "end_s": 2.833, "framing": "tight close-up", "on_screen": ["explorer", "orb", "brick"], "action": "Anticipation wind-up, lightning swap orb for wooden brick, smug grin.", "speaker": null, "line": null },
+    { "id": 3, "start_s": 2.833, "end_s": 4.167, "framing": "low-angle insert", "on_screen": ["explorer", "pedestal", "boulder"], "action": "Decoy brick drops, red rune alarm flashes, spiked bronze boulder revealed.", "speaker": null, "line": null },
+    { "id": 4, "start_s": 4.167, "end_s": 6.167, "framing": "front-chase tracking", "on_screen": ["explorer", "boulder"], "action": "Full-speed sprint cycle chased by giant rotating spiked boulder.", "speaker": null, "line": null },
+    { "id": 5, "start_s": 6.167, "end_s": 8.167, "framing": "side-profile action tracking", "on_screen": ["explorer", "lava chasm"], "action": "Crouch anticipation then huge parabolic leap across lava gap.", "speaker": null, "line": null },
+    { "id": 6, "start_s": 8.167, "end_s": 10.167, "framing": "high-angle dramatic", "on_screen": ["explorer", "boulder"], "action": "Explorer kicks lever trigger while boulder flies across chasm.", "speaker": null, "line": null },
+    { "id": 7, "start_s": 10.167, "end_s": 12.167, "framing": "heroic low-angle impact", "on_screen": ["explorer", "portcullis gate", "boulder"], "action": "Stone gate slams boulder mid-air with hitstop, shockwave ring, and 20 debris shards.", "speaker": null, "line": null },
+    { "id": 8, "start_s": 12.167, "end_s": 14.167, "framing": "medium victory", "on_screen": ["explorer", "orb"], "action": "Smug victory walk tossing the emerald orb.", "speaker": null, "line": null },
+    { "id": 9, "start_s": 14.167, "end_s": 16.0, "framing": "fast zoom-out twist", "on_screen": ["explorer", "orb", "smoke"], "action": "Hidden trap launches explorer like a rocket while orb bounces back down.", "speaker": null, "line": null }
+  ],
+  "sound": "Ducked phonk percussion bed with 8 precision CC0 SFX hits. Zero dialogue, zero subtitles.",
+  "kling_prompt": "Remotion Three.js deterministic 30fps render (not Kling AI).",
+  "marks": {
+    "SHOTS": "9 cuts at 1.5, 2.83, 4.17, 6.17, 8.17, 10.17, 12.17, 14.17 s within 1 s.",
+    "LINES": "Zero-dialogue action test (N/A).",
+    "SYNC": "SFX and impact frames match motion peaks.",
+    "SAME": "Explorer silhouette, crimson headband, bronze runes, and sandstone texture consistent across all 9 shots."
+  }
+}

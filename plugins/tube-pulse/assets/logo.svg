@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" fill="none">
+  <!-- Outer radar ring (~10% margin -> radius 50 centered at 64,64) -->
+  <circle cx="64" cy="64" r="50" stroke="#FF2A54" stroke-width="5" stroke-opacity="0.9"/>
+  <circle cx="64" cy="64" r="36" stroke="#FF2A54" stroke-width="2.5" stroke-opacity="0.45" stroke-dasharray="6 5"/>
+  <!-- High-contrast play emblem -->
+  <path d="M52 43L88 64L52 85V43Z" fill="#FF2A54"/>
+  <!-- Pulse heartbeat line cutting across -->
+  <path d="M18 64H36L44 48L54 80L64 52L72 72L78 64H110" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M18 64H36L44 48L54 80L64 52L72 72L78 64H110" stroke="#111827" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.35"/>
+</svg>

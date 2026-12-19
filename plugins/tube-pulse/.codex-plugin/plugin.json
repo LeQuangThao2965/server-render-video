@@ -1,0 +1,10 @@
+{
+  "name": "tube-pulse",
+  "version": "1.0.0",
+  "description": "100% free, zero-API-key YouTube research & creator intelligence plugin: Shorts & long-form search, hidden tags, free transcripts, keyword expansion, competitor outliers, and title/hook scoring.",
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Tube Pulse"
+  }
+}

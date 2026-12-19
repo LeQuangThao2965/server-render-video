@@ -1,0 +1,166 @@
+{
+  "id": 9,
+  "slug": "haul",
+  "title": "Haul",
+  "headline": "A Thousand Planets Pulled a God Off His Throne",
+  "pitch": "A tyrant chains Earth to his chariot. A retired ferrywoman hears a thousand other captive worlds pulling out of time.",
+  "hook": "A chain as wide as a city draws tight around Earth. An old woman puts her ear to it.",
+  "story": "The Emperor of Noon hitched Earth to his chariot on a Sunday.\n\nWe were the thousandth world in harness. He kept the only sun above his throne. Once a year, if we’d pulled hard enough, he let it shine on us for a minute.\n\nOn our first minute of daylight, my grandmother took a kitchen spoon down to the great chain.\n\nShe’d worked the river ferries before the river froze. She knew what a hundred frightened people sounded like, all rowing at different times.\n\nShe tapped out the old crossing song.\n\nSomething answered. So low we felt it in our teeth.\n\nThe next voice was higher. The next sounded like rain on a tin roof.\n\nA thousand worlds learnt the chorus. When the Emperor stood to see what had got into us, Gran held up one finger.\n\nEvery world went slack.\n\nHe stumbled.\n\nShe dropped her hand.\n\n“HAUL.”\n\nA thousand planets pulled together. The Emperor came clean out of his boots.\n\nThe throne tipped. His sun rolled free. Daylight ran the length of the chain, melting every link.\n\nThey offered Gran the empty throne. She asked if the chariot still worked.\n\n“Where do you want to go?”\n\nShe put her ear to the rail.\n\n“I want to meet whoever was singing bass.”",
+  "endNote": "Give the bass singer a face after the final line. A mountain-sized stranger nervously rehearses a greeting into a little spoon.",
+  "score": "Compose an original short work chant in three pulses. Layer human breath, a resonant bowl, rain and bass. Leave one full beat empty before the pull.",
+  "beats": [
+    {
+      "startFrame": 0,
+      "endFrame": 60,
+      "startSec": 0,
+      "endSec": 2,
+      "shot": "Fall from orbit to the links",
+      "action": "A colossal luminous chain cinches around Earth. At the foot of a link as wide as her town, an old ferrywoman turns her good ear to the metal.",
+      "dialogue": "",
+      "sound": "One huge metallic note bends down.",
+      "screenText": ""
+    },
+    {
+      "startFrame": 60,
+      "endFrame": 150,
+      "startSec": 2,
+      "endSec": 5,
+      "shot": "Close on a spoon",
+      "action": "A dented spoon hangs from Gran’s wrist. She feels a tiny pulse from the chain rattle her dentures. She stills them with one finger.",
+      "dialogue": "",
+      "sound": "A jumble of knocks. One very deep note.",
+      "screenText": ""
+    },
+    {
+      "startFrame": 150,
+      "endFrame": 300,
+      "startSec": 5,
+      "endSec": 10,
+      "shot": "Follow the chain into the sky",
+      "action": "A thousand dark worlds pull a golden chariot. The Emperor lounges with his boots hooked over the rail, a captive sun swinging above him.",
+      "dialogue": "Grandchild: Earth was the thousandth world he’d hitched to his chariot.",
+      "sound": "Discordant groans from every direction.",
+      "screenText": ""
+    },
+    {
+      "startFrame": 300,
+      "endFrame": 450,
+      "startSec": 10,
+      "endSec": 15,
+      "shot": "Sweep across an icebound ferry",
+      "action": "A shutter opens over the sun. A beam moves across the frozen river. People lift their faces as a clock begins a one-minute count.",
+      "dialogue": "Grandchild: For a year of pulling, we got one minute of daylight.",
+      "sound": "A bright chord, a running clock.",
+      "screenText": "ONE YEAR LATER  /  01:00"
+    },
+    {
+      "startFrame": 450,
+      "endFrame": 600,
+      "startSec": 15,
+      "endSec": 20,
+      "shot": "Flash across Gran’s eyes",
+      "action": "In the reflection, ferrymen fight a current, all out of step. Young Gran gives a three-beat call. Their oars strike together.",
+      "dialogue": "",
+      "sound": "A breath, three new sung notes, one clean splash.",
+      "screenText": ""
+    },
+    {
+      "startFrame": 600,
+      "endFrame": 750,
+      "startSec": 20,
+      "endSec": 25,
+      "shot": "Over her shoulder",
+      "action": "Old Gran plays the same rhythm against the chain. A low pulse from a violet world rattles snow off the rooftops.",
+      "dialogue": "",
+      "sound": "Three spoon taps. The bass voice answers the tune.",
+      "screenText": ""
+    },
+    {
+      "startFrame": 750,
+      "endFrame": 930,
+      "startSec": 25,
+      "endSec": 31,
+      "shot": "Leap from world to world",
+      "action": "Rings of colour run along the chain. A world of rain sings back. Then a world of glass. The chariot begins to jump on the beat.",
+      "dialogue": "",
+      "sound": "Layer the rain and glass with a thousand voices.",
+      "screenText": ""
+    },
+    {
+      "startFrame": 930,
+      "endFrame": 1080,
+      "startSec": 31,
+      "endSec": 36,
+      "shot": "Low on the throne, cut to one finger",
+      "action": "The Emperor stands, boots still caught under the rail. Gran lifts one finger. Every chain goes slack. He pitches forward.",
+      "dialogue": "",
+      "sound": "Cut the chorus. Leave a full empty beat.",
+      "screenText": ""
+    },
+    {
+      "startFrame": 1080,
+      "endFrame": 1200,
+      "startSec": 36,
+      "endSec": 40,
+      "shot": "Full height, from Earth to the rail",
+      "action": "Gran drops her hand. Every world surges as one. The reins go taut. The Emperor sails out of his boots and into the dark.",
+      "dialogue": "Gran: HAUL!",
+      "sound": "One enormous human downbeat. Two little shoe pops.",
+      "screenText": ""
+    },
+    {
+      "startFrame": 1200,
+      "endFrame": 1350,
+      "startSec": 40,
+      "endSec": 45,
+      "shot": "Chase the sun",
+      "action": "The abandoned throne tips. The sun rolls free. Light races along the links, melting each one. The frozen river cracks into moving water.",
+      "dialogue": "",
+      "sound": "The chord opens into the sound of a river in spring.",
+      "screenText": ""
+    },
+    {
+      "startFrame": 1350,
+      "endFrame": 1500,
+      "startSec": 45,
+      "endSec": 50,
+      "shot": "On the chariot step",
+      "action": "A crowd offers Gran the throne. She steps past the velvet cushion and pats the driver’s bench.",
+      "dialogue": "Gran: Does this thing still work?\nGrandchild: Where to?",
+      "sound": "Old springs creak. The low voice hums again.",
+      "screenText": ""
+    },
+    {
+      "startFrame": 1500,
+      "endFrame": 1650,
+      "startSec": 50,
+      "endSec": 55,
+      "shot": "Drift toward the violet world",
+      "action": "Gran leans her good ear against the rail and grins. A violet mountain on the horizon turns its head.",
+      "dialogue": "Gran: I want to meet whoever was singing bass.",
+      "sound": "The humming stops with a surprised inhale.",
+      "screenText": ""
+    },
+    {
+      "startFrame": 1650,
+      "endFrame": 1770,
+      "startSec": 55,
+      "endSec": 59,
+      "shot": "Reverse on an enormous shy face",
+      "action": "A mountain-sized being smooths its hair. It rehearses a tiny wave, then taps a spoon against the rail.",
+      "dialogue": "",
+      "sound": "Three delicate taps on a very large spoon.",
+      "screenText": ""
+    }
+  ],
+  "group": "Beast mode",
+  "format": "Last Second Twist · narrative variation",
+  "fps": 30,
+  "durationFrames": 1770,
+  "durationSeconds": 59,
+  "canvas": [
+    1080,
+    1920
+  ],
+  "timing": "Planned edit, end frame exclusive. Subtitle speech verbatim without speaker labels. Screen text is separate."
+}

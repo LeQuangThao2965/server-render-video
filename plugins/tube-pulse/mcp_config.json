@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "tube-pulse-mcp": {
+      "command": "python",
+      "args": [
+        "server/mcp_server.py"
+      ]
+    }
+  }
+}

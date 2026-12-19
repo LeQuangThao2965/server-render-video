@@ -1,0 +1,29 @@
+{
+  "fps": 30,
+  "bpm": null,
+  "source": "Archived clock.wav cues only. The current episode is silent pending music selection.",
+  "active": false,
+  "cues": [
+    {"frame": 195, "time_seconds": 6.5, "cue": "wet footfall"},
+    {"frame": 212, "time_seconds": 7.0667, "cue": "wet footfall"},
+    {"frame": 245, "time_seconds": 8.1667, "cue": "wet footfall"},
+    {"frame": 270, "time_seconds": 9.0, "cue": "wet footfall"},
+    {"frame": 282, "time_seconds": 9.4, "cue": "ascension punch"},
+    {"frame": 311, "time_seconds": 10.3667, "cue": "ascension punch"},
+    {"frame": 366, "time_seconds": 12.2, "cue": "judgment tug"},
+    {"frame": 443, "time_seconds": 14.7667, "cue": "judgment tug"},
+    {"frame": 473, "time_seconds": 15.7667, "cue": "ascension punch"},
+    {"frame": 507, "time_seconds": 16.9, "cue": "ascension punch"},
+    {"frame": 528, "time_seconds": 17.6, "cue": "judgment tug"},
+    {"frame": 550, "time_seconds": 18.3333, "cue": "glass break"},
+    {"frame": 668, "time_seconds": 22.2667, "cue": "judgment knee contact"},
+    {"frame": 686, "time_seconds": 22.8667, "cue": "glass break"},
+    {"frame": 713, "time_seconds": 23.7667, "cue": "shadow backlash"},
+    {"frame": 775, "time_seconds": 25.8333, "cue": "shadow backlash"},
+    {"frame": 922, "time_seconds": 30.7333, "cue": "reversed click"},
+    {"frame": 935, "time_seconds": 31.1667, "cue": "reversed click"},
+    {"frame": 944, "time_seconds": 31.4667, "cue": "reversed click"},
+    {"frame": 951, "time_seconds": 31.7, "cue": "reversed click"},
+    {"frame": 986, "time_seconds": 32.8667, "cue": "suction"}
+  ]
+}

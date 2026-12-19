@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "tube_pulse_mcp": {
+      "command": "python",
+      "args": [
+        "d:/Notebook/ProjectYoutube/monatize-youtube-channel/plugins/tube-pulse/server/mcp_server.py"
+      ],
+      "cwd": "d:/Notebook/ProjectYoutube/monatize-youtube-channel"
+    }
+  }
+}

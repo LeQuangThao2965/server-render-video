@@ -1,0 +1,464 @@
+{
+  "board": "blueprints/wrath-board.svg",
+  "references": [
+    {
+      "id": "O9dyrnjhzUQ",
+      "url": "https://www.youtube.com/watch?v=O9dyrnjhzUQ",
+      "clip": "projects/contents-vault/references/_local_media/O9dyrnjhzUQ_11_13.mp4",
+      "samples": [
+        {
+          "frame": 12,
+          "sha256": "7c0d8325c518064ce51a22723c8ce91a761a9de16ffed8c4cc45694e8ac6dcdc",
+          "observed": "Hàng hai, nhân vật đỏ thu vai và tay ra sau tạo thế nén lực."
+        },
+        {
+          "frame": 18,
+          "sha256": "53fb602e74dd8499b5d2c0e03a1f376f5226cb06f75f261d9c19315ca311f058",
+          "observed": "Tay duỗi chạm cổng, tia lóe vàng bùng tại điểm va chạm."
+        },
+        {
+          "frame": 24,
+          "sha256": "a2fc5a3a4caa5119bd6cb9d15cf859d4ce4c5eaf56e3b78c5ab7f43cc2f842d6",
+          "observed": "Nhân vật đỏ lùi khỏi cổng, dựng thẳng thân và giơ hai tay."
+        },
+        {
+          "frame": 36,
+          "sha256": "9fd14431641cc6174168b7eebf8a315f1be390b33df59e5a64ada67791bb68b2",
+          "observed": "Đòn đánh thứ hai vào cổng kèm tia lửa; hàng một đổi cỡ cảnh."
+        },
+        {
+          "frame": 48,
+          "sha256": "41adc36c86893d6c96c72b3a4393a4c36d3bf60ae18ca7213de2607ce6d2a01a",
+          "observed": "Khung rộng thấy bức tường gai ép sát và khoảng trống trước cổng."
+        }
+      ]
+    },
+    {
+      "id": "iBzLtNUspY0",
+      "url": "https://www.youtube.com/watch?v=iBzLtNUspY0",
+      "clip": "projects/research-vault/alan-becker/iBzLtNUspY0/_local_media/source.mp4",
+      "samples": [
+        {
+          "frame": 24,
+          "sha256": "c2a6a33b53146752348095fbd1492f9189027ec6060a9e95925374462c9ef713",
+          "observed": "Giữ tư thế giương cung căng dây ổn định trước khi bắn."
+        },
+        {
+          "frame": 32,
+          "sha256": "ac116718f3f61fd2a3bdc3df3422561403009f9cc57ed7e0beb71d05a9d1f2d0",
+          "observed": "Camera bắt đầu lia ngang theo hướng bắn qua tán cây."
+        },
+        {
+          "frame": 39,
+          "sha256": "603db67c25d17b705d7452d9fc1772c183ee40ba293dc8ae0ca63dc7c37dcf91",
+          "observed": "Mũi tên bay rõ hướng giữa nền rừng sạch, không bị rối tiền cảnh."
+        }
+      ]
+    }
+  ],
+  "shots": [
+    {
+      "frames": [
+        165,
+        206
+      ],
+      "panel": "W1",
+      "ref": "O9dyrnjhzUQ",
+      "evidence": [
+        12,
+        48
+      ],
+      "framing": "wide",
+      "maxShare": 0.45,
+      "poseIntent": "action",
+      "angle": "ngang tầm phố",
+      "move": "tĩnh toàn cảnh",
+      "purpose": "Thấy toàn bộ đường chạy và khoảng cách tới hai kẻ trốn",
+      "action": "Người cha lao đuổi trên phố mưa, hai bóng đen chạy phía trước"
+    },
+    {
+      "frames": [
+        207,
+        232
+      ],
+      "panel": "W2",
+      "ref": "O9dyrnjhzUQ",
+      "evidence": [
+        12,
+        48
+      ],
+      "framing": "close",
+      "maxShare": 1.55,
+      "poseIntent": "action",
+      "angle": "sát mặt đường",
+      "move": "theo chân 1.85",
+      "purpose": "Nhấn lực đạp chân và tia nước bắn",
+      "action": "Cận đôi giày đạp mạnh xuống vũng nước tăng tốc"
+    },
+    {
+      "frames": [
+        233,
+        251
+      ],
+      "panel": "W3",
+      "ref": "iBzLtNUspY0",
+      "evidence": [
+        24,
+        39
+      ],
+      "framing": "medium",
+      "maxShare": 0.72,
+      "poseIntent": "action",
+      "angle": "ngang hông",
+      "move": "theo hông 1.08",
+      "purpose": "Đọc nhịp rút ngắn khoảng cách",
+      "action": "Người cha tăng tốc áp sát hai kẻ bỏ chạy"
+    },
+    {
+      "frames": [
+        252,
+        287
+      ],
+      "panel": "W4",
+      "ref": "O9dyrnjhzUQ",
+      "evidence": [
+        12,
+        48
+      ],
+      "framing": "medium",
+      "maxShare": 0.7,
+      "poseIntent": "action",
+      "angle": "ngang vai",
+      "move": "tĩnh 1.02",
+      "purpose": "Thấy cú vồ hụt và độ trễ",
+      "action": "Vươn tay vồ hụt khi kẻ chạy đầu né sang"
+    },
+    {
+      "frames": [
+        288,
+        327
+      ],
+      "panel": "W5",
+      "ref": "O9dyrnjhzUQ",
+      "evidence": [
+        12,
+        48
+      ],
+      "framing": "close",
+      "maxShare": 1.25,
+      "poseIntent": "action",
+      "angle": "vai nhìn lên",
+      "move": "đẩy nhẹ 1.75",
+      "purpose": "Thấy bóng Witness thức tỉnh sau vai",
+      "action": "Đồng hồ và bóng Witness bừng sáng sau lưng"
+    },
+    {
+      "frames": [
+        328,
+        367
+      ],
+      "panel": "W6",
+      "ref": "O9dyrnjhzUQ",
+      "evidence": [
+        12,
+        48
+      ],
+      "framing": "wide",
+      "maxShare": 0.45,
+      "poseIntent": "action",
+      "angle": "toàn cảnh phố",
+      "move": "tĩnh toàn cảnh",
+      "purpose": "Thấy khoảng trống trước khi tung đòn đầu",
+      "action": "Lùi toàn cảnh trước khi người cha nén lực lao tới"
+    },
+    {
+      "frames": [
+        368,
+        393
+      ],
+      "panel": "W7",
+      "ref": "O9dyrnjhzUQ",
+      "evidence": [
+        12,
+        48
+      ],
+      "framing": "medium",
+      "maxShare": 0.75,
+      "poseIntent": "action",
+      "angle": "ngang hông",
+      "move": "đẩy nhẹ 1.08",
+      "purpose": "Đọc rõ nén lực, vung tay và điểm chạm f375",
+      "action": "Nén vai lùi trọng tâm rồi lao tới đánh gục kẻ thứ nhất"
+    },
+    {
+      "frames": [
+        394,
+        430
+      ],
+      "panel": "W8",
+      "ref": "O9dyrnjhzUQ",
+      "evidence": [
+        12,
+        48
+      ],
+      "framing": "medium",
+      "maxShare": 0.75,
+      "poseIntent": "action",
+      "angle": "ngang vai",
+      "move": "theo sau 1.06",
+      "purpose": "Thấy kẻ thứ hai hoảng loạn tách chạy",
+      "action": "Kẻ thứ hai né thoát và bứt chạy tiếp"
+    },
+    {
+      "frames": [
+        431,
+        477
+      ],
+      "panel": "W9",
+      "ref": "iBzLtNUspY0",
+      "evidence": [
+        24,
+        39
+      ],
+      "framing": "medium",
+      "maxShare": 0.75,
+      "poseIntent": "action",
+      "angle": "ngang hông",
+      "move": "theo đầu 1.08",
+      "purpose": "Đọc pha rượt đuổi đơn độc",
+      "action": "Người cha tiếp tục bám đuổi sát nút"
+    },
+    {
+      "frames": [
+        478,
+        504
+      ],
+      "panel": "W10",
+      "ref": "O9dyrnjhzUQ",
+      "evidence": [
+        12,
+        48
+      ],
+      "framing": "wide",
+      "maxShare": 0.45,
+      "poseIntent": "action",
+      "angle": "toàn cảnh phố",
+      "move": "tĩnh toàn cảnh",
+      "purpose": "Thấy cả hai giảm tốc và khoảng cách phanh",
+      "action": "Người cha trượt phanh dừng lại khi kẻ thứ hai khựng bước"
+    },
+    {
+      "frames": [
+        505,
+        537
+      ],
+      "panel": "W11",
+      "ref": "O9dyrnjhzUQ",
+      "evidence": [
+        12,
+        48
+      ],
+      "framing": "medium",
+      "maxShare": 0.85,
+      "poseIntent": "kneel",
+      "angle": "ngang vai",
+      "move": "tĩnh 1.18",
+      "purpose": "Thấy rõ tư thế quỳ giơ hai tay đầu hàng",
+      "action": "Kẻ chạy trốn quỳ sụp giơ hai tay đầu hàng"
+    },
+    {
+      "frames": [
+        538,
+        578
+      ],
+      "panel": "W12",
+      "ref": "O9dyrnjhzUQ",
+      "evidence": [
+        12,
+        48
+      ],
+      "framing": "medium",
+      "maxShare": 0.75,
+      "poseIntent": "upright",
+      "angle": "chính diện hông",
+      "move": "tĩnh 1.08",
+      "purpose": "Thấy dáng đứng thẳng kiên quyết giơ tay ra lệnh dừng",
+      "action": "Người cha đứng thẳng người, giơ lòng bàn tay ra lệnh dừng"
+    },
+    {
+      "frames": [
+        579,
+        608
+      ],
+      "panel": "W13",
+      "ref": "O9dyrnjhzUQ",
+      "evidence": [
+        12,
+        48
+      ],
+      "framing": "medium",
+      "maxShare": 0.75,
+      "poseIntent": "action",
+      "angle": "ngang hông",
+      "move": "tĩnh 1.05",
+      "purpose": "Thấy bóng tự ý trồi lên bất tuân lệnh dừng",
+      "action": "Vuốt bóng trồi từ mặt đường đánh gục kẻ đầu hàng tại f590"
+    },
+    {
+      "frames": [
+        609,
+        650
+      ],
+      "panel": "W14",
+      "ref": "O9dyrnjhzUQ",
+      "evidence": [
+        12,
+        48
+      ],
+      "framing": "close",
+      "maxShare": 1.25,
+      "poseIntent": "action",
+      "angle": "cận mặt và tay",
+      "move": "đẩy nhẹ 1.65",
+      "purpose": "Tiết lộ sự bàng hoàng khi nhìn bàn tay mình",
+      "action": "Người cha sững sờ nhìn bàn tay vừa mất kiểm soát"
+    },
+    {
+      "frames": [
+        651,
+        700
+      ],
+      "panel": "W15",
+      "ref": "O9dyrnjhzUQ",
+      "evidence": [
+        12,
+        48
+      ],
+      "framing": "medium",
+      "maxShare": 0.85,
+      "poseIntent": "action",
+      "angle": "ngang vai",
+      "move": "tĩnh 1.15",
+      "purpose": "Thấy sợi xích bóng trói ngược cổ tay",
+      "action": "Bóng Witness phóng dây xích trói chặt cổ tay phải"
+    },
+    {
+      "frames": [
+        701,
+        737
+      ],
+      "panel": "W16",
+      "ref": "O9dyrnjhzUQ",
+      "evidence": [
+        12,
+        48
+      ],
+      "framing": "medium",
+      "maxShare": 0.75,
+      "poseIntent": "action",
+      "angle": "ngang hông",
+      "move": "kéo theo 1.05",
+      "purpose": "Đọc lực giật lùi mạnh về phía sau",
+      "action": "Bóng giật mạnh người cha ngã ngửa về sau tại f713"
+    },
+    {
+      "frames": [
+        738,
+        761
+      ],
+      "panel": "W17",
+      "ref": "O9dyrnjhzUQ",
+      "evidence": [
+        12,
+        48
+      ],
+      "framing": "close",
+      "maxShare": 1.25,
+      "poseIntent": "action",
+      "angle": "cận mặt",
+      "move": "tĩnh 1.70",
+      "purpose": "Thấy khoảnh khắc phản bội cận mặt",
+      "action": "Bóng lao trùm tới trước ánh mắt kinh hoàng"
+    },
+    {
+      "frames": [
+        762,
+        798
+      ],
+      "panel": "W18",
+      "ref": "O9dyrnjhzUQ",
+      "evidence": [
+        12,
+        48
+      ],
+      "framing": "close",
+      "maxShare": 1.45,
+      "poseIntent": "action",
+      "angle": "cận mặt nạ",
+      "move": "đẩy 1.75",
+      "purpose": "Thấy mặt nạ bóng nuốt trọn khuôn mặt",
+      "action": "Mặt nạ bóng tối khép kín lên đầu người cha"
+    },
+    {
+      "frames": [
+        799,
+        826
+      ],
+      "panel": "W19",
+      "ref": "O9dyrnjhzUQ",
+      "evidence": [
+        12,
+        48
+      ],
+      "framing": "wide",
+      "maxShare": 0.45,
+      "poseIntent": "action",
+      "angle": "toàn cảnh phố",
+      "move": "tĩnh toàn cảnh",
+      "purpose": "Cho không gian thở và thấy bóng người cô độc dưới nhật thực",
+      "action": "Kéo rộng toàn cảnh thấy thân hình đơn độc vừa bị chiếm hữu"
+    },
+    {
+      "frames": [
+        827,
+        872
+      ],
+      "panel": "W20",
+      "ref": "O9dyrnjhzUQ",
+      "evidence": [
+        12,
+        48
+      ],
+      "framing": "medium",
+      "maxShare": 0.75,
+      "poseIntent": "upright",
+      "angle": "chính diện toàn thân",
+      "move": "tĩnh 0.96",
+      "purpose": "Khẳng định dáng đứng thẳng cuối cùng của quái vật",
+      "action": "Đứng thẳng hoàn toàn nhìn thẳng máy quay, đóng dấu BECAME THE MONSTER"
+    }
+  ],
+  "apply": {
+    "camera-distance": {
+      "frame": 165,
+      "change": "Đặt 4 cú toàn cảnh rộng z=0.66-0.67 (f165, f328, f478, f799) thấy rõ phố và hai nhân vật"
+    },
+    "action-text": {
+      "frame": 165,
+      "change": "Giữ Wrath hoàn toàn không có phụ đề giải thích hành động"
+    },
+    "evidence-first": {
+      "frame": 370,
+      "change": "Đối chiếu nhịp nén f12, chạm f18 và lùi toàn cảnh f48 của Varkyn với đòn f370-377"
+    },
+    "upright-intent": {
+      "frame": 827,
+      "change": "Dùng posture standing nâng hông thẳng gối ở f538-578 và f827-872"
+    },
+    "spacing-and-acting": {
+      "frame": 706,
+      "change": "Thêm chuyển trọng tâm bất đối xứng ở cú lao f370-377 và giật lùi f706-715"
+    }
+  },
+  "captions": []
+}

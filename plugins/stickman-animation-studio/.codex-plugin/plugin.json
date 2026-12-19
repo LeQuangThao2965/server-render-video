@@ -1,0 +1,9 @@
+{
+  "name": "stickman-animation-studio",
+  "version": "1.0.0",
+  "description": "Alan Becker-inspired stickman animation toolkit, reference breakdown script, FK rig, animating-on-twos timing, parallax backgrounds, and camera shake.",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Stickman Animation Studio"
+  }
+}

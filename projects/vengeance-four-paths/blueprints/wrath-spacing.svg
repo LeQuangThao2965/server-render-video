@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="936" viewBox="0 0 1280 936" font-family="Arial">
+<rect width="1280" height="936" fill="#100b18"/><text x="19" y="45" fill="#fff0ce" font-size="25">WRATH    /    A command the shadow ignores     •     Original blocking, 30 fps</text>
+<g transform="translate(18 78)">
+<rect width="405" height="203" rx="6" fill="#3f1222"/><text x="15" y="26" fill="#ffe6cd" font-size="17">165  /  Sprint</text>
+<circle cx="101" cy="93" r="49" fill="#100a16" stroke="#df344d"/><path d="M0 178H405" stroke="#df6477"/>
+<g transform="translate(245 178)" stroke="#ebc9c5" fill="none" stroke-linecap="round" stroke-width="7"><path d="M-25 -6L0 -37L16 -21L29 -14M0 -37L8 -76M-22 -52L5 -62L31 -43"/><circle cx="11" cy="-90" r="10"/></g><g transform="translate(330 178)" stroke="#ebc9c5" fill="none" stroke-linecap="round" stroke-width="7"><path d="M-25 -6L0 -37L16 -21L29 -14M0 -37L8 -76M-22 -52L5 -62L31 -43"/><circle cx="11" cy="-90" r="10"/></g>
+<g transform="translate(100 133)" stroke="#ff5468" stroke-width="10" fill="none" stroke-linecap="round"><path d="M-41 42L0 0L27 21L24 41"/><g transform="rotate(26)"><path d="M0 0V-48 M-32 -12L0 -40L33 -17"/><circle r="15" cy="-66" fill="#110915"/></g></g>
+
+</g>
+<g transform="translate(438 78)">
+<rect width="405" height="203" rx="6" fill="#3f1222"/><text x="15" y="26" fill="#ffe6cd" font-size="17">267  /  Miss</text>
+<circle cx="101" cy="93" r="49" fill="#100a16" stroke="#df344d"/><path d="M0 178H405" stroke="#df6477"/>
+<g transform="translate(259 178)" stroke="#ebc9c5" fill="none" stroke-linecap="round" stroke-width="7"><path d="M-26 0L0 -30L25 -3M0 -30L32 -38L44 -17"/><circle cx="40" cy="-50" r="10"/></g><g transform="translate(351 178)" stroke="#ebc9c5" fill="none" stroke-linecap="round" stroke-width="7"><path d="M-26 0L0 -30L25 -3M0 -30L32 -38L44 -17"/><circle cx="40" cy="-50" r="10"/></g>
+<g transform="translate(166 133)" stroke="#ff5468" stroke-width="10" fill="none" stroke-linecap="round"><path d="M-41 42L0 0L27 21L24 41"/><g transform="rotate(38)"><path d="M0 0V-48 M-32 -12L0 -40L33 -17"/><circle r="15" cy="-66" fill="#110915"/></g></g>
+
+</g>
+<g transform="translate(858 78)">
+<rect width="405" height="203" rx="6" fill="#3f1222"/><text x="15" y="26" fill="#ffe6cd" font-size="17">370  /  Coil</text>
+<circle cx="101" cy="93" r="49" fill="#100a16" stroke="#df344d"/><path d="M0 178H405" stroke="#df6477"/>
+<g transform="translate(285 178)" stroke="#ebc9c5" fill="none" stroke-linecap="round" stroke-width="7"><path d="M-25 -6L0 -37L16 -21L29 -14M0 -37L8 -76M-22 -52L5 -62L31 -43"/><circle cx="11" cy="-90" r="10"/></g><g transform="translate(358 178)" stroke="#ebc9c5" fill="none" stroke-linecap="round" stroke-width="7"><path d="M-25 -6L0 -37L16 -21L29 -14M0 -37L8 -76M-22 -52L5 -62L31 -43"/><circle cx="11" cy="-90" r="10"/></g>
+<g transform="translate(140 133)" stroke="#ff5468" stroke-width="10" fill="none" stroke-linecap="round"><path d="M-41 42L0 0L27 21L24 41"/><g transform="rotate(-23)"><path d="M0 0V-48 M-32 -12L0 -40L33 -17"/><circle r="15" cy="-66" fill="#110915"/></g></g>
+
+</g>
+<g transform="translate(18 298)">
+<rect width="405" height="203" rx="6" fill="#3f1222"/><text x="15" y="26" fill="#ffe6cd" font-size="17">375  /  Strike</text>
+<circle cx="101" cy="93" r="49" fill="#100a16" stroke="#df344d"/><path d="M0 178H405" stroke="#df6477"/>
+<g transform="translate(295 178)" stroke="#ebc9c5" fill="none" stroke-linecap="round" stroke-width="7"><path d="M-25 -6L0 -37L16 -21L29 -14M0 -37L8 -76M-22 -52L5 -62L31 -43"/><circle cx="11" cy="-90" r="10"/></g><g transform="translate(371 178)" stroke="#ebc9c5" fill="none" stroke-linecap="round" stroke-width="7"><path d="M-25 -6L0 -37L16 -21L29 -14M0 -37L8 -76M-22 -52L5 -62L31 -43"/><circle cx="11" cy="-90" r="10"/></g>
+<g transform="translate(202 133)" stroke="#ff5468" stroke-width="10" fill="none" stroke-linecap="round"><path d="M-41 42L0 0L27 21L24 41"/><g transform="rotate(31)"><path d="M0 0V-48 M-32 -12L0 -40L78 -49"/><circle r="15" cy="-66" fill="#110915"/></g></g>
+<path d="M93 116 Q177 32 295 86" stroke="#fc153e" stroke-width="12" fill="none"/>
+</g>
+<g transform="translate(438 298)">
+<rect width="405" height="203" rx="6" fill="#3f1222"/><text x="15" y="26" fill="#ffe6cd" font-size="17">512  /  Kneel</text>
+<circle cx="101" cy="93" r="49" fill="#100a16" stroke="#df344d"/><path d="M0 178H405" stroke="#df6477"/>
+<g transform="translate(316 178)" stroke="#ebc9c5" fill="none" stroke-linecap="round" stroke-width="7"><path d="M-30 -3H15L0 -19V-55M-23 -72L-17 -41L0 -48L19 -38L23 -70"/><circle cx="0" cy="-68" r="10"/></g>
+<g transform="translate(155 133)" stroke="#ff5468" stroke-width="10" fill="none" stroke-linecap="round"><path d="M-41 42L0 0L27 21L24 41"/><g transform="rotate(11)"><path d="M0 0V-48 M-32 -12L0 -40L33 -17"/><circle r="15" cy="-66" fill="#110915"/></g></g>
+
+</g>
+<g transform="translate(858 298)">
+<rect width="405" height="203" rx="6" fill="#3f1222"/><text x="15" y="26" fill="#ffe6cd" font-size="17">558  /  Stop</text>
+<circle cx="101" cy="93" r="49" fill="#100a16" stroke="#df344d"/><path d="M0 178H405" stroke="#df6477"/>
+<g transform="translate(311 178)" stroke="#ebc9c5" fill="none" stroke-linecap="round" stroke-width="7"><path d="M-30 -3H15L0 -19V-55M-23 -72L-17 -41L0 -48L19 -38L23 -70"/><circle cx="0" cy="-68" r="10"/></g>
+<g transform="translate(128 133)" stroke="#ff5468" stroke-width="10" fill="none" stroke-linecap="round"><path d="M-41 42L0 0L27 21L24 41"/><g transform="rotate(-7)"><path d="M0 0V-48 M-32 -12L0 -40L42 -40V-62"/><circle r="15" cy="-66" fill="#110915"/></g></g>
+
+</g>
+<g transform="translate(18 518)">
+<rect width="405" height="203" rx="6" fill="#3f1222"/><text x="15" y="26" fill="#ffe6cd" font-size="17">590  /  Disobey</text>
+<circle cx="101" cy="93" r="49" fill="#100a16" stroke="#df344d"/><path d="M0 178H405" stroke="#df6477"/>
+<g transform="translate(308 178)" stroke="#ebc9c5" fill="none" stroke-linecap="round" stroke-width="7"><path d="M-30 -3H15L0 -19V-55M-23 -72L-17 -41L0 -48L19 -38L23 -70"/><circle cx="0" cy="-68" r="10"/></g>
+<g transform="translate(110 133)" stroke="#ff5468" stroke-width="10" fill="none" stroke-linecap="round"><path d="M-41 42L0 0L27 21L24 41"/><g transform="rotate(-16)"><path d="M0 0V-48 M-32 -12L0 -40L42 -40V-62"/><circle r="15" cy="-66" fill="#110915"/></g></g>
+<path d="M93 116 Q278 184 308 132" stroke="#fc153e" stroke-width="12" fill="none"/>
+</g>
+<g transform="translate(438 518)">
+<rect width="405" height="203" rx="6" fill="#3f1222"/><text x="15" y="26" fill="#ffe6cd" font-size="17">713  /  Pull</text>
+<circle cx="101" cy="93" r="49" fill="#100a16" stroke="#df344d"/><path d="M0 178H405" stroke="#df6477"/>
+
+<g transform="translate(213 133)" stroke="#ff5468" stroke-width="10" fill="none" stroke-linecap="round"><path d="M-41 42L0 0L27 21L24 41"/><g transform="rotate(31)"><path d="M0 0V-48 M-32 -12L0 -40L42 -40V-62"/><circle r="15" cy="-66" fill="#110915"/></g></g>
+<path d="M93 116 Q177 32 260 97" stroke="#fc153e" stroke-width="12" fill="none"/>
+</g>
+<g transform="translate(858 518)">
+<rect width="405" height="203" rx="6" fill="#3f1222"/><text x="15" y="26" fill="#ffe6cd" font-size="17">830  /  Taken</text>
+<circle cx="101" cy="93" r="49" fill="#100a16" stroke="#df344d"/><path d="M0 178H405" stroke="#df6477"/>
+
+<g transform="translate(230 133)" stroke="#ff5468" stroke-width="10" fill="none" stroke-linecap="round"><path d="M-41 42L0 0L27 21L24 41"/><g transform="rotate(9)"><path d="M0 0V-48 M-32 -12L0 -40L33 -17"/><circle r="15" cy="-66" fill="#110915"/></g></g>
+
+<path d="M201 39L244 65L271 31L251 91L237 99L214 81Z" fill="#060913" stroke="#ff4459"/><path d="M222 65L235 72M257 63L243 72" stroke="white" stroke-width="5"/></g>
+<g fill="#edd7c4" font-size="18"><text x="26" y="778">First strike    /    hip spacing in world pixels    /    f370–377</text>
+<path d="M56 830H1200" stroke="#753944" stroke-width="2"/>
+<circle cx="60" cy="830" r="8" fill="#ff415e"/><text x="56" y="816" dx="0">370</text><circle cx="90" cy="830" r="8" fill="#ff415e"/><text x="86" y="856" dx="0">371</text><circle cx="180" cy="830" r="8" fill="#ff415e"/><text x="176" y="816" dx="0">372</text><circle cx="370" cy="830" r="8" fill="#ff415e"/><text x="366" y="816" dx="0">373</text><circle cx="710" cy="830" r="8" fill="#ff415e"/><text x="706" y="816" dx="0">374</text><circle cx="1110" cy="830" r="8" fill="#ff415e"/><text x="1106" y="816" dx="0">375</text><circle cx="1110" cy="851" r="8" fill="#ff415e"/><text x="1106" y="851" dx="19">376</text><circle cx="1110" cy="872" r="8" fill="#ff415e"/><text x="1106" y="872" dx="19">377</text>
+<text x="26" y="905">Gather  →  +3   +9   +19   +34   +40   0   0  →  recoil         •         Design targets, independent of camera motion</text></g></svg>

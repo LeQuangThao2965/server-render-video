@@ -1,0 +1,617 @@
+{
+  "video": {
+    "fps": 23.976,
+    "width": 1280,
+    "height": 720,
+    "totalFrames": 5755,
+    "durationSec": 240.03
+  },
+  "summary": {
+    "shotCount": 40,
+    "avgShotSec": 6.0,
+    "medianShotSec": 3.02,
+    "overallDuplicateRatio": 0.185,
+    "holdRunLengthHist": {
+      "1": 4259,
+      "2": 387,
+      "4": 4,
+      "6": 29,
+      "3": 9,
+      "5": 1
+    }
+  },
+  "shots": [
+    {
+      "shot": 1,
+      "startFrame": 0,
+      "endFrame": 104,
+      "frames": 105,
+      "durationSec": 4.38,
+      "duplicateRatio": 0.067,
+      "cameraType": "pan",
+      "meanCamShiftPx160": 1.658,
+      "motionScore": 14.51
+    },
+    {
+      "shot": 2,
+      "startFrame": 105,
+      "endFrame": 321,
+      "frames": 217,
+      "durationSec": 9.05,
+      "duplicateRatio": 0.519,
+      "cameraType": "pan",
+      "meanCamShiftPx160": 1.749,
+      "motionScore": 4.414
+    },
+    {
+      "shot": 3,
+      "startFrame": 322,
+      "endFrame": 454,
+      "frames": 133,
+      "durationSec": 5.55,
+      "duplicateRatio": 0.068,
+      "cameraType": "static",
+      "meanCamShiftPx160": 0.139,
+      "motionScore": 2.611
+    },
+    {
+      "shot": 4,
+      "startFrame": 455,
+      "endFrame": 508,
+      "frames": 54,
+      "durationSec": 2.25,
+      "duplicateRatio": 0.075,
+      "cameraType": "pan",
+      "meanCamShiftPx160": 0.549,
+      "motionScore": 4.142
+    },
+    {
+      "shot": 5,
+      "startFrame": 509,
+      "endFrame": 549,
+      "frames": 41,
+      "durationSec": 1.71,
+      "duplicateRatio": 0.875,
+      "cameraType": "pan",
+      "meanCamShiftPx160": 1.685,
+      "motionScore": 0.747
+    },
+    {
+      "shot": 6,
+      "startFrame": 550,
+      "endFrame": 680,
+      "frames": 131,
+      "durationSec": 5.46,
+      "duplicateRatio": 0.015,
+      "cameraType": "pan",
+      "meanCamShiftPx160": 1.718,
+      "motionScore": 16.666
+    },
+    {
+      "shot": 7,
+      "startFrame": 681,
+      "endFrame": 793,
+      "frames": 113,
+      "durationSec": 4.71,
+      "duplicateRatio": 0.062,
+      "cameraType": "static",
+      "meanCamShiftPx160": 0.146,
+      "motionScore": 4.06
+    },
+    {
+      "shot": 8,
+      "startFrame": 794,
+      "endFrame": 868,
+      "frames": 75,
+      "durationSec": 3.13,
+      "duplicateRatio": 0.0,
+      "cameraType": "shake",
+      "meanCamShiftPx160": 1.645,
+      "motionScore": 26.945
+    },
+    {
+      "shot": 9,
+      "startFrame": 869,
+      "endFrame": 971,
+      "frames": 103,
+      "durationSec": 4.3,
+      "duplicateRatio": 0.284,
+      "cameraType": "static",
+      "meanCamShiftPx160": 0.168,
+      "motionScore": 1.888
+    },
+    {
+      "shot": 10,
+      "startFrame": 972,
+      "endFrame": 1096,
+      "frames": 125,
+      "durationSec": 5.21,
+      "duplicateRatio": 0.0,
+      "cameraType": "pan",
+      "meanCamShiftPx160": 1.159,
+      "motionScore": 15.948
+    },
+    {
+      "shot": 11,
+      "startFrame": 1097,
+      "endFrame": 1251,
+      "frames": 155,
+      "durationSec": 6.46,
+      "duplicateRatio": 0.494,
+      "cameraType": "static",
+      "meanCamShiftPx160": 0.074,
+      "motionScore": 1.334
+    },
+    {
+      "shot": 12,
+      "startFrame": 1252,
+      "endFrame": 1381,
+      "frames": 130,
+      "durationSec": 5.42,
+      "duplicateRatio": 0.0,
+      "cameraType": "static",
+      "meanCamShiftPx160": 0.23,
+      "motionScore": 6.449
+    },
+    {
+      "shot": 13,
+      "startFrame": 1382,
+      "endFrame": 1415,
+      "frames": 34,
+      "durationSec": 1.42,
+      "duplicateRatio": 1.0,
+      "cameraType": "static",
+      "meanCamShiftPx160": 0.008,
+      "motionScore": 0.071
+    },
+    {
+      "shot": 14,
+      "startFrame": 1416,
+      "endFrame": 1483,
+      "frames": 68,
+      "durationSec": 2.84,
+      "duplicateRatio": 0.0,
+      "cameraType": "static",
+      "meanCamShiftPx160": 0.228,
+      "motionScore": 7.284
+    },
+    {
+      "shot": 15,
+      "startFrame": 1484,
+      "endFrame": 1511,
+      "frames": 28,
+      "durationSec": 1.17,
+      "duplicateRatio": 0.778,
+      "cameraType": "static",
+      "meanCamShiftPx160": 0.036,
+      "motionScore": 0.504
+    },
+    {
+      "shot": 16,
+      "startFrame": 1512,
+      "endFrame": 1577,
+      "frames": 66,
+      "durationSec": 2.75,
+      "duplicateRatio": 0.0,
+      "cameraType": "static",
+      "meanCamShiftPx160": 0.254,
+      "motionScore": 4.864
+    },
+    {
+      "shot": 17,
+      "startFrame": 1578,
+      "endFrame": 1611,
+      "frames": 34,
+      "durationSec": 1.42,
+      "duplicateRatio": 0.03,
+      "cameraType": "static",
+      "meanCamShiftPx160": 0.264,
+      "motionScore": 2.561
+    },
+    {
+      "shot": 18,
+      "startFrame": 1612,
+      "endFrame": 1711,
+      "frames": 100,
+      "durationSec": 4.17,
+      "duplicateRatio": 0.121,
+      "cameraType": "pan",
+      "meanCamShiftPx160": 1.867,
+      "motionScore": 9.875
+    },
+    {
+      "shot": 19,
+      "startFrame": 1712,
+      "endFrame": 1751,
+      "frames": 40,
+      "durationSec": 1.67,
+      "duplicateRatio": 0.077,
+      "cameraType": "static",
+      "meanCamShiftPx160": 0.156,
+      "motionScore": 3.002
+    },
+    {
+      "shot": 20,
+      "startFrame": 1752,
+      "endFrame": 1802,
+      "frames": 51,
+      "durationSec": 2.13,
+      "duplicateRatio": 0.0,
+      "cameraType": "pan",
+      "meanCamShiftPx160": 0.369,
+      "motionScore": 3.663
+    },
+    {
+      "shot": 21,
+      "startFrame": 1803,
+      "endFrame": 1872,
+      "frames": 70,
+      "durationSec": 2.92,
+      "duplicateRatio": 0.565,
+      "cameraType": "static",
+      "meanCamShiftPx160": 0.055,
+      "motionScore": 2.125
+    },
+    {
+      "shot": 22,
+      "startFrame": 1873,
+      "endFrame": 1942,
+      "frames": 70,
+      "durationSec": 2.92,
+      "duplicateRatio": 1.0,
+      "cameraType": "static",
+      "meanCamShiftPx160": 0.012,
+      "motionScore": 0.073
+    },
+    {
+      "shot": 23,
+      "startFrame": 1943,
+      "endFrame": 2019,
+      "frames": 77,
+      "durationSec": 3.21,
+      "duplicateRatio": 0.355,
+      "cameraType": "static",
+      "meanCamShiftPx160": 0.274,
+      "motionScore": 2.952
+    },
+    {
+      "shot": 24,
+      "startFrame": 2020,
+      "endFrame": 2084,
+      "frames": 65,
+      "durationSec": 2.71,
+      "duplicateRatio": 0.25,
+      "cameraType": "static",
+      "meanCamShiftPx160": 0.23,
+      "motionScore": 6.188
+    },
+    {
+      "shot": 25,
+      "startFrame": 2085,
+      "endFrame": 2213,
+      "frames": 129,
+      "durationSec": 5.38,
+      "duplicateRatio": 0.914,
+      "cameraType": "static",
+      "meanCamShiftPx160": 0.022,
+      "motionScore": 0.285
+    },
+    {
+      "shot": 26,
+      "startFrame": 2214,
+      "endFrame": 2754,
+      "frames": 541,
+      "durationSec": 22.56,
+      "duplicateRatio": 0.241,
+      "cameraType": "static",
+      "meanCamShiftPx160": 0.121,
+      "motionScore": 2.446
+    },
+    {
+      "shot": 27,
+      "startFrame": 2755,
+      "endFrame": 3062,
+      "frames": 308,
+      "durationSec": 12.85,
+      "duplicateRatio": 0.134,
+      "cameraType": "static",
+      "meanCamShiftPx160": 0.262,
+      "motionScore": 7.398
+    },
+    {
+      "shot": 28,
+      "startFrame": 3063,
+      "endFrame": 4204,
+      "frames": 1142,
+      "durationSec": 47.63,
+      "duplicateRatio": 0.069,
+      "cameraType": "pan",
+      "meanCamShiftPx160": 0.757,
+      "motionScore": 7.64
+    },
+    {
+      "shot": 29,
+      "startFrame": 4205,
+      "endFrame": 4229,
+      "frames": 25,
+      "durationSec": 1.04,
+      "duplicateRatio": 0.208,
+      "cameraType": "shake",
+      "meanCamShiftPx160": 7.638,
+      "motionScore": 7.599
+    },
+    {
+      "shot": 30,
+      "startFrame": 4230,
+      "endFrame": 4235,
+      "frames": 6,
+      "durationSec": 0.25,
+      "duplicateRatio": 0.0,
+      "cameraType": "pan",
+      "meanCamShiftPx160": 5.81,
+      "motionScore": 8.669
+    },
+    {
+      "shot": 31,
+      "startFrame": 4236,
+      "endFrame": 4244,
+      "frames": 9,
+      "durationSec": 0.38,
+      "duplicateRatio": 0.25,
+      "cameraType": "static",
+      "meanCamShiftPx160": 0.215,
+      "motionScore": 8.917
+    },
+    {
+      "shot": 32,
+      "startFrame": 4245,
+      "endFrame": 4424,
+      "frames": 180,
+      "durationSec": 7.51,
+      "duplicateRatio": 0.034,
+      "cameraType": "pan",
+      "meanCamShiftPx160": 0.709,
+      "motionScore": 20.459
+    },
+    {
+      "shot": 33,
+      "startFrame": 4425,
+      "endFrame": 4434,
+      "frames": 10,
+      "durationSec": 0.42,
+      "duplicateRatio": 0.222,
+      "cameraType": "shake",
+      "meanCamShiftPx160": 5.79,
+      "motionScore": 16.584
+    },
+    {
+      "shot": 34,
+      "startFrame": 4435,
+      "endFrame": 4584,
+      "frames": 150,
+      "durationSec": 6.26,
+      "duplicateRatio": 0.0,
+      "cameraType": "shake",
+      "meanCamShiftPx160": 2.082,
+      "motionScore": 24.21
+    },
+    {
+      "shot": 35,
+      "startFrame": 4585,
+      "endFrame": 4600,
+      "frames": 16,
+      "durationSec": 0.67,
+      "duplicateRatio": 0.0,
+      "cameraType": "shake",
+      "meanCamShiftPx160": 1.902,
+      "motionScore": 28.73
+    },
+    {
+      "shot": 36,
+      "startFrame": 4601,
+      "endFrame": 4610,
+      "frames": 10,
+      "durationSec": 0.42,
+      "duplicateRatio": 0.0,
+      "cameraType": "shake",
+      "meanCamShiftPx160": 31.472,
+      "motionScore": 14.249
+    },
+    {
+      "shot": 37,
+      "startFrame": 4611,
+      "endFrame": 4632,
+      "frames": 22,
+      "durationSec": 0.92,
+      "duplicateRatio": 0.0,
+      "cameraType": "shake",
+      "meanCamShiftPx160": 12.085,
+      "motionScore": 9.475
+    },
+    {
+      "shot": 38,
+      "startFrame": 4633,
+      "endFrame": 4669,
+      "frames": 37,
+      "durationSec": 1.54,
+      "duplicateRatio": 0.972,
+      "cameraType": "pan",
+      "meanCamShiftPx160": 1.226,
+      "motionScore": 0.073
+    },
+    {
+      "shot": 39,
+      "startFrame": 4670,
+      "endFrame": 5067,
+      "frames": 398,
+      "durationSec": 16.6,
+      "duplicateRatio": 0.159,
+      "cameraType": "pan",
+      "meanCamShiftPx160": 1.76,
+      "motionScore": 8.336
+    },
+    {
+      "shot": 40,
+      "startFrame": 5068,
+      "endFrame": 5754,
+      "frames": 687,
+      "durationSec": 28.65,
+      "duplicateRatio": 0.121,
+      "cameraType": "pan",
+      "meanCamShiftPx160": 0.404,
+      "motionScore": 6.695
+    }
+  ],
+  "samplePalettes": [
+    {
+      "shot": 1,
+      "colors": [
+        {
+          "hex": "#2b2925",
+          "pct": 26.1
+        },
+        {
+          "hex": "#a1ac88",
+          "pct": 18.8
+        },
+        {
+          "hex": "#735d4a",
+          "pct": 18.0
+        },
+        {
+          "hex": "#90896f",
+          "pct": 16.8
+        },
+        {
+          "hex": "#c2d29c",
+          "pct": 11.9
+        },
+        {
+          "hex": "#773038",
+          "pct": 8.4
+        }
+      ]
+    },
+    {
+      "shot": 2,
+      "colors": [
+        {
+          "hex": "#000000",
+          "pct": 52.1
+        },
+        {
+          "hex": "#061348",
+          "pct": 18.4
+        },
+        {
+          "hex": "#113fd9",
+          "pct": 15.5
+        },
+        {
+          "hex": "#4681d5",
+          "pct": 9.1
+        },
+        {
+          "hex": "#00000f",
+          "pct": 4.5
+        },
+        {
+          "hex": "#0c000b",
+          "pct": 0.3
+        }
+      ]
+    },
+    {
+      "shot": 3,
+      "colors": [
+        {
+          "hex": "#1b1621",
+          "pct": 21.3
+        },
+        {
+          "hex": "#675f63",
+          "pct": 20.0
+        },
+        {
+          "hex": "#857d78",
+          "pct": 16.8
+        },
+        {
+          "hex": "#453a4b",
+          "pct": 15.7
+        },
+        {
+          "hex": "#353141",
+          "pct": 14.6
+        },
+        {
+          "hex": "#b5a999",
+          "pct": 11.7
+        }
+      ]
+    },
+    {
+      "shot": 4,
+      "colors": [
+        {
+          "hex": "#5a2a12",
+          "pct": 23.3
+        },
+        {
+          "hex": "#190a0c",
+          "pct": 19.9
+        },
+        {
+          "hex": "#411208",
+          "pct": 16.7
+        },
+        {
+          "hex": "#4e1d0a",
+          "pct": 16.1
+        },
+        {
+          "hex": "#b08b73",
+          "pct": 13.1
+        },
+        {
+          "hex": "#745343",
+          "pct": 10.9
+        }
+      ]
+    },
+    {
+      "shot": 5,
+      "colors": [
+        {
+          "hex": "#000000",
+          "pct": 96.2
+        },
+        {
+          "hex": "#8780c7",
+          "pct": 1.6
+        },
+        {
+          "hex": "#dcdcca",
+          "pct": 1.0
+        },
+        {
+          "hex": "#010000",
+          "pct": 0.5
+        },
+        {
+          "hex": "#3b375a",
+          "pct": 0.4
+        },
+        {
+          "hex": "#000007",
+          "pct": 0.3
+        }
+      ]
+    }
+  ],
+  "denseSheets": [
+    "projects\\research-vault\\alan-becker\\Kyhr9mNSQUk\\sheets\\dense_shot08.png",
+    "projects\\research-vault\\alan-becker\\Kyhr9mNSQUk\\sheets\\dense_shot34.png",
+    "projects\\research-vault\\alan-becker\\Kyhr9mNSQUk\\sheets\\dense_shot32.png"
+  ]
+}

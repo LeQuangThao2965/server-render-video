@@ -1,0 +1,40 @@
+{
+  "name": "shorts-studio-local",
+  "plugins": [
+    {
+      "name": "shorts-forge",
+      "source": {
+        "path": "../../plugins/shorts-forge",
+        "source": "local"
+      }
+    },
+    {
+      "name": "tube-pulse",
+      "source": {
+        "path": "../../plugins/tube-pulse",
+        "source": "local"
+      }
+    },
+    {
+      "name": "shorts-story-craft",
+      "source": {
+        "path": "../../plugins/shorts-story-craft",
+        "source": "local"
+      }
+    },
+    {
+      "name": "stickman-animation-studio",
+      "source": {
+        "path": "../../plugins/stickman-animation-studio",
+        "source": "local"
+      }
+    },
+    {
+      "name": "roblox-animation-studio",
+      "source": {
+        "path": "../../plugins/roblox-animation-studio",
+        "source": "local"
+      }
+    }
+  ]
+}

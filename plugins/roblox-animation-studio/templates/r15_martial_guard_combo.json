@@ -1,0 +1,76 @@
+{
+  "name": "r15_martial_guard_combo",
+  "rig_type": "R15",
+  "fps": 30,
+  "duration_frames": 24,
+  "loop": true,
+  "description": "Tight R15 martial arts cross-guard into counter-hook with waist counter-rotation, bent elbows, and grounded knees.",
+  "keyframes": [
+    {
+      "frame": 0,
+      "interpolation": "BEZIER",
+      "label": "Cross-Block Guard",
+      "bones": {
+        "LowerTorso": { "location": [0.0, 0.0, -0.22], "rotation_deg": [8.0, 0.0, -15.0], "scale": [1.0, 1.0, 1.0] },
+        "UpperTorso": { "location": [0.0, 0.0, 0.0], "rotation_deg": [12.0, 0.0, -18.0], "scale": [1.0, 1.0, 1.0] },
+        "Head": { "location": [0.0, 0.0, 0.0], "rotation_deg": [-10.0, 0.0, 25.0], "scale": [1.0, 1.0, 1.0] },
+        "LeftUpperArm": { "location": [0.0, 0.0, 0.0], "rotation_deg": [-65.0, 0.0, 22.0], "scale": [1.0, 1.0, 1.0] },
+        "LeftLowerArm": { "location": [0.0, 0.0, 0.0], "rotation_deg": [-95.0, 0.0, 0.0], "scale": [1.0, 1.0, 1.0] },
+        "LeftHand": { "location": [0.0, 0.0, 0.0], "rotation_deg": [0.0, 0.0, 0.0], "scale": [1.0, 1.0, 1.0] },
+        "RightUpperArm": { "location": [0.0, 0.0, 0.0], "rotation_deg": [-55.0, 0.0, -18.0], "scale": [1.0, 1.0, 1.0] },
+        "RightLowerArm": { "location": [0.0, 0.0, 0.0], "rotation_deg": [-100.0, 0.0, 0.0], "scale": [1.0, 1.0, 1.0] },
+        "RightHand": { "location": [0.0, 0.0, 0.0], "rotation_deg": [0.0, 0.0, 0.0], "scale": [1.0, 1.0, 1.0] },
+        "LeftUpperLeg": { "location": [0.0, 0.0, 0.0], "rotation_deg": [-35.0, 0.0, -10.0], "scale": [1.0, 1.0, 1.0] },
+        "LeftLowerLeg": { "location": [0.0, 0.0, 0.0], "rotation_deg": [48.0, 0.0, 0.0], "scale": [1.0, 1.0, 1.0] },
+        "LeftFoot": { "location": [0.0, 0.0, 0.0], "rotation_deg": [-13.0, 0.0, 0.0], "scale": [1.0, 1.0, 1.0] },
+        "RightUpperLeg": { "location": [0.0, 0.0, 0.0], "rotation_deg": [22.0, 0.0, 10.0], "scale": [1.0, 1.0, 1.0] },
+        "RightLowerLeg": { "location": [0.0, 0.0, 0.0], "rotation_deg": [32.0, 0.0, 0.0], "scale": [1.0, 1.0, 1.0] },
+        "RightFoot": { "location": [0.0, 0.0, 0.0], "rotation_deg": [-34.0, 0.0, 0.0], "scale": [1.0, 1.0, 1.0] }
+      }
+    },
+    {
+      "frame": 12,
+      "interpolation": "BEZIER",
+      "label": "Counter Hook",
+      "bones": {
+        "LowerTorso": { "location": [0.0, -0.2, -0.18], "rotation_deg": [10.0, 0.0, 22.0], "scale": [1.0, 1.0, 1.0] },
+        "UpperTorso": { "location": [0.0, 0.0, 0.0], "rotation_deg": [15.0, 0.0, 28.0], "scale": [1.0, 1.0, 1.0] },
+        "Head": { "location": [0.0, 0.0, 0.0], "rotation_deg": [-12.0, 0.0, -35.0], "scale": [1.0, 1.0, 1.0] },
+        "LeftUpperArm": { "location": [0.0, 0.0, 0.0], "rotation_deg": [-40.0, 0.0, -20.0], "scale": [1.0, 1.0, 1.0] },
+        "LeftLowerArm": { "location": [0.0, 0.0, 0.0], "rotation_deg": [-90.0, 0.0, 0.0], "scale": [1.0, 1.0, 1.0] },
+        "LeftHand": { "location": [0.0, 0.0, 0.0], "rotation_deg": [0.0, 0.0, 0.0], "scale": [1.0, 1.0, 1.0] },
+        "RightUpperArm": { "location": [0.0, 0.0, 0.0], "rotation_deg": [-75.0, 0.0, 35.0], "scale": [1.0, 1.0, 1.0] },
+        "RightLowerArm": { "location": [0.0, 0.0, 0.0], "rotation_deg": [-70.0, 0.0, 0.0], "scale": [1.0, 1.0, 1.0] },
+        "RightHand": { "location": [0.0, 0.0, 0.0], "rotation_deg": [0.0, 0.0, 0.0], "scale": [1.0, 1.0, 1.0] },
+        "LeftUpperLeg": { "location": [0.0, 0.0, 0.0], "rotation_deg": [-38.0, 0.0, -8.0], "scale": [1.0, 1.0, 1.0] },
+        "LeftLowerLeg": { "location": [0.0, 0.0, 0.0], "rotation_deg": [50.0, 0.0, 0.0], "scale": [1.0, 1.0, 1.0] },
+        "LeftFoot": { "location": [0.0, 0.0, 0.0], "rotation_deg": [-12.0, 0.0, 0.0], "scale": [1.0, 1.0, 1.0] },
+        "RightUpperLeg": { "location": [0.0, 0.0, 0.0], "rotation_deg": [25.0, 0.0, 8.0], "scale": [1.0, 1.0, 1.0] },
+        "RightLowerLeg": { "location": [0.0, 0.0, 0.0], "rotation_deg": [30.0, 0.0, 0.0], "scale": [1.0, 1.0, 1.0] },
+        "RightFoot": { "location": [0.0, 0.0, 0.0], "rotation_deg": [-35.0, 0.0, 0.0], "scale": [1.0, 1.0, 1.0] }
+      }
+    },
+    {
+      "frame": 24,
+      "interpolation": "BEZIER",
+      "label": "Return to Guard",
+      "bones": {
+        "LowerTorso": { "location": [0.0, 0.0, -0.22], "rotation_deg": [8.0, 0.0, -15.0], "scale": [1.0, 1.0, 1.0] },
+        "UpperTorso": { "location": [0.0, 0.0, 0.0], "rotation_deg": [12.0, 0.0, -18.0], "scale": [1.0, 1.0, 1.0] },
+        "Head": { "location": [0.0, 0.0, 0.0], "rotation_deg": [-10.0, 0.0, 25.0], "scale": [1.0, 1.0, 1.0] },
+        "LeftUpperArm": { "location": [0.0, 0.0, 0.0], "rotation_deg": [-65.0, 0.0, 22.0], "scale": [1.0, 1.0, 1.0] },
+        "LeftLowerArm": { "location": [0.0, 0.0, 0.0], "rotation_deg": [-95.0, 0.0, 0.0], "scale": [1.0, 1.0, 1.0] },
+        "LeftHand": { "location": [0.0, 0.0, 0.0], "rotation_deg": [0.0, 0.0, 0.0], "scale": [1.0, 1.0, 1.0] },
+        "RightUpperArm": { "location": [0.0, 0.0, 0.0], "rotation_deg": [-55.0, 0.0, -18.0], "scale": [1.0, 1.0, 1.0] },
+        "RightLowerArm": { "location": [0.0, 0.0, 0.0], "rotation_deg": [-100.0, 0.0, 0.0], "scale": [1.0, 1.0, 1.0] },
+        "RightHand": { "location": [0.0, 0.0, 0.0], "rotation_deg": [0.0, 0.0, 0.0], "scale": [1.0, 1.0, 1.0] },
+        "LeftUpperLeg": { "location": [0.0, 0.0, 0.0], "rotation_deg": [-35.0, 0.0, -10.0], "scale": [1.0, 1.0, 1.0] },
+        "LeftLowerLeg": { "location": [0.0, 0.0, 0.0], "rotation_deg": [48.0, 0.0, 0.0], "scale": [1.0, 1.0, 1.0] },
+        "LeftFoot": { "location": [0.0, 0.0, 0.0], "rotation_deg": [-13.0, 0.0, 0.0], "scale": [1.0, 1.0, 1.0] },
+        "RightUpperLeg": { "location": [0.0, 0.0, 0.0], "rotation_deg": [22.0, 0.0, 10.0], "scale": [1.0, 1.0, 1.0] },
+        "RightLowerLeg": { "location": [0.0, 0.0, 0.0], "rotation_deg": [32.0, 0.0, 0.0], "scale": [1.0, 1.0, 1.0] },
+        "RightFoot": { "location": [0.0, 0.0, 0.0], "rotation_deg": [-34.0, 0.0, 0.0], "scale": [1.0, 1.0, 1.0] }
+      }
+    }
+  ]
+}

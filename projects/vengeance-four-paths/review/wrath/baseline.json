@@ -1,0 +1,398 @@
+{
+  "composition": "VengeanceFourPathsEp01",
+  "scope": "wrath",
+  "frames": [
+    165,
+    872
+  ],
+  "count": 708,
+  "method": "Projected top of head circle to ground / inner row height. Excludes hair, props, labels and occlusion. This is a framing proxy, not visible pixels.",
+  "sceneH": 478,
+  "zoom": [
+    1,
+    2.7318
+  ],
+  "share": [
+    0.5043,
+    1.4736
+  ],
+  "medianShare": 0.695,
+  "tallerThanRow": 184,
+  "leastBendBothLegs": 52.8036,
+  "frame830": {
+    "f": 830,
+    "shot": "redVerdict",
+    "cut": 827,
+    "zoom": 1.2,
+    "x": 571,
+    "y": 476,
+    "hipX": 656.9514,
+    "top": 0.2024,
+    "bottom": 0.9368,
+    "frameShare": 0.7345,
+    "lean": 5.5874,
+    "planted": true,
+    "kneeL": 53.5278,
+    "kneeR": 53.5278
+  },
+  "targets": {
+    "wide": {
+      "maxShare": 0.45
+    },
+    "upright": {
+      "upright": true,
+      "maxKnee": 12,
+      "maxLean": 8
+    },
+    "standFrames": [
+      827,
+      833
+    ]
+  },
+  "issues": [
+    "No simultaneous two-foot plant, knee extension and upright trunk",
+    "No full shot meets the wide target"
+  ],
+  "cuts": [
+    {
+      "shot": "chase",
+      "frames": [
+        165,
+        206
+      ],
+      "zoom": [
+        1,
+        1
+      ],
+      "share": [
+        0.5075,
+        0.5354
+      ],
+      "verticalCropFrames": 0,
+      "wide": false
+    },
+    {
+      "shot": "boots",
+      "frames": [
+        207,
+        232
+      ],
+      "zoom": [
+        2.55,
+        2.7318
+      ],
+      "share": [
+        1.3109,
+        1.4736
+      ],
+      "verticalCropFrames": 26,
+      "wide": false
+    },
+    {
+      "shot": "race",
+      "frames": [
+        233,
+        251
+      ],
+      "zoom": [
+        1.27,
+        1.27
+      ],
+      "share": [
+        0.6407,
+        0.6949
+      ],
+      "verticalCropFrames": 0,
+      "wide": false
+    },
+    {
+      "shot": "feint",
+      "frames": [
+        252,
+        287
+      ],
+      "zoom": [
+        1.19,
+        1.19
+      ],
+      "share": [
+        0.5043,
+        0.6502
+      ],
+      "verticalCropFrames": 0,
+      "wide": false
+    },
+    {
+      "shot": "awakening",
+      "frames": [
+        288,
+        327
+      ],
+      "zoom": [
+        2.02,
+        2.2185
+      ],
+      "share": [
+        1.0802,
+        1.3548
+      ],
+      "verticalCropFrames": 40,
+      "wide": false
+    },
+    {
+      "shot": "hunt",
+      "frames": [
+        328,
+        367
+      ],
+      "zoom": [
+        1,
+        1
+      ],
+      "share": [
+        0.5104,
+        0.6104
+      ],
+      "verticalCropFrames": 0,
+      "wide": false
+    },
+    {
+      "shot": "claw",
+      "frames": [
+        368,
+        393
+      ],
+      "zoom": [
+        1.14,
+        1.247
+      ],
+      "share": [
+        0.5844,
+        0.6906
+      ],
+      "verticalCropFrames": 1,
+      "wide": false
+    },
+    {
+      "shot": "escape",
+      "frames": [
+        394,
+        430
+      ],
+      "zoom": [
+        1.23,
+        1.23
+      ],
+      "share": [
+        0.6285,
+        0.7473
+      ],
+      "verticalCropFrames": 0,
+      "wide": false
+    },
+    {
+      "shot": "pursuit",
+      "frames": [
+        431,
+        477
+      ],
+      "zoom": [
+        1.28,
+        1.28
+      ],
+      "share": [
+        0.6442,
+        0.6853
+      ],
+      "verticalCropFrames": 0,
+      "wide": false
+    },
+    {
+      "shot": "brake",
+      "frames": [
+        478,
+        504
+      ],
+      "zoom": [
+        1,
+        1
+      ],
+      "share": [
+        0.5262,
+        0.5382
+      ],
+      "verticalCropFrames": 0,
+      "wide": false
+    },
+    {
+      "shot": "surrender",
+      "frames": [
+        505,
+        537
+      ],
+      "zoom": [
+        1.6,
+        1.6
+      ],
+      "share": [
+        0.8523,
+        0.9585
+      ],
+      "verticalCropFrames": 33,
+      "wide": false
+    },
+    {
+      "shot": "refuse",
+      "frames": [
+        538,
+        578
+      ],
+      "zoom": [
+        1.68,
+        1.68
+      ],
+      "share": [
+        0.9988,
+        1.021
+      ],
+      "verticalCropFrames": 41,
+      "wide": false
+    },
+    {
+      "shot": "disobey",
+      "frames": [
+        579,
+        608
+      ],
+      "zoom": [
+        1.23,
+        1.337
+      ],
+      "share": [
+        0.6361,
+        0.7531
+      ],
+      "verticalCropFrames": 0,
+      "wide": false
+    },
+    {
+      "shot": "inspect",
+      "frames": [
+        609,
+        650
+      ],
+      "zoom": [
+        1.83,
+        2.2176
+      ],
+      "share": [
+        1.0564,
+        1.2486
+      ],
+      "verticalCropFrames": 42,
+      "wide": false
+    },
+    {
+      "shot": "tether",
+      "frames": [
+        651,
+        700
+      ],
+      "zoom": [
+        1.46,
+        1.46
+      ],
+      "share": [
+        0.7697,
+        0.8947
+      ],
+      "verticalCropFrames": 0,
+      "wide": false
+    },
+    {
+      "shot": "whiplash",
+      "frames": [
+        701,
+        737
+      ],
+      "zoom": [
+        1.2,
+        1.307
+      ],
+      "share": [
+        0.5479,
+        0.6796
+      ],
+      "verticalCropFrames": 0,
+      "wide": false
+    },
+    {
+      "shot": "betrayal",
+      "frames": [
+        738,
+        761
+      ],
+      "zoom": [
+        1.74,
+        1.74
+      ],
+      "share": [
+        0.9285,
+        0.9518
+      ],
+      "verticalCropFrames": 24,
+      "wide": false
+    },
+    {
+      "shot": "possession",
+      "frames": [
+        762,
+        798
+      ],
+      "zoom": [
+        2.1,
+        2.4142
+      ],
+      "share": [
+        1.1442,
+        1.4033
+      ],
+      "verticalCropFrames": 37,
+      "wide": false
+    },
+    {
+      "shot": "monster",
+      "frames": [
+        799,
+        826
+      ],
+      "zoom": [
+        1,
+        1
+      ],
+      "share": [
+        0.5059,
+        0.6024
+      ],
+      "verticalCropFrames": 0,
+      "wide": false
+    },
+    {
+      "shot": "redVerdict",
+      "frames": [
+        827,
+        872
+      ],
+      "zoom": [
+        1.2,
+        1.2
+      ],
+      "share": [
+        0.6899,
+        0.736
+      ],
+      "verticalCropFrames": 0,
+      "wide": false
+    }
+  ]
+}

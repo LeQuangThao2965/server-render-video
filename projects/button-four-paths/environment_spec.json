@@ -1,0 +1,50 @@
+{
+  "episode": "ButtonFourPaths",
+  "style": "rick-3d-quad-style",
+  "derived_from": [
+    "shorts-memory/refs/rick-style-3d/rea-out/01_railroads/dense_hook_0_3.5s_1.jpg",
+    "shorts-memory/refs/rick-style-3d/rea-out/04_crash/dense_climax_45.6_49s_1.jpg"
+  ],
+  "ground_plane_y": 0,
+  "colliders": [
+    { "id": "pedestal", "type": "cylinder", "x": 0, "y": 0, "z": 0, "radius": 0.9, "height": 1.2 }
+  ],
+  "palettes": {
+    "day_canyon": {
+      "sky": "#2563eb",
+      "fog": "#93c5fd",
+      "ground": "#d97706",
+      "cliff_primary": "#c2410c",
+      "cliff_secondary": "#ea580c",
+      "pedestal": "#475569",
+      "button": "#ef4444"
+    },
+    "sunset_gold": {
+      "sky": "#92400e",
+      "fog": "#f59e0b",
+      "ground": "#b45309",
+      "cliff_primary": "#7c2d12",
+      "cliff_secondary": "#d97706",
+      "pedestal": "#334155",
+      "button": "#ef4444"
+    },
+    "cool_twilight": {
+      "sky": "#0f2942",
+      "fog": "#38bdf8",
+      "ground": "#7c6044",
+      "cliff_primary": "#334155",
+      "cliff_secondary": "#475569",
+      "pedestal": "#334155",
+      "button": "#ef4444"
+    },
+    "rainy_night": {
+      "sky": "#050814",
+      "fog": "#1e1b4b",
+      "ground": "#0f172a",
+      "cliff_primary": "#1e1b4b",
+      "cliff_secondary": "#312e81",
+      "pedestal": "#1e293b",
+      "button": "#a855f7"
+    }
+  }
+}

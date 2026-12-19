@@ -1,0 +1,144 @@
+{
+  "id": 3,
+  "slug": "moon-patrol",
+  "title": "Moon Patrol",
+  "headline": "We Split Everything Except the Moon",
+  "pitch": "Two exes can divide up a whole apartment. Nobody knows who gets to report the moon when it comes out early.",
+  "hook": "A finger and thumb pinch the pale daytime moon out of the sky. A second hand steals it.",
+  "story": "The first time Jo rang me at work to report a crime, I nearly fell off a ladder.\n\n“He’s out again,” she whispered. “In broad daylight.”\n\nShe sent me a photo of the moon.\n\nFor seven years I was Moon Patrol. She’d call from the beach, the dentist, once from a funeral. I’d take down a description. Round. Pale. Almost certainly the same guy.\n\nWhen we split up we managed to divide a one-bedroom flat in about an hour.\n\nAt the door she said, “What do we do about him?”\n\nIt was raining. I pretended I didn’t know who she meant.\n\nThree months later, on my walk home, my phone rang.\n\n“Sorry,” she said. “Habit.”\n\nI could see him over the pharmacy. I could hear her walking.\n\n“Is the suspect following you, ma’am?”\n\n“Yeah.”\n\n“I can stay on the line till you’re home.”\n\nThrough the phone I heard the little gate at her building squeak open. Then it squeaked shut. Her footsteps kept going.\n\nI slipped my keys back into my pocket and walked straight past my place, too.",
+  "endNote": "Never reunite them in the frame. Two separate walks make the last line work.",
+  "score": "Light, uneven handclaps and a soft original bass figure. In the final stretch, two sets of footsteps gradually find the same tempo.",
+  "beats": [
+    {
+      "startFrame": 0,
+      "endFrame": 60,
+      "startSec": 0,
+      "endSec": 2,
+      "shot": "Forced perspective",
+      "action": "Jo pinches a daylight moon between her fingers. A hand enters and steals it.",
+      "dialogue": "Jo: He’s out again.",
+      "sound": "Phone buzz and a quick clap.",
+      "screenText": ""
+    },
+    {
+      "startFrame": 60,
+      "endFrame": 150,
+      "startSec": 2,
+      "endSec": 5,
+      "shot": "Cut to a wobbling ladder",
+      "action": "A paint roller streaks the wrong wall as her partner answers. Jo’s picture of the moon pops up.",
+      "dialogue": "Jo: In broad daylight.",
+      "sound": "Wet squeak. Camera click.",
+      "screenText": ""
+    },
+    {
+      "startFrame": 150,
+      "endFrame": 330,
+      "startSec": 5,
+      "endSec": 11,
+      "shot": "Three portrait cuts",
+      "action": "Jo whispers behind a beach towel, speaks around a dentist’s mirror, then sneaks a call in a black hat behind a wreath.",
+      "dialogue": "Partner: Description? \nJo: Round. Pale. Almost certainly the same guy.",
+      "sound": "One buoyant bass phrase in three different rooms.",
+      "screenText": ""
+    },
+    {
+      "startFrame": 330,
+      "endFrame": 480,
+      "startSec": 11,
+      "endSec": 16,
+      "shot": "Bird’s-eye view",
+      "action": "Their hands divide mugs, records, a lamp. A houseplant crosses the dividing line, then comes back for a cutting.",
+      "dialogue": "Partner: Seven years. Took an hour to split the flat.",
+      "sound": "Packing tape tears across the beat.",
+      "screenText": ""
+    },
+    {
+      "startFrame": 480,
+      "endFrame": 630,
+      "startSec": 16,
+      "endSec": 21,
+      "shot": "From the empty flat",
+      "action": "Jo points to a patch of rainy sky. Her partner looks straight at the last cardboard box.",
+      "dialogue": "Jo: What do we do about him?",
+      "sound": "Rain. Let the question sit.",
+      "screenText": ""
+    },
+    {
+      "startFrame": 630,
+      "endFrame": 750,
+      "startSec": 21,
+      "endSec": 25,
+      "shot": "Same window, brighter day",
+      "action": "Three months later, the moon rides over a pharmacy. A familiar contact picture lights the phone.",
+      "dialogue": "",
+      "sound": "Two pulses of the old ringtone.",
+      "screenText": "THREE MONTHS LATER  /  JO"
+    },
+    {
+      "startFrame": 750,
+      "endFrame": 870,
+      "startSec": 25,
+      "endSec": 29,
+      "shot": "Two narrow street views",
+      "action": "Jo walks fast enough to make her keys jingle. She moves her thumb toward the red button.",
+      "dialogue": "Jo: Sorry. Habit.",
+      "sound": "Shoes on gravel, a faint breath on the line.",
+      "screenText": ""
+    },
+    {
+      "startFrame": 870,
+      "endFrame": 1020,
+      "startSec": 29,
+      "endSec": 34,
+      "shot": "Stay on the listener",
+      "action": "A smile almost gets away. A paint-stained thumb blocks out the moon.",
+      "dialogue": "Partner: Is the suspect following you, ma’am?\nJo: Yeah.",
+      "sound": "Gravel alternates with pavement.",
+      "screenText": ""
+    },
+    {
+      "startFrame": 1020,
+      "endFrame": 1170,
+      "startSec": 34,
+      "endSec": 39,
+      "shot": "Track both at walking speed",
+      "action": "An iron gate and a blue front door approach on opposite halves of the screen.",
+      "dialogue": "Partner: I can stay on the line till you’re home.",
+      "sound": "Footsteps fall into step.",
+      "screenText": ""
+    },
+    {
+      "startFrame": 1170,
+      "endFrame": 1320,
+      "startSec": 39,
+      "endSec": 44,
+      "shot": "Close on Jo’s hand",
+      "action": "She opens her gate. She looks at the lit upstairs window. She lets the gate swing shut without going in.",
+      "dialogue": "",
+      "sound": "One very distinctive double squeak.",
+      "screenText": ""
+    },
+    {
+      "startFrame": 1320,
+      "endFrame": 1470,
+      "startSec": 44,
+      "endSec": 49,
+      "shot": "Lift over the two streets",
+      "action": "Her partner hears the squeak, pockets the keys and walks right past the blue door. The halves meet in one sky.",
+      "dialogue": "",
+      "sound": "Two sets of shoes keep time. No music.",
+      "screenText": ""
+    }
+  ],
+  "group": "Sad",
+  "format": "Last Second Twist · narrative variation",
+  "fps": 30,
+  "durationFrames": 1470,
+  "durationSeconds": 49,
+  "canvas": [
+    1080,
+    1920
+  ],
+  "timing": "Planned edit, end frame exclusive. Subtitle speech verbatim without speaker labels. Screen text is separate."
+}

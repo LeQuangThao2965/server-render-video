@@ -1,0 +1,155 @@
+{
+  "id": 2,
+  "slug": "the-slowest-race",
+  "title": "The Slowest Race on Our Street",
+  "headline": "We Raced to the Corner. We Both Tried to Lose.",
+  "pitch": "Two best friends make a terrible bet on moving day. The winner has to say goodbye first.",
+  "hook": "Two kids in racing crouches strain furiously on bicycles that have barely moved an inch.",
+  "story": "Nico and I raced to the corner every day for six years. He won in the rain. I won in the dry. We still disagree about hail.\n\nOn the day the moving van came, he drew a finish line twelve yards from my house.\n\n“Winner says goodbye first.”\n\nI gave him a head start. He gave it back.\n\nA snail overtook us on the garden wall. My dad, who’d been honking every thirty seconds, got out of the van. He looked at our front wheels, went back in and switched off the engine.\n\nWe were still a foot from the line when Nico’s bad knee started to shake.\n\nHe caught my shoulder. I caught his. We stayed there, leaning into each other, until the streetlights came on.\n\nThen Dad walked over with a piece of chalk.\n\nHe rubbed out the line.\n\nHe drew it again, halfway up the side of a house.\n\nNico looked up at it. “Reckon you can make that?”\n\nI told him I’d need a longer run-up.\n\nNeither of us ever said it.",
+  "endNote": "The father must see them prop each other up before he touches the chalk. His decision is the last turn.",
+  "score": "A skipping bicycle-bell tune loses a note every time someone brakes. End with a single freewheeling hub.",
+  "beats": [
+    {
+      "startFrame": 0,
+      "endFrame": 60,
+      "startSec": 0,
+      "endSec": 2,
+      "shot": "Wheel-height profile",
+      "action": "Two riders strain like sprinters. A snail on the garden wall pulls ahead of both front wheels.",
+      "dialogue": "",
+      "sound": "Chain strain, absurdly fast little drum roll.",
+      "screenText": ""
+    },
+    {
+      "startFrame": 60,
+      "endFrame": 150,
+      "startSec": 2,
+      "endSec": 5,
+      "shot": "Tilt up the pavement",
+      "action": "A thick chalk stripe glows ahead. Behind them a moving van stands packed to the roof. Nico’s left knee wears a brace.",
+      "dialogue": "Nico: Winner says goodbye first.",
+      "sound": "Chalk scrape bridges into a memory.",
+      "screenText": ""
+    },
+    {
+      "startFrame": 150,
+      "endFrame": 300,
+      "startSec": 5,
+      "endSec": 10,
+      "shot": "Three whip cuts, same corner",
+      "action": "Younger versions flash past in sun, rain, then hail. In hail each boy throws both arms up in victory.",
+      "dialogue": "Narrator: He won in the rain. I won in the dry.",
+      "sound": "Two bells argue. Hail rattles the drain.",
+      "screenText": ""
+    },
+    {
+      "startFrame": 300,
+      "endFrame": 420,
+      "startSec": 10,
+      "endSec": 14,
+      "shot": "Snap to today",
+      "action": "One boy graciously waves the other ahead. The other waves him ahead with both hands.",
+      "dialogue": "Narrator: We still disagree about hail.",
+      "sound": "A bell gives a tiny embarrassed ping.",
+      "screenText": ""
+    },
+    {
+      "startFrame": 420,
+      "endFrame": 570,
+      "startSec": 14,
+      "endSec": 19,
+      "shot": "Driver’s view",
+      "action": "Dad leans on the horn. In the mirror we see the two boys trying desperately to stay upright.",
+      "dialogue": "",
+      "sound": "Horn tails off. The turn signal ticks.",
+      "screenText": ""
+    },
+    {
+      "startFrame": 570,
+      "endFrame": 720,
+      "startSec": 19,
+      "endSec": 24,
+      "shot": "Rack from wheel to key",
+      "action": "Dad sees how carefully his son rolls the pedal backwards. He switches off the engine and settles back.",
+      "dialogue": "",
+      "sound": "Engine dies. Neighbourhood birds come forward.",
+      "screenText": ""
+    },
+    {
+      "startFrame": 720,
+      "endFrame": 900,
+      "startSec": 24,
+      "endSec": 30,
+      "shot": "Front view, creeping closer",
+      "action": "A handspan from the stripe, Nico’s knee starts to wobble. His friend offers a shoulder without looking at him.",
+      "dialogue": "",
+      "sound": "A trainer slips against a pedal.",
+      "screenText": ""
+    },
+    {
+      "startFrame": 900,
+      "endFrame": 1050,
+      "startSec": 30,
+      "endSec": 35,
+      "shot": "Locked wide across the street",
+      "action": "Their helmets touch as they lean together. In time-lapse, their shadows grow long and porch lights blink on up the block. Dad’s shadow reaches the line.",
+      "dialogue": "",
+      "sound": "Crickets, two increasingly shaky breaths.",
+      "screenText": ""
+    },
+    {
+      "startFrame": 1050,
+      "endFrame": 1200,
+      "startSec": 35,
+      "endSec": 40,
+      "shot": "Follow a hand up the brickwork",
+      "action": "Dad scuffs the line away with his shoe. Standing on a low wall, he draws a new one halfway up the house.",
+      "dialogue": "",
+      "sound": "Shoe on grit. One long squeal of chalk.",
+      "screenText": ""
+    },
+    {
+      "startFrame": 1200,
+      "endFrame": 1320,
+      "startSec": 40,
+      "endSec": 44,
+      "shot": "Low angle past both helmets",
+      "action": "Nico squints up the sheer wall, measuring the climb like a professional.",
+      "dialogue": "Nico: Reckon you can make that?",
+      "sound": "A laugh catches halfway.",
+      "screenText": ""
+    },
+    {
+      "startFrame": 1320,
+      "endFrame": 1440,
+      "startSec": 44,
+      "endSec": 48,
+      "shot": "Ease back",
+      "action": "They walk their bikes backwards in perfect sync, gaining distance from the corner.",
+      "dialogue": "Friend: Need a longer run-up.",
+      "sound": "Two freewheels chatter in unison.",
+      "screenText": ""
+    },
+    {
+      "startFrame": 1440,
+      "endFrame": 1560,
+      "startSec": 48,
+      "endSec": 52,
+      "shot": "Match to the van window",
+      "action": "One palm against the departing glass. One palm against it from outside until the van pulls away.",
+      "dialogue": "Narrator: Neither of us ever said it.",
+      "sound": "One bicycle bell from down the street.",
+      "screenText": ""
+    }
+  ],
+  "group": "Sad",
+  "format": "Last Second Twist · narrative variation",
+  "fps": 30,
+  "durationFrames": 1560,
+  "durationSeconds": 52,
+  "canvas": [
+    1080,
+    1920
+  ],
+  "timing": "Planned edit, end frame exclusive. Subtitle speech verbatim without speaker labels. Screen text is separate."
+}

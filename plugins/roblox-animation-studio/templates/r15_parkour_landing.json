@@ -1,0 +1,76 @@
+{
+  "name": "r15_parkour_landing",
+  "rig_type": "R15",
+  "fps": 30,
+  "duration_frames": 26,
+  "loop": false,
+  "description": "Weighty R15 parkour landing: airborne knee-chamber, deep bent-knee impact absorption with waist twist, and upright settle.",
+  "keyframes": [
+    {
+      "frame": 0,
+      "interpolation": "BEZIER",
+      "label": "Airborne Descent",
+      "bones": {
+        "LowerTorso": { "location": [0.0, 0.0, 1.2], "rotation_deg": [-10.0, 0.0, 0.0], "scale": [1.0, 1.0, 1.0] },
+        "UpperTorso": { "location": [0.0, 0.0, 0.0], "rotation_deg": [15.0, 0.0, 0.0], "scale": [1.0, 1.0, 1.0] },
+        "Head": { "location": [0.0, 0.0, 0.0], "rotation_deg": [12.0, 0.0, 0.0], "scale": [1.0, 1.0, 1.0] },
+        "LeftUpperArm": { "location": [0.0, 0.0, 0.0], "rotation_deg": [-35.0, 0.0, -35.0], "scale": [1.0, 1.0, 1.0] },
+        "LeftLowerArm": { "location": [0.0, 0.0, 0.0], "rotation_deg": [-55.0, 0.0, 0.0], "scale": [1.0, 1.0, 1.0] },
+        "LeftHand": { "location": [0.0, 0.0, 0.0], "rotation_deg": [0.0, 0.0, 0.0], "scale": [1.0, 1.0, 1.0] },
+        "RightUpperArm": { "location": [0.0, 0.0, 0.0], "rotation_deg": [-35.0, 0.0, 35.0], "scale": [1.0, 1.0, 1.0] },
+        "RightLowerArm": { "location": [0.0, 0.0, 0.0], "rotation_deg": [-55.0, 0.0, 0.0], "scale": [1.0, 1.0, 1.0] },
+        "RightHand": { "location": [0.0, 0.0, 0.0], "rotation_deg": [0.0, 0.0, 0.0], "scale": [1.0, 1.0, 1.0] },
+        "LeftUpperLeg": { "location": [0.0, 0.0, 0.0], "rotation_deg": [-40.0, 0.0, -8.0], "scale": [1.0, 1.0, 1.0] },
+        "LeftLowerLeg": { "location": [0.0, 0.0, 0.0], "rotation_deg": [65.0, 0.0, 0.0], "scale": [1.0, 1.0, 1.0] },
+        "LeftFoot": { "location": [0.0, 0.0, 0.0], "rotation_deg": [15.0, 0.0, 0.0], "scale": [1.0, 1.0, 1.0] },
+        "RightUpperLeg": { "location": [0.0, 0.0, 0.0], "rotation_deg": [-25.0, 0.0, 8.0], "scale": [1.0, 1.0, 1.0] },
+        "RightLowerLeg": { "location": [0.0, 0.0, 0.0], "rotation_deg": [45.0, 0.0, 0.0], "scale": [1.0, 1.0, 1.0] },
+        "RightFoot": { "location": [0.0, 0.0, 0.0], "rotation_deg": [15.0, 0.0, 0.0], "scale": [1.0, 1.0, 1.0] }
+      }
+    },
+    {
+      "frame": 8,
+      "interpolation": "BEZIER",
+      "label": "Deep Impact Absorption",
+      "bones": {
+        "LowerTorso": { "location": [0.0, -0.1, -0.55], "rotation_deg": [18.0, 0.0, -12.0], "scale": [1.0, 1.0, 1.0] },
+        "UpperTorso": { "location": [0.0, 0.0, 0.0], "rotation_deg": [28.0, 0.0, -15.0], "scale": [1.0, 1.0, 1.0] },
+        "Head": { "location": [0.0, 0.0, 0.0], "rotation_deg": [-22.0, 0.0, 20.0], "scale": [1.0, 1.0, 1.0] },
+        "LeftUpperArm": { "location": [0.0, 0.0, 0.0], "rotation_deg": [35.0, 0.0, -25.0], "scale": [1.0, 1.0, 1.0] },
+        "LeftLowerArm": { "location": [0.0, 0.0, 0.0], "rotation_deg": [-65.0, 0.0, 0.0], "scale": [1.0, 1.0, 1.0] },
+        "LeftHand": { "location": [0.0, 0.0, 0.0], "rotation_deg": [0.0, 0.0, 0.0], "scale": [1.0, 1.0, 1.0] },
+        "RightUpperArm": { "location": [0.0, 0.0, 0.0], "rotation_deg": [-50.0, 0.0, 22.0], "scale": [1.0, 1.0, 1.0] },
+        "RightLowerArm": { "location": [0.0, 0.0, 0.0], "rotation_deg": [-85.0, 0.0, 0.0], "scale": [1.0, 1.0, 1.0] },
+        "RightHand": { "location": [0.0, 0.0, 0.0], "rotation_deg": [0.0, 0.0, 0.0], "scale": [1.0, 1.0, 1.0] },
+        "LeftUpperLeg": { "location": [0.0, 0.0, 0.0], "rotation_deg": [-75.0, 0.0, -10.0], "scale": [1.0, 1.0, 1.0] },
+        "LeftLowerLeg": { "location": [0.0, 0.0, 0.0], "rotation_deg": [105.0, 0.0, 0.0], "scale": [1.0, 1.0, 1.0] },
+        "LeftFoot": { "location": [0.0, 0.0, 0.0], "rotation_deg": [-30.0, 0.0, 0.0], "scale": [1.0, 1.0, 1.0] },
+        "RightUpperLeg": { "location": [0.0, 0.0, 0.0], "rotation_deg": [-65.0, 0.0, 10.0], "scale": [1.0, 1.0, 1.0] },
+        "RightLowerLeg": { "location": [0.0, 0.0, 0.0], "rotation_deg": [95.0, 0.0, 0.0], "scale": [1.0, 1.0, 1.0] },
+        "RightFoot": { "location": [0.0, 0.0, 0.0], "rotation_deg": [-30.0, 0.0, 0.0], "scale": [1.0, 1.0, 1.0] }
+      }
+    },
+    {
+      "frame": 26,
+      "interpolation": "BEZIER",
+      "label": "Upright Settle",
+      "bones": {
+        "LowerTorso": { "location": [0.0, -0.1, -0.08], "rotation_deg": [4.0, 0.0, 0.0], "scale": [1.0, 1.0, 1.0] },
+        "UpperTorso": { "location": [0.0, 0.0, 0.0], "rotation_deg": [4.0, 0.0, 0.0], "scale": [1.0, 1.0, 1.0] },
+        "Head": { "location": [0.0, 0.0, 0.0], "rotation_deg": [-4.0, 0.0, 0.0], "scale": [1.0, 1.0, 1.0] },
+        "LeftUpperArm": { "location": [0.0, 0.0, 0.0], "rotation_deg": [-15.0, 0.0, -10.0], "scale": [1.0, 1.0, 1.0] },
+        "LeftLowerArm": { "location": [0.0, 0.0, 0.0], "rotation_deg": [-35.0, 0.0, 0.0], "scale": [1.0, 1.0, 1.0] },
+        "LeftHand": { "location": [0.0, 0.0, 0.0], "rotation_deg": [0.0, 0.0, 0.0], "scale": [1.0, 1.0, 1.0] },
+        "RightUpperArm": { "location": [0.0, 0.0, 0.0], "rotation_deg": [-15.0, 0.0, 10.0], "scale": [1.0, 1.0, 1.0] },
+        "RightLowerArm": { "location": [0.0, 0.0, 0.0], "rotation_deg": [-35.0, 0.0, 0.0], "scale": [1.0, 1.0, 1.0] },
+        "RightHand": { "location": [0.0, 0.0, 0.0], "rotation_deg": [0.0, 0.0, 0.0], "scale": [1.0, 1.0, 1.0] },
+        "LeftUpperLeg": { "location": [0.0, 0.0, 0.0], "rotation_deg": [-15.0, 0.0, -5.0], "scale": [1.0, 1.0, 1.0] },
+        "LeftLowerLeg": { "location": [0.0, 0.0, 0.0], "rotation_deg": [25.0, 0.0, 0.0], "scale": [1.0, 1.0, 1.0] },
+        "LeftFoot": { "location": [0.0, 0.0, 0.0], "rotation_deg": [-10.0, 0.0, 0.0], "scale": [1.0, 1.0, 1.0] },
+        "RightUpperLeg": { "location": [0.0, 0.0, 0.0], "rotation_deg": [-15.0, 0.0, 5.0], "scale": [1.0, 1.0, 1.0] },
+        "RightLowerLeg": { "location": [0.0, 0.0, 0.0], "rotation_deg": [25.0, 0.0, 0.0], "scale": [1.0, 1.0, 1.0] },
+        "RightFoot": { "location": [0.0, 0.0, 0.0], "rotation_deg": [-10.0, 0.0, 0.0], "scale": [1.0, 1.0, 1.0] }
+      }
+    }
+  ]
+}

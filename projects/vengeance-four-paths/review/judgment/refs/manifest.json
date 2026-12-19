@@ -1,0 +1,26 @@
+{
+  "disarm": {
+    "mp4": "projects\\research-vault\\references\\_local_media\\judgment\\disarm.mp4",
+    "sha256": "1f21833ab85a57b83204f774060003d3094b2cfbac713ff8e87a4cb8bbc95967",
+    "duration_s": 40.0,
+    "sheet": "projects\\vengeance-four-paths\\review\\judgment\\refs\\ref_disarm_sheet.png"
+  },
+  "rooftop": {
+    "mp4": "projects\\research-vault\\references\\_local_media\\judgment\\rooftop.mp4",
+    "sha256": "dbed12cc157d759628d4965707452836a16323ca4472fd53ffac91858cbe842d",
+    "duration_s": 10.05,
+    "sheet": "projects\\vengeance-four-paths\\review\\judgment\\refs\\ref_rooftop_sheet.png"
+  },
+  "court": {
+    "mp4": "projects\\research-vault\\references\\_local_media\\judgment\\court.mp4",
+    "sha256": "6954fe5ab9cbf208d6ad701ffa87dcdc0b8d85c039c99f2476d78ede2a294cdd",
+    "duration_s": 45.01,
+    "sheet": "projects\\vengeance-four-paths\\review\\judgment\\refs\\ref_court_sheet.png"
+  },
+  "prison": {
+    "mp4": "projects\\research-vault\\references\\_local_media\\judgment\\prison.mp4",
+    "sha256": "8c4602b7e5a74face903237df071a82afae18a6ce20dca37f809665d857bd524",
+    "duration_s": 40.0,
+    "sheet": "projects\\vengeance-four-paths\\review\\judgment\\refs\\ref_prison_sheet.png"
+  }
+}

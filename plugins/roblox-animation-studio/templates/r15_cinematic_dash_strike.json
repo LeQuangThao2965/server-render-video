@@ -1,0 +1,45 @@
+{
+  "name": "r15_cinematic_dash_strike",
+  "fps": 30,
+  "durationFrames": 48,
+  "keyframes": [
+    {
+      "frame": 0,
+      "interpolation": "BEZIER",
+      "root_offset": [0.0, 0.0, -0.2],
+      "bones": {
+        "LowerTorso": [6, 0, -12],
+        "UpperTorso": [10, 0, 14],
+        "Head": [-8, 0, -4],
+        "LeftUpperArm": [25, 0, -18],
+        "LeftLowerArm": [55, 0, 0],
+        "RightUpperArm": [35, 0, 10],
+        "RightLowerArm": [42, 0, 0],
+        "RightHand": [-25, 0, 0],
+        "LeftUpperLeg": [38, 0, -8],
+        "LeftLowerLeg": [-62, 0, 0],
+        "RightUpperLeg": [-24, 0, 8],
+        "RightLowerLeg": [-32, 0, 0]
+      }
+    },
+    {
+      "frame": 12,
+      "interpolation": "BEZIER",
+      "root_offset": [0.0, -0.4, 0.15],
+      "bones": {
+        "LowerTorso": [10, 0, -18],
+        "UpperTorso": [12, 0, 22],
+        "Head": [-10, 0, -10],
+        "LeftUpperArm": [-18, 0, -24],
+        "LeftLowerArm": [48, 0, 0],
+        "RightUpperArm": [32, 0, 26],
+        "RightLowerArm": [28, 0, 0],
+        "RightHand": [-58, -22, 12],
+        "LeftUpperLeg": [38, 0, 6],
+        "LeftLowerLeg": [-64, 0, 0],
+        "RightUpperLeg": [-24, 0, -6],
+        "RightLowerLeg": [-34, 0, 0]
+      }
+    }
+  ]
+}

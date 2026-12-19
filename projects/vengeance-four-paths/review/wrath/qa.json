@@ -1,0 +1,171 @@
+{
+  "revision": "900911eb344330646a276bfedf6f6c1c50464b8dd58037a99214408b97ddac37",
+  "strip": "strip.png",
+  "playback": {
+    "observed": true,
+    "mode": "studio_1x_muted",
+    "note": "User reviewed in Remotion Studio localhost (2026-12-18) and approved continuing to Judgment."
+  },
+  "motions": [
+    {
+      "start": 370,
+      "joint": "hip",
+      "axis": "x",
+      "values": [
+        394,
+        397,
+        406,
+        425,
+        459,
+        499,
+        499,
+        499
+      ]
+    },
+    {
+      "start": 706,
+      "joint": "hip",
+      "axis": "x",
+      "values": [
+        666,
+        660.023,
+        647.526,
+        632,
+        609.295,
+        579,
+        535.774,
+        504,
+        504
+      ]
+    }
+  ],
+  "lessons": {
+    "camera-distance": "4 cu toan canh z=0.66-0.67 (f165, f328, f478, f799) dat share 0.35-0.43 <= 0.45",
+    "action-text": "Wrath giu im lang hoan toan, khong co phu de giai thich hanh dong",
+    "evidence-first": "Strip f368-379 va f584-595 xac minh nen luc, va cham f375/f590 va khoa 2 frame",
+    "upright-intent": "f538-578 va f827-872 dung posture standing thang goi (<=12deg) va than thang (<=8deg)",
+    "spacing-and-acting": "Hip X tang toc f370-375 [3,9,19,34,40,0,0] va giat lui f706-714"
+  },
+  "shots": [
+    {
+      "frame": 185,
+      "top": 0.364,
+      "share": 0.3818,
+      "change": "Người cha lao đuổi trên phố mưa, hai bóng đen chạy phía trước"
+    },
+    {
+      "frame": 219,
+      "top": -0.7556,
+      "share": 1.5349,
+      "change": "Cận đôi giày đạp mạnh xuống vũng nước tăng tốc"
+    },
+    {
+      "frame": 242,
+      "top": 0.262,
+      "share": 0.6476,
+      "change": "Người cha tăng tốc áp sát hai kẻ bỏ chạy"
+    },
+    {
+      "frame": 269,
+      "top": 0.395,
+      "share": 0.5197,
+      "change": "Vươn tay vồ hụt khi kẻ chạy đầu né sang"
+    },
+    {
+      "frame": 307,
+      "top": 0.3187,
+      "share": 1.148,
+      "change": "Đồng hồ và bóng Witness bừng sáng sau lưng"
+    },
+    {
+      "frame": 347,
+      "top": 0.3397,
+      "share": 0.4116,
+      "change": "Lùi toàn cảnh trước khi người cha nén lực lao tới"
+    },
+    {
+      "frame": 380,
+      "top": 0.3366,
+      "share": 0.6082,
+      "change": "Nén vai lùi trọng tâm rồi lao tới đánh gục kẻ thứ nhất"
+    },
+    {
+      "frame": 412,
+      "top": 0.2877,
+      "share": 0.6236,
+      "change": "Kẻ thứ hai né thoát và bứt chạy tiếp"
+    },
+    {
+      "frame": 454,
+      "top": 0.2961,
+      "share": 0.6135,
+      "change": "Người cha tiếp tục bám đuổi sát nút"
+    },
+    {
+      "frame": 491,
+      "top": 0.3447,
+      "share": 0.4076,
+      "change": "Người cha trượt phanh dừng lại khi kẻ thứ hai khựng bước"
+    },
+    {
+      "frame": 521,
+      "top": 0.2018,
+      "share": 0.6995,
+      "change": "Kẻ chạy trốn quỳ sụp giơ hai tay đầu hàng"
+    },
+    {
+      "frame": 558,
+      "top": 0.2026,
+      "share": 0.7071,
+      "change": "Người cha đứng thẳng người, giơ lòng bàn tay ra lệnh dừng"
+    },
+    {
+      "frame": 593,
+      "top": 0.2447,
+      "share": 0.6618,
+      "change": "Vuốt bóng trồi từ mặt đường đánh gục kẻ đầu hàng tại f590"
+    },
+    {
+      "frame": 629,
+      "top": 0.1432,
+      "share": 1.0464,
+      "change": "Người cha sững sờ nhìn bàn tay vừa mất kiểm soát"
+    },
+    {
+      "frame": 675,
+      "top": 0.1935,
+      "share": 0.7102,
+      "change": "Bóng Witness phóng dây xích trói chặt cổ tay phải"
+    },
+    {
+      "frame": 719,
+      "top": 0.3877,
+      "share": 0.5222,
+      "change": "Bóng giật mạnh người cha ngã ngửa về sau tại f713"
+    },
+    {
+      "frame": 749,
+      "top": 0.2669,
+      "share": 0.9978,
+      "change": "Bóng lao trùm tới trước ánh mắt kinh hoàng"
+    },
+    {
+      "frame": 780,
+      "top": 0.3399,
+      "share": 1.1731,
+      "change": "Mặt nạ bóng tối khép kín lên đầu người cha"
+    },
+    {
+      "frame": 812,
+      "top": 0.3632,
+      "share": 0.3881,
+      "change": "Kéo rộng toàn cảnh thấy thân hình đơn độc vừa bị chiếm hữu"
+    },
+    {
+      "frame": 849,
+      "top": 0.225,
+      "share": 0.6324,
+      "change": "Đứng thẳng hoàn toàn nhìn thẳng máy quay, đóng dấu BECAME THE MONSTER"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "stickman-animation-studio",
+  "displayName": "Stickman Animation Studio",
+  "version": "1.0.0",
+  "description": "Alan Becker-inspired stickman animation toolkit, reference breakdown script, FK rig, animating-on-twos timing, parallax backgrounds, and camera shake for Antigravity and Codex.",
+  "suggestedPrompts": [
+    "Analyze a YouTube stickman reference video with analyze_reference.py and summarize the style",
+    "Build a 30fps Remotion stickman fight scene using StickFigure, samplePose (onTwos), and ParallaxBackground",
+    "Audit my stickman scene against STYLE_BIBLE proportions, shot lengths, and sightline rules"
+  ],
+  "disabled": false
+}
