@@ -21,7 +21,8 @@ SCHEMA = "https://agent-plugins.org/schemas/1.0.0/"
 MARK = ".shorts-studio.json"
 SERVERS = {"shorts-forge": "shorts_forge", "tube-pulse": "tube_pulse"}
 NAMES = ("shorts-forge", "tube-pulse", "shorts-story-craft",
-         "stickman-animation-studio", "roblox-animation-studio")
+         "stickman-animation-studio", "roblox-animation-studio",
+         "cinematic-video-forge")
 PROBES = {"shorts_forge": ("shorts_memory_search", {"query": "action-lesson", "max_results": 1}),
           "tube_pulse": ("tube_score_title_hook", {"title": "The Last Gate", "hook_text": "One try left."})}
 
@@ -62,7 +63,11 @@ def skill_text(path, plugin):
             "Load only the relevant skill via skill_view(name='plugin:skill'). "
             "Use the actual registered tool names for shorts_forge and tube_pulse. "
             "Codex roles are responsibilities, not guaranteed Hermes tools.\n")
-    if plugin != "tube-pulse":
+    if plugin == "cinematic-video-forge":
+        hint += ("For long-form 3D/VFX/SFX work, complete the Phase-0 4-perspective research_pack.json "
+                 "and run plugins/cinematic-video-forge/scripts/audio_qa_sanitizer.py --audit before mixing. "
+                 "No local full render.\n")
+    elif plugin != "tube-pulse":
         hint += ("For action work read shorts-memory/INDEX.md and docs/ACTION_REVIEW.md first. "
                  "One scope. Require review.py prepare before scene edits. No local full render. "
                  "Generated images are study material or inspected empty plates only. "

@@ -15,7 +15,7 @@ $python = 'C:\Python314\python.exe'
 - `install` đóng gói từ nguồn tại chỗ, lưu bản sao cấu hình và gói cũ vào thư mục backups của profile khi có thay đổi. Hermes tự bật từng gói qua `hermes plugins enable`. Có thể mất vài phút cho lần đầu. Đừng mở thêm một lượt khi lệnh còn chạy.
 - `check` chỉ kiểm tra. Dùng cùng Python đã cài. `install` đã bao gồm bước này. Mở cuộc trò chuyện mới để nạp lại danh sách công cụ.
 - Cập nhật bằng cách chạy lại `install` sau khi sửa skill trong kho. Bản đã cài có dấu nhận diện và mã băm. Nếu có bản không thuộc trình cài, bản đã sửa tay, thư mục liên kết hoặc MCP trùng, trình cài sẽ dừng. Không xóa gói thủ công để ép cài. Nếu CLI dừng giữa chừng, xem thông báo và chạy lại sau khi xử lý nguyên nhân. Những gói đã cài hợp lệ sẽ được dùng lại.
-- Khi muốn tắt một gói, dùng trang Plugins hoặc `hermes plugins disable <tên-gói>`. Lệnh `install` sẽ bật lại cả năm. Muốn xem trạng thái sau khi tự tắt thì dùng `hermes plugins list --user --plain`.
+- Khi muốn tắt một gói, dùng trang Plugins hoặc `hermes plugins disable <tên-gói>`. Lệnh `install` sẽ bật lại cả sáu. Muốn xem trạng thái sau khi tự tắt thì dùng `hermes plugins list --user --plain`.
 
 ## Hermes nạp những gì?
 
@@ -26,6 +26,7 @@ $python = 'C:\Python314\python.exe'
 | shorts-story-craft | 4 | shorts-story-craft:reference-driven-storytelling | — |
 | stickman-animation-studio | 5 | stickman-animation-studio:stickman-animation-timing | — |
 | roblox-animation-studio | 10 | roblox-animation-studio:roblox-anti-fail-qa | — |
+| cinematic-video-forge | 5 | cinematic-video-forge:transitions-and-slideshow-fx | — |
 
 Các gói dùng `plugin.json`, `skills/<tên>/SKILL.md` và hai tệp `mcp.json` theo chuẩn portable. Skill được sao chép và chuẩn hóa phần đầu YAML. Không nhập agent, hook hay quyền của Codex. Hai máy chủ chạy bằng mã nguồn trong repo, qua Python đã chọn khi cài. Giữ repo tại chỗ và chỉ chạy mã đã tin cậy. Khi khởi động MCP, Hermes cần tìm được `python.exe` trên PATH.
 

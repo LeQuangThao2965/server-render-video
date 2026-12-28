@@ -1,0 +1,12 @@
+{
+  "name": "cinematic-video-forge",
+  "displayName": "Cinematic Video Forge",
+  "version": "1.0.0",
+  "description": "Verified multi-engine VFX/transition/slideshow encyclopedia (Remotion, Three.js/R3F, Blender 5.1, FFmpeg 9.0.2), broadcast SFX design & anti-static audio QA sanitizer, hybrid Headless Blender + 2D Remotion 5+ min pipeline, and proactive 4-perspective multi-reference engine.",
+  "suggestedPrompts": [
+    "Apply verified Remotion/FFmpeg transitions (fade, slide, dot fade, iris, clockWipe) and kinetic typography to my episode.",
+    "Audit and sanitize our SFX/VO folder with audio_qa_sanitizer.py to kill harsh static ('tieng xet') and hit YouTube -14 LUFS.",
+    "Run a Phase-0 4-perspective multi-reference pack and plan a hybrid Headless Blender 5.1 + Pure-2D Remotion 5+ min video."
+  ],
+  "disabled": false
+}

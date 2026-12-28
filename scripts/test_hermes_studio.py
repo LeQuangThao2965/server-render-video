@@ -18,13 +18,14 @@ class HermesStudioTests(unittest.TestCase):
 
     def test_packages_cover_expected_plugins_and_skills(self):
         self.assertEqual(tuple(self.packs), studio.NAMES)
-        self.assertEqual(len(self.packs), 5)
+        self.assertEqual(len(self.packs), 6)
         counts = {name: sum(k.endswith("/SKILL.md") for k in files)
                   for name, files in self.packs.items()}
         self.assertEqual(counts, {"shorts-forge": 9, "tube-pulse": 2,
                                   "shorts-story-craft": 4,
                                   "stickman-animation-studio": 5,
-                                  "roblox-animation-studio": 10})
+                                  "roblox-animation-studio": 10,
+                                  "cinematic-video-forge": 5})
 
     def test_skill_frontmatter_is_valid_and_names_match(self):
         for plugin, files in self.packs.items():
@@ -150,7 +151,7 @@ class HermesStudioTests(unittest.TestCase):
             self.assertEqual(yaml.safe_load((home / "config.yaml").read_text()),
                              {"model": "keep-me", "custom": 17})
             self.assertTrue(all(x == "same" for x in second_states.values()))
-            self.assertEqual(len([c for c in calls if c[:2] == ("plugins", "enable")]), 5)
+            self.assertEqual(len([c for c in calls if c[:2] == ("plugins", "enable")]), 6)
 
     def test_real_mcp_probe_calls_from_temp_package_configs(self):
         async def one(plugin, server_key):
