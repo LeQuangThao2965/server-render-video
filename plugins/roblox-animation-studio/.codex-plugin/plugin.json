@@ -1,6 +1,6 @@
 {
   "name": "roblox-animation-studio",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "description": "100% free, zero-API-key Roblox R15 Cinematic (15-part articulated) & R6 Cartoon animation studio for YouTube Shorts: real YouTube motion-capture reference analysis, true-pivot R15/R6 Three.js/Remotion rigs, staggered whip-chain motion, headless Blender 5.1 EEVEE previewing, and automated 120-frame spatial QA.",
   "skills": "./skills/",
   "interface": {

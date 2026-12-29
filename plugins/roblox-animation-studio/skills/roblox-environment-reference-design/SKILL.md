@@ -1,6 +1,6 @@
 ---
 name: roblox-environment-reference-design
-description: Mandatory reference-first 3D environment workflow: search real Roblox arenas, inspect thumbnails via read_file, extract environment_spec.json (palette, props, lighting, colliders), and build RobloxRefArena3D from that spec.
+description: "Mandatory reference-first 3D environment workflow: search real Roblox arenas, inspect thumbnails via read_file, extract environment_spec.json (palette, props, lighting, colliders), and build RobloxRefArena3D from that spec."
 ---
 
 # Roblox Environment Reference Design

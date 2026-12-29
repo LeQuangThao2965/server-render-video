@@ -41,7 +41,7 @@ class TestReview(unittest.TestCase):
         self.src = self.ws / "remotion-studio/src/episodes/Demo/index.tsx"
         write(self.src, "sample scene")
         self.assertions = {"speed": {"frame": 2, "change": "Coil first then push off"}}
-        self.plan = {
+        self.plan: dict = {
             "board": "blueprints/test.png",
             "references": [{"id": "abcdefghijk", "clip": "projects/demo/abcdefghijk.mp4",
                             "url": "https://www.youtube.com/watch?v=abcdefghijk",
@@ -81,6 +81,35 @@ confidence: observed_pattern
         result = self.call(stage)
         self.assertEqual(result["status"], "BLOCKED", result)
         self.assertIn(part, str(result).lower())
+
+    def test_one_detail_requires_character_and_three_hooks(self):
+        cfg = json.loads(self.cfg.read_text())
+        cfg['episodes']['demo']['tags'] = ['one-detail']
+        write(self.cfg, cfg)
+        self.blocked('prepare', 'story')
+        self.plan['story'] = {
+            'character': 'magpie', 'goal': 'build a roof',
+            'opening': [0, 'steals spikes'], 'reaction': [2, 'worker checks empty ledge'],
+            'turn': [5, 'flies past the ledge'], 'payoff': [9, 'reveals nest roof'],
+        }
+        write(self.r / 'plan.json', self.plan)
+        self.assertEqual(self.call('prepare')['status'], 'PREPARED')
+        self.plan['story']['turn'][0] = 2
+        write(self.r / 'plan.json', self.plan)
+        self.blocked('prepare', 'turn')
+
+    def test_actor_motion_rejects_dead_windows_and_camera_only(self):
+        from server.action_review import check_actor_motion
+        track = {'subject': 'beak', 'space': 'pre-camera', 'xy': [[i, 4] for i in range(22)]}
+        check_actor_motion([track], [100, 121])
+        for bad in [dict(track, space='screen'), dict(track, xy=track['xy'][:-1]),
+                    dict(track, xy=[[float('nan'), 0]]*22)]:
+            with self.assertRaises(ValueError):
+                check_actor_motion([bad], [100, 121])
+        frozen = dict(track, xy=track['xy'][:12]+[[12, 4]]*10)
+        with self.assertRaisesRegex(ValueError, '112.*121'):
+            check_actor_motion([frozen], [100, 121])
+        check_actor_motion([frozen, dict(track, subject='wing')], [100, 121])
 
     def test_missing_and_unregistered_are_not_passes(self):
         self.assertEqual(review(self.ws, "demo", "other", "prepare")["status"], "BLOCKED")
@@ -171,6 +200,14 @@ confidence: observed_pattern
         write(self.p / "review/approval.json", {"approved":True, "source_type":"user_feedback",
              "source_ref":"test case", "revisions":{"other":self.call("check")["reviewId"]}})
         self.assertEqual(release(self.ws,"Demo")["status"],"BLOCKED")
+
+    def test_spindle_is_not_an_actor_joint(self):
+        sample = {"start": 1, "joint": "spindle", "axis": "x", "values": [0,1,4,9,16,25]}
+        with self.assertRaises(ValueError):
+            check_motion(sample, [0,9])
+        check_motion(sample, [0,9], mechanism=True)
+        with self.assertRaises(ValueError):
+            check_motion({**sample, "values": list(range(6))}, [0,9], mechanism=True)
 
     def test_spacing_is_not_camera_sway_or_uniform_drift(self):
         sample = {"start":1,"joint":"hip","axis":"x","values":[0,5,10,15,20,25]}

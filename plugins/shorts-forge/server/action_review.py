@@ -313,10 +313,57 @@ def check_shots(plan, ids, limits, lessons, wide_limit, profile: dict | None = N
     check_caption(plan["captions"], lessons)
 
 
-def check_motion(sample_data, limits):
+def check_story(story, limits):
+    """Validate timing and existence, never assume an idea is entertaining."""
+    start, end = limits
+    require(isinstance(story, dict) and all(words(story.get(k)) for k in ('character', 'goal')),
+            'One Detail story needs a character and a visible goal')
+    previous = start - 1
+    seen = set()
+    for key in ('opening', 'reaction', 'turn', 'payoff'):
+        beat = story.get(key)
+        require(isinstance(beat, list) and len(beat) == 2 and type(beat[0]) is int
+                and previous < beat[0] <= end and words(beat[1]) and beat[1].strip().casefold() not in seen,
+                f'Missing, repeated or out-of-order story beat: {key}')
+        previous = beat[0]
+        seen.add(beat[1].strip().casefold())
+    require(story['opening'][0] == start, 'Stage the opening on the first frame')
+    require(story['reaction'][0] < start + 300, 'Show a reaction within the first 10 seconds')
+
+
+def check_actor_motion(tracks, limits):
+    """Object-space landmarks in design pixels. Null means offstage, not movement."""
+    start, end = limits
+    count = end - start + 1
+    require(isinstance(tracks, list) and tracks, 'Missing One Detail actorTracks')
+    moved = [False] * max(1, count - 9)
+    for track in tracks:
+        points = track.get('xy')
+        require(words(track.get('subject')) and track.get('space') == 'pre-camera'
+                and isinstance(points, list) and len(points) == count, 'Invalid pre-camera actor track')
+        require(all(p is None or (isinstance(p, list) and len(p) == 2 and all(map(number, p)))
+                    for p in points), 'Invalid actor coordinates')
+        for i in range(len(moved)):
+            if moved[i]:
+                continue
+            window = points[i:i+10]
+            # Do not bridge an invisible interval as a teleport or count subpixel jitter.
+            anchor = None
+            for point in window:
+                if point is None or anchor is None:
+                    anchor = point
+                elif math.dist(point, anchor) >= 1:
+                    moved[i] = True
+                    break
+    for i, active in enumerate(moved):
+        require(active, f'No subject motion at frames {start+i}..{min(end, start+i+9)}')
+
+
+def check_motion(sample_data, limits, *, mechanism=False):
     """One or more deliberately accented beats, rejecting uniform drift and teleport glitches."""
     start, positions = sample_data["start"], sample_data["values"]
-    require(sample_data["joint"] in {"hip", "head", "wristL", "wristR", "ankleL", "ankleR"}
+    joints = {"spindle"} if mechanism else {"hip", "head", "wristL", "wristR", "ankleL", "ankleR"}
+    require(sample_data["joint"] in joints
             and sample_data["axis"] in {"x", "y"}, "Measure a joint before camera projection")
     require(type(start) is int and limits[0] <= start and start + len(positions) - 1 <= limits[1]
             and len(positions) >= 6 and all(number(x) for x in positions), "Missing consecutive joint samples")
@@ -340,6 +387,8 @@ def parse_playback(val):
 def prepare_inputs(ws, project, folder, config, scope, lessons, offline):
     plan = read(folder / "plan.json")
     limits = config["scopes"][scope]
+    if 'one-detail' in config.get('tags', []):
+        check_story(plan.get('story'), limits)
     profile = config.get("framingProfiles", {}).get(scope, {})
     beats = read(project / "beat_sheet.json")
     require(beats["fps"] == 30 and limits[1] < beats["frames"], "Beat sheet timing mismatch")
@@ -395,6 +444,8 @@ def _resolve_auditor(ws, config, scope):
 def check_qa(ws, folder, config, scope, lessons, plan, revision):
     qa = read(folder / "qa.json")
     require(qa["revision"] == revision, "QA revision changed. Recheck scene, evidence and playback")
+    if 'one-detail' in config.get('tags', []):
+        check_actor_motion(qa.get('actorTracks'), config['scopes'][scope])
     strip = inside(folder, qa["strip"])
     strip_hash = visual(strip)
     require(strip_hash != file_hash(folder.parents[1] / plan["board"]) and not is_reference_frame(plan, strip_hash),
@@ -404,7 +455,7 @@ def check_qa(ws, folder, config, scope, lessons, plan, revision):
     if "spacing-and-acting" in lessons:
         require(motion_items, "Missing motion spacing sample(s)")
         for m in motion_items:
-            check_motion(m, config["scopes"][scope])
+            check_motion(m, config["scopes"][scope], mechanism=bool(config.get("auditor")) and "mechanism" in config.get("tags", []))
     for key in active_editorial_lessons(lessons):
         require(words(qa["lessons"].get(key)), f"Missing QA result for {key}")
     require(len(qa["shots"]) == len(plan["shots"]), "Missing shot measurements")

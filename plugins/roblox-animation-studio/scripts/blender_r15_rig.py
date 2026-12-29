@@ -289,7 +289,7 @@ def main():
     bpy.context.scene.camera = cam
 
     scene = bpy.context.scene
-    scene.render.engine = "BLENDER_EEVEE_NEXT" if "BLENDER_EEVEE_NEXT" in [e.identifier for e in scene.render.bl_rna.properties["engine"].enum_items] else "BLENDER_EEVEE"
+    scene.render.engine = "BLENDER_EEVEE" if "BLENDER_EEVEE" in [e.identifier for e in scene.render.bl_rna.properties["engine"].enum_items] else "BLENDER_EEVEE_NEXT"
     scene.render.resolution_x = 720
     scene.render.resolution_y = 1280
     scene.render.filepath = os.path.abspath(args.out_still)

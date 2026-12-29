@@ -261,7 +261,9 @@ def configure_eevee_and_render(out_path, frame):
         item.identifier
         for item in scene.render.bl_rna.properties["engine"].enum_items
     }
-    if "BLENDER_EEVEE_NEXT" in engine_items:
+    if "BLENDER_EEVEE" in engine_items:
+        scene.render.engine = "BLENDER_EEVEE"
+    elif "BLENDER_EEVEE_NEXT" in engine_items:
         scene.render.engine = "BLENDER_EEVEE_NEXT"
     elif "BLENDER_EEVEE" in engine_items:
         scene.render.engine = "BLENDER_EEVEE"

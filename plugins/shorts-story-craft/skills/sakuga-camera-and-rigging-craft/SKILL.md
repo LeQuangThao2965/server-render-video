@@ -1,6 +1,6 @@
 ---
 name: sakuga-camera-and-rigging-craft
-description: Distilled Alan Becker, Hyun's Dojo, and trending anime fight craft: unobstructed camera sightlines, 4-phase strike arcs, silhouette contrast, and clean rigging hygiene.
+description: "Distilled Alan Becker, Hyun's Dojo, and trending anime fight craft: unobstructed camera sightlines, 4-phase strike arcs, silhouette contrast, and clean rigging hygiene."
 ---
 
 # Sakuga Camera & Rigging Craft
